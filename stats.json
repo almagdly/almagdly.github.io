@@ -1,0 +1,16 @@
+{
+  "totalVisits": 0,
+  "todayVisits": 0,
+  "lastVisitDate": "2026-12-12",
+  "uniqueVisitors": 0,
+  "whatsappClicks": 0,
+  "pageViews": {},
+  "devices": {
+    "mobile": 0,
+    "desktop": 0,
+    "tablet": 0
+  },
+  "cities": {},
+  "sources": {},
+  "visitorLogs": []
+}
