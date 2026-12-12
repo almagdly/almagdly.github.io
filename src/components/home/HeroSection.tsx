@@ -1,15 +1,23 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { WhatsappLogo, ArrowLeft, Sparkle } from '@phosphor-icons/react';
+import { WhatsappLogo, ArrowLeft, Sparkle, MapPin } from '@phosphor-icons/react';
 import { getWhatsAppUrl, trackWhatsAppClick } from '../../utils/whatsapp';
 import { getProjectImage } from '../../utils/assetHelper';
 import { useSiteSettings } from '../../hooks/useAdminStore';
+import { DEFAULT_BRANCHES } from '../../services/adminStore';
 
 export const HeroSection: React.FC = () => {
   const settings = useSiteSettings();
-  const heroImage = settings.heroImage || getProjectImage('p1.jpg');
-  const heroTagline = settings.heroTagline || 'شركة المجد للمطابخ الحديثة، غرف النوم، والديكورات الداخلية — البيضاء';
-  const whatsAppUrl = getWhatsAppUrl('السلام عليكم شركة المجد، أود الاستفسار عن تفصيل وتصميم مساحتي (مطابخ / غرف نوم / خزائن / ديكورات).');
+  const heroImage = settings.heroImage || getProjectImage('p6.jpg');
+  const activeBranches = (settings.branches && settings.branches.length > 0 ? settings.branches : DEFAULT_BRANCHES).filter(b => b.isActive !== false);
+  const citiesText = activeBranches.map(b => b.city).join(' • ') || 'البيضاء • طرابلس • بنغازي';
+  const heroTagline =
+    settings.heroTagline ||
+    `شركة المجد للمطابخ الحديثة، غرف النوم، والديكورات الداخلية — ${citiesText}`;
+  const whatsAppUrl = getWhatsAppUrl(
+    'السلام عليكم شركة المجد، أود الاستفسار عن تفصيل وتصميم مساحتي (مطابخ / غرف نوم / خزائن / ديكورات).',
+    settings.whatsapp
+  );
 
   return (
     <section className="relative min-h-[100dvh] flex items-center justify-center overflow-hidden bg-brand-dark">
@@ -34,10 +42,26 @@ export const HeroSection: React.FC = () => {
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-24 pb-16 flex flex-col items-center">
         
         {/* Brand Eyebrow Badge */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-dark/85 border border-brand-gold/30 text-brand-champagne text-xs font-semibold tracking-wider uppercase mb-6 backdrop-blur-md shadow-luxury">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-dark/85 border border-brand-gold/30 text-brand-champagne text-xs font-semibold tracking-wider uppercase mb-4 backdrop-blur-md shadow-luxury">
           <Sparkle size={14} weight="fill" className="text-brand-gold shrink-0 animate-pulse" />
           <span>{heroTagline}</span>
         </div>
+
+        {/* Active Branches Presence Pills (Al Bayda • Tripoli • Benghazi) */}
+        {activeBranches.length > 0 && (
+          <div className="flex flex-wrap items-center justify-center gap-2 mb-5">
+            {activeBranches.map(branch => (
+              <Link
+                key={branch.id}
+                to="/contact"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-surface/75 hover:bg-brand-gold/20 border border-brand-gold/35 text-xs font-bold text-brand-ivory hover:text-brand-champagne transition-all backdrop-blur-md shadow-sm"
+              >
+                <MapPin size={13} weight="fill" className="text-brand-gold" />
+                <span>{branch.city}</span>
+              </Link>
+            ))}
+          </div>
+        )}
 
         {/* Comprehensive Powerful Headline (Not just kitchens!) */}
         <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.2] font-arabic max-w-4xl">

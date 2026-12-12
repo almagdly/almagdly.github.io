@@ -15,6 +15,7 @@ import { AdminHomepageTab } from '../../components/admin/tabs/AdminHomepageTab';
 import { AdminBeforeAfterTab } from '../../components/admin/tabs/AdminBeforeAfterTab';
 import { AdminInquiriesTab } from '../../components/admin/tabs/AdminInquiriesTab';
 import { AdminSettingsTab } from '../../components/admin/tabs/AdminSettingsTab';
+import { AdminBranchesTab } from '../../components/admin/tabs/AdminBranchesTab';
 import { AdminBackupTab } from '../../components/admin/tabs/AdminBackupTab';
 import { AdminDesignModal } from '../../components/admin/tabs/AdminDesignModal';
 
@@ -78,6 +79,8 @@ export const AdminPage: React.FC = () => {
             {currentTab === 'before-after' && (
               <AdminBeforeAfterTab beforeAfterList={beforeAfterList} />
             )}
+
+            {currentTab === 'branches' && <AdminBranchesTab settings={settings} />}
 
             {currentTab === 'inquiries' && <AdminInquiriesTab inquiries={inquiries} />}
 

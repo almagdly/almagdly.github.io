@@ -1,19 +1,26 @@
 import React from 'react';
-import { Diamond, ShieldCheck, Medal, Users } from '@phosphor-icons/react';
+import { Diamond, ShieldCheck, Medal, Users, MapPin } from '@phosphor-icons/react';
 import { DesignProcess } from '../components/home/DesignProcess';
+import { useSiteSettings } from '../hooks/useAdminStore';
+import { DEFAULT_BRANCHES } from '../services/adminStore';
 
 export const AboutPage: React.FC = () => {
+  const settings = useSiteSettings();
+  const activeBranches = (
+    settings.branches && settings.branches.length > 0 ? settings.branches : DEFAULT_BRANCHES
+  ).filter(b => b.isActive !== false);
+  const citiesDisplay = activeBranches.map(b => b.city).join(' • ') || 'البيضاء • طرابلس • بنغازي';
+
   return (
     <div className="pt-28 pb-20 bg-brand-dark min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
           <h1 className="text-3xl sm:text-5xl font-extrabold text-brand-ivory tracking-tight font-arabic">
             من نحن في <span className="text-gold-gradient">المجد</span>
           </h1>
           <p className="text-xs sm:text-sm text-brand-ivory/70 mt-3 leading-relaxed font-light">
-            شركة رائدة في مدينة البيضاء متخصصة في صناعة وتصميم المطابخ العصرية الفاخرة وأعمال الـ PVC و MDF، نجمع بين جودة المواد وجمال التصميم الهندسي.
+            شركة رائدة في <strong className="text-brand-champagne">{citiesDisplay}</strong> متخصصة في صناعة وتصميم المطابخ العصرية الفاخرة وأعمال الـ PVC و MDF، نجمع بين جودة المواد وجمال التصميم الهندسي.
           </p>
         </div>
 
@@ -25,22 +32,23 @@ export const AboutPage: React.FC = () => {
             </h2>
 
             <p className="text-xs sm:text-sm text-brand-ivory/80 leading-relaxed font-light">
-              تأسست <strong className="text-brand-champagne">شركة المجد للمطابخ الحديثة و PVC</strong> في مدينة البيضاء لتكون الوجهة الأولى للباحثين عن التميز في تفصيل المطابخ، الأبواب، النوافذ، وغرف النوم والديكورات الداخلية. نعتمد على أجود خامات الـ PVC و MDF المقاومة للرطوبة والمصممة لتدوم طويلاً.
+              انطلقت <strong className="text-brand-champagne">شركة المجد للمطابخ الحديثة و PVC</strong> من مدينة البيضاء لتتوسع بخدماتها وفروعها في <strong className="text-brand-champagne">{citiesDisplay}</strong>، وتصبح الوجهة الأولى للباحثين عن التميز في تفصيل المطابخ، الأبواب، النوافذ، وغرف النوم والديكورات الداخلية.
             </p>
 
             <p className="text-xs sm:text-sm text-brand-ivory/80 leading-relaxed font-light">
               نمتلك ورش عمل متطورة وفريقاً من الفنيين والمهندسين ذوي الخبرة العالية لتحويل مساحة منزلك إلى لوحة معمارية تجمع بين استغلال المساحات بأعلى كفاءة والمظهر الجمالي الفاخر.
             </p>
 
-            <div className="grid grid-cols-2 gap-3 pt-2">
-              <div className="p-3.5 rounded-xl bg-brand-surface/60 border border-brand-gold/20">
-                <p className="text-xl font-serif font-bold text-brand-gold">البيضاء - ليبيا</p>
-                <p className="text-[11px] text-brand-ivory/70 mt-0.5">شارع القهاوي (بالقرب من قرطاسية بغداد)</p>
-              </div>
-              <div className="p-3.5 rounded-xl bg-brand-surface/60 border border-brand-gold/20">
-                <p className="text-xl font-serif font-bold text-brand-champagne">100%</p>
-                <p className="text-[11px] text-brand-ivory/70 mt-0.5">مطابقة تامة بين التصميم والتنفيذ</p>
-              </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              {activeBranches.map(branch => (
+                <div key={branch.id} className="p-3.5 rounded-xl bg-brand-surface/60 border border-brand-gold/20">
+                  <p className="text-sm font-bold text-brand-gold flex items-center gap-1.5">
+                    <MapPin size={15} weight="fill" />
+                    <span>{branch.city} - ليبيا</span>
+                  </p>
+                  <p className="text-[11px] text-brand-ivory/75 mt-1">{branch.address}</p>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -62,7 +70,7 @@ export const AboutPage: React.FC = () => {
               لماذا يختار عملاؤنا <span className="text-gold-gradient">المجد</span>؟
             </h2>
             <p className="text-xs text-brand-ivory/60 mt-1.5">
-              التزامنا بتقديم الأفضل لأهلنا في مدينة البيضاء وكافة المدن المجاورة
+              التزامنا بتقديم الأفضل لعملائنا في {citiesDisplay} وكافة المدن الليبية
             </p>
           </div>
 
@@ -101,17 +109,15 @@ export const AboutPage: React.FC = () => {
               <div className="w-10 h-10 rounded-xl bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center text-brand-champagne">
                 <Users size={20} weight="duotone" />
               </div>
-              <h3 className="text-sm font-bold text-brand-ivory">تسهيلات في الدفع</h3>
+              <h3 className="text-sm font-bold text-brand-ivory">تغطية شاملة وتسهيلات في الدفع</h3>
               <p className="text-xs text-brand-ivory/70 leading-relaxed font-light">
-                خيارات دفع مرنة تشمل النقد، البطاقات المصرفية، وإمكانية التقسيط الميسر.
+                خدماتنا تغطي {citiesDisplay} مع خيارات دفع مرنة تشمل النقد، البطاقات المصرفية، والتقسيط الميسر.
               </p>
             </div>
           </div>
         </div>
 
-        {/* 7-Step Process */}
         <DesignProcess />
-
       </div>
     </div>
   );

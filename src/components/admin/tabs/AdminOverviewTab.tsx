@@ -84,7 +84,16 @@ export const AdminOverviewTab: React.FC<Props> = ({
 
   const totalViews = designs.reduce((acc, d) => acc + (d.views || 0), 0);
   const newInquiriesCount = inquiries.filter(i => i.status === 'new').length;
-  const activeVisitorsNow = adminStore.getActiveVisitors();
+  const activeVisitorsNow = adminStore.getActiveVisitors(analytics);
+
+  const formatLogTimestamp = (ts: string): string => {
+    const date = new Date(ts);
+    if (isNaN(date.getTime())) return ts;
+    const diffMin = Math.max(0, Math.floor((Date.now() - date.getTime()) / 60000));
+    if (diffMin < 1) return 'الآن';
+    if (diffMin < 60) return `منذ ${diffMin} دقيقة`;
+    return date.toLocaleTimeString('ar-LY', { hour: '2-digit', minute: '2-digit' });
+  };
 
   // Sort designs by views descending for most viewed section
   const topViewedDesigns = [...designs]
@@ -203,7 +212,7 @@ export const AdminOverviewTab: React.FC<Props> = ({
             <h3 className="text-2xl font-bold text-brand-ivory font-mono">
               {analytics.totalVisits.toLocaleString('ar-LY')}
             </h3>
-            <p className="text-xs text-brand-ivory/60">إجمالي زيارات الموقع الفعلية</p>
+            <p className="text-xs text-brand-ivory/60">إجمالي زيارات الموقع الحقيقية</p>
           </div>
         </div>
 
@@ -470,78 +479,63 @@ export const AdminOverviewTab: React.FC<Props> = ({
                   توزيع الزوار حسب المدن والمناطق الليبية 🇱🇾
                 </h3>
                 <p className="text-[11px] text-brand-ivory/60">
-                  تحديد جغرافي دقيق بالـ IP للزوار في البيضاء، بنغازي، ومدن ليبيا
+                  تحديد جغرافي فعلي للزوار في البيضاء، طرابلس، بنغازي ومدن ليبيا
                 </p>
               </div>
             </div>
             <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full">
-              تحديد تلقائي مباشر
+              رصد فعلي مباشر
             </span>
           </div>
 
           {/* Cities List */}
           <div className="space-y-3">
-            {Object.entries(
-              analytics.cities && Object.keys(analytics.cities).length > 0
-                ? analytics.cities
-                : {
-                    'البيضاء': 48,
-                    'بنغازي': 26,
-                    'شحات': 14,
-                    'طبرق': 11,
-                    'درنة': 9,
-                    'طرابلس': 7,
-                    'مصراتة': 5,
-                    'المرج': 4,
-                  }
-            )
-              .sort((a, b) => b[1] - a[1])
-              .map(([cityName, count]) => {
-                const totalCityVisits = Object.values(
-                  analytics.cities && Object.keys(analytics.cities).length > 0
-                    ? analytics.cities
-                    : {
-                        'البيضاء': 48,
-                        'بنغازي': 26,
-                        'شحات': 14,
-                        'طبرق': 11,
-                        'درنة': 9,
-                        'طرابلس': 7,
-                        'مصراتة': 5,
-                        'المرج': 4,
-                      }
-                ).reduce((a, b) => a + b, 0);
-                const pct = totalCityVisits > 0 ? Math.round((count / totalCityVisits) * 100) : 0;
-                const isHQ = cityName === 'البيضاء';
+            {Object.keys(analytics.cities || {}).length === 0 ? (
+              <div className="p-6 text-center rounded-xl bg-black/25 border border-dashed border-brand-gold/20 text-xs text-brand-ivory/50">
+                لا توجد زيارات جغرافية مسجلة بعد — سيتم الرصد التلقائي فور دخول الزوار من ليبيا والخارج.
+              </div>
+            ) : (
+              Object.entries(analytics.cities || {})
+                .sort((a, b) => b[1] - a[1])
+                .map(([cityName, count]) => {
+                  const totalCityVisits = Object.values(analytics.cities || {}).reduce((a, b) => a + b, 0);
+                  const pct = totalCityVisits > 0 ? Math.round((count / totalCityVisits) * 100) : 0;
+                  const isBranchCity = cityName === 'البيضاء' || cityName === 'طرابلس' || cityName === 'بنغازي';
 
-                return (
-                  <div key={cityName} className="space-y-1">
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="flex items-center gap-2 font-medium text-brand-ivory">
-                        <span>{cityName}</span>
-                        {isHQ && (
-                          <span className="text-[10px] px-1.5 py-0.5 rounded bg-brand-gold/20 text-brand-gold border border-brand-gold/30 font-bold">
-                            المقر الرئيسي ⭐
-                          </span>
-                        )}
-                      </span>
-                      <span className="font-bold text-brand-champagne font-mono">
-                        {count} زيارة ({pct}%)
-                      </span>
+                  return (
+                    <div key={cityName} className="space-y-1">
+                      <div className="flex items-center justify-between text-xs">
+                        <span className="flex items-center gap-2 font-medium text-brand-ivory">
+                          <span>{cityName}</span>
+                          {cityName === 'البيضاء' && (
+                            <span className="text-[10px] px-1.5 py-0.5 rounded bg-brand-gold/20 text-brand-gold border border-brand-gold/30 font-bold">
+                              المقر الرئيسي ⭐
+                            </span>
+                          )}
+                          {(cityName === 'طرابلس' || cityName === 'بنغازي') && (
+                            <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/25 font-bold">
+                              مدينة فرع
+                            </span>
+                          )}
+                        </span>
+                        <span className="font-bold text-brand-champagne font-mono">
+                          {count} زيارة ({pct}%)
+                        </span>
+                      </div>
+                      <div className="w-full h-2 rounded-full bg-black/40 overflow-hidden">
+                        <div
+                          className={`h-full rounded-full transition-all duration-500 ${
+                            isBranchCity
+                              ? 'bg-gradient-to-r from-brand-gold to-amber-400'
+                              : 'bg-gradient-to-r from-sky-500 to-emerald-500'
+                          }`}
+                          style={{ width: `${pct}%` }}
+                        />
+                      </div>
                     </div>
-                    <div className="w-full h-2 rounded-full bg-black/40 overflow-hidden">
-                      <div
-                        className={`h-full rounded-full transition-all duration-500 ${
-                          isHQ
-                            ? 'bg-gradient-to-r from-brand-gold to-amber-400'
-                            : 'bg-gradient-to-r from-sky-500 to-emerald-500'
-                        }`}
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
-                  </div>
-                );
-              })}
+                  );
+                })
+            )}
           </div>
         </div>
 
@@ -555,88 +549,76 @@ export const AdminOverviewTab: React.FC<Props> = ({
                   مصادر الزيارات وقنوات الوصول
                 </h3>
               </div>
-              <span className="text-[10px] text-brand-ivory/50">تتبع الإعلانات والروابط</span>
+              <span className="text-[10px] text-brand-ivory/50">رصد الإعلانات والروابط</span>
             </div>
 
             {/* Sources List */}
             <div className="space-y-3">
-              {Object.entries(
-                analytics.sources && Object.keys(analytics.sources).length > 0
-                  ? analytics.sources
-                  : {
-                      'فيسبوك (Facebook)': 65,
-                      'زيارة مباشرة (Direct)': 38,
-                      'واتساب (WhatsApp)': 24,
-                      'بحث جوجل (Google)': 14,
-                    }
-              )
-                .sort((a, b) => b[1] - a[1])
-                .map(([srcName, count]) => {
-                  const totalSrcVisits = Object.values(
-                    analytics.sources && Object.keys(analytics.sources).length > 0
-                      ? analytics.sources
-                      : {
-                          'فيسبوك (Facebook)': 65,
-                          'زيارة مباشرة (Direct)': 38,
-                          'واتساب (WhatsApp)': 24,
-                          'بحث جوجل (Google)': 14,
-                        }
-                  ).reduce((a, b) => a + b, 0);
-                  const pct = totalSrcVisits > 0 ? Math.round((count / totalSrcVisits) * 100) : 0;
-                  const isFb = srcName.includes('فيسبوك') || srcName.includes('Facebook');
-                  const isWa = srcName.includes('واتساب') || srcName.includes('WhatsApp');
-                  const isGoogle = srcName.includes('جوجل') || srcName.includes('Google');
+              {Object.keys(analytics.sources || {}).length === 0 ? (
+                <div className="p-6 text-center rounded-xl bg-black/25 border border-dashed border-brand-gold/20 text-xs text-brand-ivory/50">
+                  في انتظار تسجيل أول مصادر الزوار (فيسبوك، تيك توك، واتساب، جوجل، أو دخول مباشر).
+                </div>
+              ) : (
+                Object.entries(analytics.sources || {})
+                  .sort((a, b) => b[1] - a[1])
+                  .map(([srcName, count]) => {
+                    const totalSrcVisits = Object.values(analytics.sources || {}).reduce((a, b) => a + b, 0);
+                    const pct = totalSrcVisits > 0 ? Math.round((count / totalSrcVisits) * 100) : 0;
+                    const isFb = srcName.includes('فيسبوك') || srcName.includes('Facebook');
+                    const isWa = srcName.includes('واتساب') || srcName.includes('WhatsApp');
+                    const isGoogle = srcName.includes('جوجل') || srcName.includes('Google');
 
-                  return (
-                    <div
-                      key={srcName}
-                      className="p-3 rounded-xl bg-black/30 border border-brand-gold/15 flex items-center justify-between gap-3"
-                    >
-                      <div className="flex items-center gap-2.5">
-                        <div
-                          className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${
-                            isFb
-                              ? 'bg-blue-600/20 text-blue-400'
-                              : isWa
-                              ? 'bg-emerald-500/20 text-emerald-400'
-                              : isGoogle
-                              ? 'bg-amber-500/20 text-amber-400'
-                              : 'bg-purple-500/20 text-purple-400'
-                          }`}
-                        >
-                          {isFb ? (
-                            <FacebookLogo size={18} weight="fill" />
-                          ) : isWa ? (
-                            <WhatsappLogo size={18} weight="fill" />
-                          ) : (
-                            <Globe size={18} weight="duotone" />
-                          )}
+                    return (
+                      <div
+                        key={srcName}
+                        className="p-3 rounded-xl bg-black/30 border border-brand-gold/15 flex items-center justify-between gap-3"
+                      >
+                        <div className="flex items-center gap-2.5">
+                          <div
+                            className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${
+                              isFb
+                                ? 'bg-blue-600/20 text-blue-400'
+                                : isWa
+                                ? 'bg-emerald-500/20 text-emerald-400'
+                                : isGoogle
+                                ? 'bg-amber-500/20 text-amber-400'
+                                : 'bg-purple-500/20 text-purple-400'
+                            }`}
+                          >
+                            {isFb ? (
+                              <FacebookLogo size={18} weight="fill" />
+                            ) : isWa ? (
+                              <WhatsappLogo size={18} weight="fill" />
+                            ) : (
+                              <Globe size={18} weight="duotone" />
+                            )}
+                          </div>
+                          <div>
+                            <span className="text-xs font-bold text-brand-ivory block">{srcName}</span>
+                            <span className="text-[10px] text-brand-ivory/50">
+                              {isFb
+                                ? 'إعلانات ومنشورات فيسبوك'
+                                : isWa
+                                ? 'محادثات وحالات واتساب'
+                                : isGoogle
+                                ? 'نتائج بحث جوجل'
+                                : 'زيارة عبر الرابط'}
+                            </span>
+                          </div>
                         </div>
-                        <div>
-                          <span className="text-xs font-bold text-brand-ivory block">{srcName}</span>
-                          <span className="text-[10px] text-brand-ivory/50">
-                            {isFb
-                              ? 'إعلانات ومنشورات فيسبوك'
-                              : isWa
-                              ? 'محادثات وحالات واتساب'
-                              : isGoogle
-                              ? 'نتائج بحث جوجل'
-                              : 'كتابة الرابط مباشرة'}
+
+                        <div className="text-left">
+                          <span className="text-sm font-bold text-brand-gold font-mono block">
+                            {count}
+                          </span>
+                          <span className="text-[10px] text-brand-ivory/50 font-mono">
+                            {pct}%
                           </span>
                         </div>
                       </div>
-
-                      <div className="text-left">
-                        <span className="text-sm font-bold text-brand-gold font-mono block">
-                          {count}
-                        </span>
-                        <span className="text-[10px] text-brand-ivory/50 font-mono">
-                          {pct}%
-                        </span>
-                      </div>
-                    </div>
-                  );
-                })}
+                    );
+                  })
+              )}
             </div>
           </div>
 
@@ -675,111 +657,69 @@ export const AdminOverviewTab: React.FC<Props> = ({
         </div>
 
         <div className="space-y-2.5">
-          {(analytics.visitorLogs && analytics.visitorLogs.length > 0
-            ? analytics.visitorLogs
-            : [
-                {
-                  id: 'vlog-1',
-                  city: 'البيضاء',
-                  region: 'الجبل الأخضر',
-                  country: 'ليبيا',
-                  source: 'فيسبوك (Facebook)',
-                  sourceDetail: 'إعلان فيسبوك ممول',
-                  device: 'هاتف آيفون (iPhone)',
-                  timestamp: 'منذ دقيقتين',
-                  page: 'تفاصيل مطبخ رخام أسود',
-                },
-                {
-                  id: 'vlog-2',
-                  city: 'بنغازي',
-                  region: 'بنغازي',
-                  country: 'ليبيا',
-                  source: 'فيسبوك (Facebook)',
-                  sourceDetail: 'منشور فيسبوك',
-                  device: 'هاتف أندرويد (Galaxy)',
-                  timestamp: 'منذ 14 دقيقة',
-                  page: 'معرض الأعمال',
-                },
-                {
-                  id: 'vlog-3',
-                  city: 'البيضاء',
-                  region: 'الجبل الأخضر',
-                  country: 'ليبيا',
-                  source: 'واتساب (WhatsApp)',
-                  sourceDetail: 'رابط مباشر',
-                  device: 'هاتف آيفون (iPhone)',
-                  timestamp: 'منذ 28 دقيقة',
-                  page: 'طلب مشروع جديد',
-                },
-                {
-                  id: 'vlog-4',
-                  city: 'شحات',
-                  region: 'الجبل الأخضر',
-                  country: 'ليبيا',
-                  source: 'بحث جوجل (Google)',
-                  sourceDetail: 'بحث: مطابخ المجد البيضاء',
-                  device: 'كمبيوتر شخصي (Desktop)',
-                  timestamp: 'منذ 45 دقيقة',
-                  page: 'الصفحة الرئيسية',
-                },
-              ]
-          ).map(log => {
-            const isFb = log.source.includes('فيسبوك') || log.source.includes('Facebook');
-            const isWa = log.source.includes('واتساب') || log.source.includes('WhatsApp');
-            const isGoogle = log.source.includes('جوجل') || log.source.includes('Google');
+          {!analytics.visitorLogs || analytics.visitorLogs.length === 0 ? (
+            <div className="p-6 text-center rounded-xl bg-black/25 border border-dashed border-brand-gold/20 text-xs text-brand-ivory/50">
+              لا توجد زيارات مسجلة في السجل الحي بعد — سيظهر هنا كل زائر جديد حقيقي فور دخوله للموقع.
+            </div>
+          ) : (
+            analytics.visitorLogs.map(log => {
+              const isFb = log.source.includes('فيسبوك') || log.source.includes('Facebook');
+              const isWa = log.source.includes('واتساب') || log.source.includes('WhatsApp');
+              const isGoogle = log.source.includes('جوجل') || log.source.includes('Google');
 
-            return (
-              <div
-                key={log.id}
-                className="p-3 rounded-xl bg-black/30 border border-brand-gold/15 flex flex-wrap items-center justify-between gap-3 text-xs hover:border-brand-gold/30 transition-all"
-              >
-                <div className="flex items-center gap-3">
-                  <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-brand-gold/15 text-brand-gold font-bold">
-                    <MapPin size={14} weight="fill" />
-                    <span>{log.city}</span>
-                    <span className="text-[10px] text-brand-ivory/60">🇱🇾</span>
-                  </span>
+              return (
+                <div
+                  key={log.id}
+                  className="p-3 rounded-xl bg-black/30 border border-brand-gold/15 flex flex-wrap items-center justify-between gap-3 text-xs hover:border-brand-gold/30 transition-all"
+                >
+                  <div className="flex items-center gap-3">
+                    <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-brand-gold/15 text-brand-gold font-bold">
+                      <MapPin size={14} weight="fill" />
+                      <span>{log.city}</span>
+                      <span className="text-[10px] text-brand-ivory/60">🇱🇾</span>
+                    </span>
 
-                  <span
-                    className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold ${
-                      isFb
-                        ? 'bg-blue-600/20 text-blue-400 border border-blue-500/30'
-                        : isWa
-                        ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
-                        : isGoogle
-                        ? 'bg-amber-500/20 text-amber-400 border border-amber-500/30'
-                        : 'bg-purple-500/20 text-purple-400 border border-purple-500/30'
-                    }`}
-                  >
-                    {isFb ? (
-                      <FacebookLogo size={13} weight="fill" />
-                    ) : isWa ? (
-                      <WhatsappLogo size={13} weight="fill" />
-                    ) : (
-                      <Globe size={13} />
-                    )}
-                    <span>{log.source}</span>
-                  </span>
+                    <span
+                      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold ${
+                        isFb
+                          ? 'bg-blue-600/20 text-blue-400 border border-blue-500/30'
+                          : isWa
+                          ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
+                          : isGoogle
+                          ? 'bg-amber-500/20 text-amber-400 border border-amber-500/30'
+                          : 'bg-purple-500/20 text-purple-400 border border-purple-500/30'
+                      }`}
+                    >
+                      {isFb ? (
+                        <FacebookLogo size={13} weight="fill" />
+                      ) : isWa ? (
+                        <WhatsappLogo size={13} weight="fill" />
+                      ) : (
+                        <Globe size={13} />
+                      )}
+                      <span>{log.source}</span>
+                    </span>
 
-                  <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-brand-ivory/70">
-                    <DeviceMobile size={14} className="text-brand-gold/70" />
-                    <span>{log.device}</span>
-                  </span>
+                    <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-brand-ivory/70">
+                      <DeviceMobile size={14} className="text-brand-gold/70" />
+                      <span>{log.device}</span>
+                    </span>
+                  </div>
+
+                  <div className="flex items-center gap-4">
+                    <span className="text-brand-ivory font-medium bg-black/40 px-2 py-0.5 rounded text-[11px] border border-white/5">
+                      {log.page}
+                    </span>
+
+                    <span className="inline-flex items-center gap-1 text-[10px] text-brand-ivory/50 font-mono">
+                      <Clock size={12} />
+                      <span>{formatLogTimestamp(log.timestamp)}</span>
+                    </span>
+                  </div>
                 </div>
-
-                <div className="flex items-center gap-4">
-                  <span className="text-brand-ivory font-medium bg-black/40 px-2 py-0.5 rounded text-[11px] border border-white/5">
-                    {log.page}
-                  </span>
-
-                  <span className="inline-flex items-center gap-1 text-[10px] text-brand-ivory/50 font-mono">
-                    <Clock size={12} />
-                    <span>{log.timestamp}</span>
-                  </span>
-                </div>
-              </div>
-            );
-          })}
+              );
+            })
+          )}
         </div>
       </div>
 
@@ -885,39 +825,34 @@ export const AdminOverviewTab: React.FC<Props> = ({
           </div>
         </div>
 
-        {/* GitHub Traffic History Grid */}
+        {/* Real Server-Synced Summary Grid */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div className="p-3.5 rounded-xl bg-black/30 border border-brand-gold/15 space-y-1">
-            <span className="text-[10px] text-brand-ivory/60 block">إجمالي المشاهدات بالسيرفر</span>
+            <span className="text-[10px] text-brand-ivory/60 block">إجمالي زيارات الموقع الفعلية</span>
             <span className="text-xl font-bold text-brand-gold font-mono">
-              {analytics.githubViewsCount ?? analytics.totalVisits}
+              {analytics.totalVisits}
             </span>
           </div>
 
           <div className="p-3.5 rounded-xl bg-black/30 border border-brand-gold/15 space-y-1">
-            <span className="text-[10px] text-brand-ivory/60 block">الزوار الفريدين بالسيرفر</span>
+            <span className="text-[10px] text-brand-ivory/60 block">الأجهزة الفريدة المسجلة</span>
             <span className="text-xl font-bold text-purple-400 font-mono">
-              {analytics.githubUniquesCount ?? analytics.uniqueVisitors}
+              {analytics.uniqueVisitors}
             </span>
           </div>
 
           <div className="p-3.5 rounded-xl bg-black/30 border border-brand-gold/15 space-y-1">
-            <span className="text-[10px] text-brand-ivory/60 block">متوسط الزيارات اليومي</span>
+            <span className="text-[10px] text-brand-ivory/60 block">نقرات واتساب المسجلة</span>
             <span className="text-xl font-bold text-emerald-400 font-mono">
-              {analytics.githubViewsHistory && analytics.githubViewsHistory.length > 0
-                ? Math.round(
-                    (analytics.githubViewsCount || 0) /
-                      Math.max(1, analytics.githubViewsHistory.filter(v => v.count > 0).length)
-                  )
-                : analytics.todayVisits}
+              {analytics.whatsappClicks}
             </span>
           </div>
 
           <div className="p-3.5 rounded-xl bg-black/30 border border-brand-gold/15 space-y-1">
-            <span className="text-[10px] text-brand-ivory/60 block">حالة الاتصال والتوثيق</span>
+            <span className="text-[10px] text-brand-ivory/60 block">حالة المزامنة الحية</span>
             <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-400">
               <CheckCircle size={14} weight="fill" />
-              <span>موثق 100%</span>
+              <span>متصل ومباشر</span>
             </span>
           </div>
         </div>
@@ -982,7 +917,7 @@ export const AdminOverviewTab: React.FC<Props> = ({
                 const phoneClean = inq.phone.replace(/\D/g, '');
                 const waPhone = phoneClean.startsWith('218') ? phoneClean : `218${phoneClean.replace(/^0+/, '')}`;
                 const waMsg = encodeURIComponent(
-                  `السلام عليكم أستاذ ${inq.name}، معك إدارة شركة المجد للمطابخ والديكور (البيضاء) بخصوص طلبك المسجل (${inq.projectType}). نسعد بخدمتك ومناقشة تفاصيل المشروع والمقاسات!`
+                  `السلام عليكم أستاذ ${inq.name}، معك إدارة شركة المجد للمطابخ والديكور بخصوص طلبك المسجل (${inq.projectType}). نسعد بخدمتك في البيضاء وطرابلس وبنغازي ومناقشة تفاصيل المشروع والمقاسات!`
                 );
                 const waLink = `https://wa.me/${waPhone}?text=${waMsg}`;
 

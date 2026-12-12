@@ -108,7 +108,7 @@ export const AdminInquiriesTab: React.FC<Props> = ({ inquiries }) => {
   const formatWhatsAppLink = (item: InquiryItem) => {
     const clean = item.phone.replace(/\D/g, '');
     const full = clean.startsWith('218') ? clean : `218${clean.replace(/^0+/, '')}`;
-    const text = `السلام عليكم ورحمة الله أستاذ ${item.name}، معك إدارة شركة المجد للمطابخ الحديثة والديكور (البيضاء) بخصوص طلبك المسجل (${item.projectType}). نسعد بخدمتك ومناقشة تفاصيل المشروع والمقاسات!`;
+    const text = `السلام عليكم ورحمة الله أستاذ ${item.name}، معك إدارة شركة المجد للمطابخ الحديثة والديكور بخصوص طلبك المسجل (${item.projectType}). نسعد بخدمتك في البيضاء وطرابلس وبنغازي ومناقشة تفاصيل المشروع والمقاسات!`;
     return `https://wa.me/${full}?text=${encodeURIComponent(text)}`;
   };
 

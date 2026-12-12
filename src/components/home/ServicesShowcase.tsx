@@ -2,9 +2,14 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { servicesData } from '../../data/servicesData';
 import { ArrowLeft, CookingPot, Bed, CoatHanger, HouseLine, Cube, Sparkle, Door, WhatsappLogo } from '@phosphor-icons/react';
-import { getWhatsAppUrl } from '../../utils/whatsapp';
+import { getWhatsAppUrl, trackWhatsAppClick } from '../../utils/whatsapp';
+import { useSiteSettings } from '../../hooks/useAdminStore';
+import { DEFAULT_BRANCHES } from '../../services/adminStore';
 
 export const ServicesShowcase: React.FC = () => {
+  const settings = useSiteSettings();
+  const activeBranches = (settings.branches && settings.branches.length > 0 ? settings.branches : DEFAULT_BRANCHES).filter(b => b.isActive !== false);
+  const citiesList = activeBranches.map(b => b.city).join('، ') || 'البيضاء، طرابلس، بنغازي';
   const getIcon = (iconName: string) => {
     switch (iconName) {
       case 'CookingPot': return <CookingPot size={22} weight="duotone" />;
@@ -22,9 +27,9 @@ export const ServicesShowcase: React.FC = () => {
     const msg = `السلام عليكم شركة المجد،
 أود الاستفسار وطلب حجز موعد لأخذ القياسات والمعاينة الميدانية بخصوص:
 *${service.titleArabic}*
-الموقع: مدينة البيضاء وضواحيها.
+فروع التغطية: ${citiesList}.
 يرجى التواصل لتحديد الموعد ومناقشة تفاصيل وتكلفة التنفيذ.`;
-    return getWhatsAppUrl(msg);
+    return getWhatsAppUrl(msg, settings.whatsapp);
   };
 
   const getCategoryLink = (serviceId: string) => {
@@ -49,7 +54,7 @@ export const ServicesShowcase: React.FC = () => {
             خدماتنا <span className="text-gold-gradient">المتخصصة</span>
           </h2>
           <p className="text-xs sm:text-sm text-brand-ivory/70 mt-2 font-light">
-            حلول متكاملة في التصميم الداخلي والتصنيع بأعلى معايير الإتقان في مدينة البيضاء
+            حلول متكاملة في التصميم الداخلي والتصنيع بأعلى معايير الإتقان في {citiesList}
           </p>
         </div>
 
@@ -111,6 +116,7 @@ export const ServicesShowcase: React.FC = () => {
                     href={getServiceWhatsAppUrl(service)}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={trackWhatsAppClick}
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366] text-[#25D366] hover:text-brand-dark border border-[#25D366]/30 hover:border-[#25D366] text-xs font-bold transition-all duration-300 shadow-sm"
                   >
                     <WhatsappLogo size={16} weight="fill" />

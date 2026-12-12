@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { Heart, WhatsappLogo, Eye, ArrowsOut } from '@phosphor-icons/react';
 import { DesignItem } from '../../types';
 import { useFavorites } from '../../context/FavoritesContext';
-import { getWhatsAppUrl, getDesignInquiryMessage } from '../../utils/whatsapp';
+import { getWhatsAppUrl, getDesignInquiryMessage, trackWhatsAppClick } from '../../utils/whatsapp';
+import { useSiteSettings } from '../../hooks/useAdminStore';
 
 interface DesignCardProps {
   design: DesignItem;
@@ -14,9 +15,10 @@ export const DesignCard: React.FC<DesignCardProps> = ({
   design,
   onQuickView,
 }) => {
+  const settings = useSiteSettings();
   const { isFavorite, toggleFavorite } = useFavorites();
   const isFav = isFavorite(design.id);
-  const whatsAppUrl = getWhatsAppUrl(getDesignInquiryMessage(design));
+  const whatsAppUrl = getWhatsAppUrl(getDesignInquiryMessage(design), settings.whatsapp);
 
   return (
     <div className="group relative rounded-2xl overflow-hidden bg-brand-surface/40 border border-brand-gold/20 hover:border-brand-gold/60 transition-all duration-400 flex flex-col shadow-lg hover:shadow-2xl">
@@ -112,7 +114,10 @@ export const DesignCard: React.FC<DesignCardProps> = ({
             href={whatsAppUrl}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
+            onClick={(e) => {
+              e.stopPropagation();
+              trackWhatsAppClick();
+            }}
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-[#25D366]/20 hover:bg-[#25D366]/30 text-[#25D366] border border-[#25D366]/40 transition-colors whitespace-nowrap"
             title="طلب هذا التصميم عبر واتساب"
           >

@@ -10,6 +10,7 @@ import {
   ShieldCheck,
   ArrowsHorizontal,
   Star,
+  MapPin,
 } from '@phosphor-icons/react';
 
 export type AdminTab =
@@ -17,6 +18,7 @@ export type AdminTab =
   | 'designs'
   | 'homepage'
   | 'before-after'
+  | 'branches'
   | 'inquiries'
   | 'settings'
   | 'backup';
@@ -61,6 +63,11 @@ export const AdminSidebar: React.FC<Props> = ({
       icon: <ArrowsHorizontal size={20} weight="duotone" />,
     },
     {
+      id: 'branches',
+      label: 'المواقع والفروع',
+      icon: <MapPin size={20} weight="duotone" />,
+    },
+    {
       id: 'inquiries',
       label: 'طلبات واستفسارات العملاء',
       icon: <ChatTeardropDots size={20} weight="duotone" />,
@@ -68,7 +75,7 @@ export const AdminSidebar: React.FC<Props> = ({
     },
     {
       id: 'settings',
-      label: 'إعدادات الموقع والتواصل',
+      label: 'الحسابات وأرقام التواصل',
       icon: <Gear size={20} weight="duotone" />,
     },
     {
@@ -102,7 +109,7 @@ export const AdminSidebar: React.FC<Props> = ({
             </div>
             <div>
               <h2 className="text-base font-bold text-brand-ivory font-arabic">لوحة التحكم</h2>
-              <p className="text-[11px] text-brand-gold">شركة المجد - البيضاء</p>
+              <p className="text-[11px] text-brand-gold">البيضاء • طرابلس • بنغازي</p>
             </div>
           </div>
           <button

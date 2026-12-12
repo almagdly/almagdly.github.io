@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   House,
   Star,
@@ -13,6 +13,7 @@ import {
   ArrowUp,
   ArrowDown,
   Plus,
+  CircleNotch,
 } from '@phosphor-icons/react';
 import { DesignItem, CategoryType } from '../../../types';
 import { SiteSettings } from '../../../types/admin';
@@ -26,12 +27,21 @@ interface Props {
 
 export const AdminHomepageTab: React.FC<Props> = ({ designs, settings }) => {
   // Hero section state
-  const [heroImage, setHeroImage] = useState(settings.heroImage || './projects/p1.jpg');
+  const [heroImage, setHeroImage] = useState(settings.heroImage || './projects/p6.jpg');
   const [heroTagline, setHeroTagline] = useState(
     settings.heroTagline ||
-      'شركة المجد للمطابخ الحديثة، غرف النوم، والديكورات الداخلية — البيضاء'
+      'شركة المجد للمطابخ الحديثة، غرف النوم، والديكورات الداخلية — البيضاء • طرابلس • بنغازي'
   );
   const [heroSaveSuccess, setHeroSaveSuccess] = useState(false);
+  const [isSavingHero, setIsSavingHero] = useState(false);
+  const [isHeroDirty, setIsHeroDirty] = useState(false);
+
+  useEffect(() => {
+    if (!isHeroDirty) {
+      if (settings.heroImage) setHeroImage(settings.heroImage);
+      if (settings.heroTagline) setHeroTagline(settings.heroTagline);
+    }
+  }, [settings.heroImage, settings.heroTagline, isHeroDirty]);
 
   // Search & filter for adding designs
   const [searchQuery, setSearchQuery] = useState('');
@@ -68,14 +78,22 @@ export const AdminHomepageTab: React.FC<Props> = ({ designs, settings }) => {
     return true;
   });
 
-  const handleSaveHero = (e: React.FormEvent) => {
+  const handleSaveHero = async (e: React.FormEvent) => {
     e.preventDefault();
+    setIsSavingHero(true);
+    setHeroSaveSuccess(false);
     adminStore.updateSettings({
       heroImage: heroImage.trim(),
       heroTagline: heroTagline.trim(),
     });
-    setHeroSaveSuccess(true);
-    setTimeout(() => setHeroSaveSuccess(false), 3000);
+    setIsHeroDirty(false);
+    try {
+      await adminStore.triggerImmediateRemoteSync();
+      setHeroSaveSuccess(true);
+      setTimeout(() => setHeroSaveSuccess(false), 4000);
+    } finally {
+      setIsSavingHero(false);
+    }
   };
 
   const handleHeroFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -88,6 +106,7 @@ export const AdminHomepageTab: React.FC<Props> = ({ designs, settings }) => {
         maxHeight: 1000,
         quality: 0.8,
       });
+      setIsHeroDirty(true);
       setHeroImage(res.dataUrl);
     } catch (err) {
       console.error('Error compressing hero banner:', err);
@@ -188,6 +207,22 @@ export const AdminHomepageTab: React.FC<Props> = ({ designs, settings }) => {
 
         {/* Controls */}
         <form onSubmit={handleSaveHero} className="space-y-4">
+          <div className="space-y-1.5">
+            <label className="block text-xs font-semibold text-brand-ivory/90">
+              النص التعريفي أعلى الواجهة (Hero Tagline)
+            </label>
+            <input
+              type="text"
+              value={heroTagline}
+              onChange={e => {
+                setIsHeroDirty(true);
+                setHeroTagline(e.target.value);
+              }}
+              placeholder="شركة المجد للمطابخ الحديثة... — البيضاء • طرابلس • بنغازي"
+              className="w-full px-4 py-2.5 bg-black/40 border border-brand-gold/30 rounded-xl text-xs text-brand-ivory focus:outline-none focus:border-brand-gold"
+            />
+          </div>
+
           <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
             {/* Direct Image Path / URL */}
             <div className="sm:col-span-8 space-y-1.5">
@@ -197,8 +232,11 @@ export const AdminHomepageTab: React.FC<Props> = ({ designs, settings }) => {
               <input
                 type="text"
                 value={heroImage}
-                onChange={e => setHeroImage(e.target.value)}
-                placeholder="./projects/p1.jpg أو رابط مباشر"
+                onChange={e => {
+                  setIsHeroDirty(true);
+                  setHeroImage(e.target.value);
+                }}
+                placeholder="./projects/p6.jpg أو رابط مباشر"
                 dir="ltr"
                 className="w-full px-4 py-2.5 bg-black/40 border border-brand-gold/30 rounded-xl text-xs font-mono text-brand-ivory focus:outline-none focus:border-brand-gold"
               />
@@ -231,7 +269,10 @@ export const AdminHomepageTab: React.FC<Props> = ({ designs, settings }) => {
                   <button
                     type="button"
                     key={d.id}
-                    onClick={() => setHeroImage(d.mainImage)}
+                    onClick={() => {
+                      setIsHeroDirty(true);
+                      setHeroImage(d.mainImage);
+                    }}
                     className={`relative aspect-video rounded-lg overflow-hidden border-2 transition-all ${
                       isSelected
                         ? 'border-brand-gold ring-2 ring-brand-gold/50 scale-105 shadow-md'
@@ -254,10 +295,20 @@ export const AdminHomepageTab: React.FC<Props> = ({ designs, settings }) => {
           <div className="pt-2 flex justify-end">
             <button
               type="submit"
-              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl font-bold text-xs bg-gradient-to-r from-brand-gold to-amber-500 text-brand-dark hover:brightness-110 shadow-lg shadow-brand-gold/20 transition-all"
+              disabled={isSavingHero}
+              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl font-bold text-xs bg-gradient-to-r from-brand-gold to-amber-500 text-brand-dark hover:brightness-110 shadow-lg shadow-brand-gold/20 transition-all disabled:opacity-60"
             >
-              <FloppyDisk size={16} weight="bold" />
-              <span>تطبيق وحفظ صورة البداية</span>
+              {isSavingHero ? (
+                <>
+                  <CircleNotch size={16} className="animate-spin" />
+                  <span>جاري رفع الصورة ونشرها...</span>
+                </>
+              ) : (
+                <>
+                  <FloppyDisk size={16} weight="bold" />
+                  <span>تطبيق ونشر صورة البداية لجميع الأجهزة</span>
+                </>
+              )}
             </button>
           </div>
         </form>

@@ -17,7 +17,7 @@ import {
 } from '@phosphor-icons/react';
 import { BeforeAfterItem } from '../../../types';
 import { adminStore } from '../../../services/adminStore';
-import { compressImageFile, isDataUrl, uploadImageToGitHub, getDataUrlSizeKb } from '../../../utils/imageOptimizer';
+import { compressImageFile, isDataUrl, getDataUrlSizeKb } from '../../../utils/imageOptimizer';
 
 interface Props {
   beforeAfterList: BeforeAfterItem[];
@@ -186,6 +186,7 @@ export const AdminBeforeAfterTab: React.FC<Props> = ({ beforeAfterList }) => {
         });
       }
 
+      await adminStore.triggerImmediateRemoteSync();
       setModalOpen(false);
     } catch (err: any) {
       console.error('Error saving before/after:', err);

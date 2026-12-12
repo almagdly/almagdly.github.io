@@ -2,9 +2,16 @@ import React, { useState } from 'react';
 import confetti from 'canvas-confetti';
 import { PaperPlaneTilt, WhatsappLogo, CheckCircle, UploadSimple, ShieldCheck } from '@phosphor-icons/react';
 import { getWhatsAppUrl, getProjectFormWhatsAppMessage, trackWhatsAppClick } from '../utils/whatsapp';
-import { adminStore } from '../services/adminStore';
+import { adminStore, DEFAULT_BRANCHES } from '../services/adminStore';
+import { useSiteSettings } from '../hooks/useAdminStore';
 
 export const ProjectRequestPage: React.FC = () => {
+  const settings = useSiteSettings();
+  const activeBranches = (
+    settings.branches && settings.branches.length > 0 ? settings.branches : DEFAULT_BRANCHES
+  ).filter(b => b.isActive !== false);
+  const citiesDisplay = activeBranches.map(b => b.city).join(' • ') || 'البيضاء • طرابلس • بنغازي';
+
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -58,7 +65,7 @@ export const ProjectRequestPage: React.FC = () => {
     }
   };
 
-  const whatsAppUrl = getWhatsAppUrl(getProjectFormWhatsAppMessage(formData));
+  const whatsAppUrl = getWhatsAppUrl(getProjectFormWhatsAppMessage(formData), settings.whatsapp);
 
   return (
     <div className="pt-28 pb-20 bg-brand-dark min-h-screen">
@@ -70,7 +77,7 @@ export const ProjectRequestPage: React.FC = () => {
             ابدأ <span className="text-gold-gradient">مشروعك</span> معنا
           </h1>
           <p className="text-xs sm:text-sm text-brand-ivory/70 mt-2.5 leading-relaxed font-light">
-            املأ بيانات مساحتك وسيقوم فريق شركة المجد في البيضاء بالتواصل معك لمناقشة التصميم وأخذ المقاسات بدقة
+            املأ بيانات مساحتك وسيقوم فريق شركة المجد في {citiesDisplay} بالتواصل معك لمناقشة التصميم وأخذ المقاسات بدقة
           </p>
         </div>
 
@@ -140,13 +147,29 @@ export const ProjectRequestPage: React.FC = () => {
                   <label className="block text-xs font-bold text-brand-gold mb-1.5">
                     المدينة أو المنطقة <span className="text-red-400">*</span>
                   </label>
+                  <div className="flex flex-wrap gap-1.5 mb-2">
+                    {activeBranches.map(branch => (
+                      <button
+                        type="button"
+                        key={branch.id}
+                        onClick={() => setFormData(prev => ({ ...prev, location: branch.city }))}
+                        className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition-all ${
+                          formData.location.trim() === branch.city
+                            ? 'bg-brand-gold text-brand-dark border-brand-gold'
+                            : 'bg-black/40 border-brand-gold/25 text-brand-champagne hover:border-brand-gold'
+                        }`}
+                      >
+                        {branch.city}
+                      </button>
+                    ))}
+                  </div>
                   <input
                     type="text"
                     required
                     name="location"
                     value={formData.location}
                     onChange={handleChange}
-                    placeholder="مثال: البيضاء، شحات، درنة، المرج، بنغازي..."
+                    placeholder="مثال: البيضاء، طرابلس، بنغازي..."
                     className="w-full bg-brand-dark/90 border border-brand-gold/20 focus:border-brand-gold rounded-xl px-4 py-2.5 text-xs sm:text-sm text-brand-ivory placeholder-brand-ivory/30 outline-none transition-all"
                   />
                 </div>
@@ -268,7 +291,7 @@ export const ProjectRequestPage: React.FC = () => {
               <div className="space-y-1.5">
                 <h3 className="text-xl font-bold text-brand-ivory">تم استلام طلبك بنجاح</h3>
                 <p className="text-xs text-brand-ivory/70 max-w-sm mx-auto leading-relaxed">
-                  شكراً لثقتكم بشركة المجد. سيقوم فريقنا بالبيضاء بمراجعة تفاصيل طلبك والتواصل معكم مباشرة.
+                  شكراً لثقتكم بشركة المجد ({citiesDisplay}). سيقوم فريقنا بمراجعة تفاصيل طلبك والتواصل معكم مباشرة.
                 </p>
               </div>
 

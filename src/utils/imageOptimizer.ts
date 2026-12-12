@@ -1,7 +1,7 @@
 /**
  * Image Optimization & Compression Utility
- * Resizes large camera photos to crisp, web-optimized JPEG/WebP formats
- * reducing 5MB-15MB phone photos down to ~40KB-90KB for instant storage and fast loading.
+ * Resizes large camera photos to crisp, web-optimized JPEG formats
+ * reducing 5MB-15MB phone photos down to ~45KB-110KB for instant storage and fast loading.
  */
 
 export interface CompressOptions {
@@ -42,14 +42,13 @@ export async function compressImageFile(
   options: CompressOptions = {}
 ): Promise<CompressResult> {
   const {
-    maxWidth = 1200,
+    maxWidth = 1280,
     maxHeight = 1000,
     quality = 0.78,
     maxSizeKb = 150,
   } = options;
 
   return new Promise((resolve, reject) => {
-    // 1. Create an object URL or FileReader
     const img = new Image();
     const objectUrl = URL.createObjectURL(file);
 
@@ -60,7 +59,6 @@ export async function compressImageFile(
         let width = img.naturalWidth || img.width;
         let height = img.naturalHeight || img.height;
 
-        // Calculate aspect-ratio preserved dimensions
         if (width > maxWidth || height > maxHeight) {
           const ratio = Math.min(maxWidth / width, maxHeight / height);
           width = Math.round(width * ratio);
@@ -76,19 +74,16 @@ export async function compressImageFile(
           throw new Error('Canvas 2D context not available');
         }
 
-        // Draw image with high quality smoothing
         ctx.imageSmoothingEnabled = true;
         ctx.imageSmoothingQuality = 'high';
         ctx.drawImage(img, 0, 0, width, height);
 
-        // First pass export
         let outputQuality = quality;
         let dataUrl = canvas.toDataURL('image/jpeg', outputQuality);
         let sizeKb = getDataUrlSizeKb(dataUrl);
 
-        // Adaptive step: if still above maxSizeKb, reduce quality / scale slightly
         if (sizeKb > maxSizeKb) {
-          outputQuality = Math.max(0.65, quality - 0.15);
+          outputQuality = Math.max(0.62, quality - 0.16);
           dataUrl = canvas.toDataURL('image/jpeg', outputQuality);
           sizeKb = getDataUrlSizeKb(dataUrl);
         }
@@ -115,9 +110,8 @@ export async function compressImageFile(
 }
 
 /**
- * Uploads a base64 image data URL directly to GitHub repository under uploads/
- * If successful, returns the relative repository path `./uploads/{filename}`.
- * If GitHub sync is not available or fails, returns null so the caller can keep the compressed dataUrl.
+ * Uploads a base64 image data URL directly to GitHub repository under public/uploads/{fileName}
+ * Returns the instant CDN raw URL (`https://raw.githubusercontent.com/...`) so all devices see it immediately!
  */
 export async function uploadImageToGitHub(
   dataUrl: string,
@@ -134,57 +128,46 @@ export async function uploadImageToGitHub(
     const base64Content = dataUrl.split(',')[1];
     if (!base64Content) return null;
 
-    const targets = [`docs/uploads/${fileName}`, `uploads/${fileName}`];
-    let anySuccess = false;
+    const cleanFileName = fileName.replace(/[^a-zA-Z0-9._-]/g, '-');
+    const filePath = `public/uploads/${cleanFileName}`;
 
-    for (const filePath of targets) {
-      try {
-        // Check existing sha if it exists
-        let sha: string | undefined;
-        try {
-          const checkRes = await fetch(
-            `https://api.github.com/repos/${repo}/contents/${filePath}?ref=${branch}`,
-            {
-              headers: {
-                Authorization: `Bearer ${githubToken}`,
-                Accept: 'application/vnd.github.v3+json',
-              },
-            }
-          );
-          if (checkRes.ok) {
-            const data = await checkRes.json();
-            sha = data.sha;
-          }
-        } catch {}
-
-        const putRes = await fetch(
-          `https://api.github.com/repos/${repo}/contents/${filePath}`,
-          {
-            method: 'PUT',
-            headers: {
-              Authorization: `Bearer ${githubToken}`,
-              'Content-Type': 'application/json',
-              Accept: 'application/vnd.github.v3+json',
-            },
-            body: JSON.stringify({
-              message: `upload image: ${filePath}`,
-              content: base64Content,
-              branch,
-              ...(sha ? { sha } : {}),
-            }),
-          }
-        );
-
-        if (putRes.ok) {
-          anySuccess = true;
+    let sha: string | undefined;
+    try {
+      const checkRes = await fetch(
+        `https://api.github.com/repos/${repo}/contents/${filePath}?ref=${branch}`,
+        {
+          headers: {
+            Authorization: `Bearer ${githubToken}`,
+            Accept: 'application/vnd.github.v3+json',
+          },
         }
-      } catch (e) {
-        console.warn(`Failed to upload ${filePath}:`, e);
+      );
+      if (checkRes.ok) {
+        const data = await checkRes.json();
+        sha = data.sha;
       }
-    }
+    } catch {}
 
-    if (anySuccess) {
-      return `./uploads/${fileName}`;
+    const putRes = await fetch(
+      `https://api.github.com/repos/${repo}/contents/${filePath}`,
+      {
+        method: 'PUT',
+        headers: {
+          Authorization: `Bearer ${githubToken}`,
+          'Content-Type': 'application/json',
+          Accept: 'application/vnd.github.v3+json',
+        },
+        body: JSON.stringify({
+          message: `upload image: ${filePath}`,
+          content: base64Content,
+          branch,
+          ...(sha ? { sha } : {}),
+        }),
+      }
+    );
+
+    if (putRes.ok) {
+      return `https://raw.githubusercontent.com/${repo}/${branch}/public/uploads/${cleanFileName}`;
     }
   } catch (err) {
     console.error('Error uploading image to GitHub:', err);

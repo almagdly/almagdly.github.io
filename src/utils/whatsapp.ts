@@ -30,7 +30,7 @@ export const getDesignInquiryMessage = (design: DesignItem): string => {
 
 export const getSimilarDesignInquiryMessage = (design: DesignItem): string => {
   return `السلام عليكم شركة المجد،
-أعجبني طراز تصميم "${design.title}" (${design.styleArabic}) وأود تصميم مساحة مشابهة له بمقاسات مخصصة لمنزلي في البيضاء/ليبيا.`;
+أعجبني طراز تصميم "${design.title}" (${design.styleArabic}) وأود تصميم مساحة مشابهة له بمقاسات مخصصة لمنزلي (البيضاء / طرابلس / بنغازي).`;
 };
 
 export const getBatchFavoritesMessage = (designs: DesignItem[]): string => {

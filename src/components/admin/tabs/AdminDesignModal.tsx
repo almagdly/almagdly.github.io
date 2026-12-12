@@ -221,6 +221,7 @@ export const AdminDesignModal: React.FC<Props> = ({
     }
 
     onSaveSuccess();
+    adminStore.triggerImmediateRemoteSync();
     onClose();
   };
 

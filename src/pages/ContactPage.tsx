@@ -1,8 +1,19 @@
 import React, { useState } from 'react';
-import { MapPin, Phone, Clock, WhatsappLogo, PaperPlaneTilt, CheckCircle, IdentificationCard, ArrowSquareOut } from '@phosphor-icons/react';
+import {
+  MapPin,
+  Phone,
+  Clock,
+  WhatsappLogo,
+  PaperPlaneTilt,
+  CheckCircle,
+  IdentificationCard,
+  ArrowSquareOut,
+  Star,
+} from '@phosphor-icons/react';
 import { getWhatsAppUrl, trackWhatsAppClick } from '../utils/whatsapp';
-import { adminStore } from '../services/adminStore';
+import { adminStore, DEFAULT_BRANCHES, DEFAULT_SOCIAL_ACCOUNTS } from '../services/adminStore';
 import { useSiteSettings } from '../hooks/useAdminStore';
+import { SocialPlatformIcon, getSocialPlatformColors } from '../components/ui/SocialPlatformIcon';
 
 export const ContactPage: React.FC = () => {
   const settings = useSiteSettings();
@@ -11,15 +22,25 @@ export const ContactPage: React.FC = () => {
   const [phone, setPhone] = useState('');
   const [message, setMessage] = useState('');
 
-  const facebookUrl = settings.facebookUrl;
-  const tiktokUrl = settings.tiktokUrl;
+  const activeBranches = (
+    settings.branches && settings.branches.length > 0 ? settings.branches : DEFAULT_BRANCHES
+  ).filter(b => b.isActive !== false);
 
+  const citiesDisplay = activeBranches.map(b => b.city).join(' • ') || 'البيضاء • طرابلس • بنغازي';
+
+  const activeSocials = (
+    settings.socialAccounts && settings.socialAccounts.length > 0
+      ? settings.socialAccounts
+      : DEFAULT_SOCIAL_ACCOUNTS
+  ).filter(a => a.isActive !== false && Boolean((a.url || '').trim()));
+
+  const allPhones = [settings.phone, ...(settings.additionalPhones || [])].filter(Boolean);
+  const extraWhatsapps = (settings.additionalWhatsapps || []).filter(w => w.isActive !== false && w.number.trim());
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
 
-    // Save contact inquiry in admin store
     adminStore.addInquiry({
       name: name || 'زائر الموقع',
       phone: phone || '',
@@ -32,55 +53,126 @@ export const ContactPage: React.FC = () => {
   return (
     <div className="pt-28 pb-20 bg-brand-dark min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-12">
           <h1 className="text-3xl sm:text-5xl font-extrabold text-brand-ivory tracking-tight font-arabic">
-            تواصل مع <span className="text-gold-gradient">المجد</span>
+            فروعنا وتواصل مع <span className="text-gold-gradient">المجد</span>
           </h1>
           <p className="text-xs sm:text-sm text-brand-ivory/70 mt-3 leading-relaxed font-light">
-            يسعدنا استقبالك في معرضنا بمدينة البيضاء أو الإجابة على استفساراتك هاتفياً وعبر واتساب وفيسبوك في أي وقت
+            نتشرف بخدمتكم في فروع ومناطق تواجدنا: <strong className="text-brand-champagne">{citiesDisplay}</strong>، والإجابة على كافة استفساراتكم عبر الهاتف وواتساب وحساباتنا الرسمية.
           </p>
         </div>
 
-        {/* Contact Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16">
-          
-          {/* Left Column: Contact Cards (5 cols) */}
-          <div className="lg:col-span-5 space-y-4">
-            
-            {/* Showroom info */}
-            <div className="p-5 rounded-2xl bg-brand-surface/50 border border-brand-gold/20 space-y-2.5">
-              <div className="w-9 h-9 rounded-xl bg-brand-gold/15 flex items-center justify-center text-brand-gold">
-                <MapPin size={20} weight="duotone" />
-              </div>
-              <h3 className="text-sm font-bold text-brand-ivory">المعرض والإدارة</h3>
-              <p className="text-xs text-brand-ivory/80 leading-relaxed font-medium">
-                {settings.address}
-              </p>
+        {/* Branches & Locations Showcase Grid */}
+        {activeBranches.length > 0 && (
+          <div className="mb-14">
+            <div className="flex items-center justify-between mb-5 border-b border-brand-gold/15 pb-3">
+              <h2 className="text-lg sm:text-xl font-bold text-brand-ivory flex items-center gap-2 font-arabic">
+                <MapPin size={22} weight="fill" className="text-brand-gold" />
+                <span>مواقعنا وفروع الشركة المعتمدة</span>
+              </h2>
+              <span className="text-xs text-brand-gold font-bold">{activeBranches.length} مواقع</span>
             </div>
 
-            {/* Direct Phone & WhatsApp */}
-            <div className="p-5 rounded-2xl bg-brand-surface/50 border border-brand-gold/20 space-y-2.5">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+              {activeBranches.map(branch => (
+                <div
+                  key={branch.id}
+                  className="p-6 rounded-2xl bg-brand-surface/55 border border-brand-gold/25 hover:border-brand-gold/55 transition-all shadow-lg flex flex-col justify-between space-y-4"
+                >
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/20 border border-brand-gold/35 text-brand-gold text-xs font-extrabold">
+                        <MapPin size={14} weight="fill" />
+                        <span>{branch.city}</span>
+                      </span>
+
+                      {branch.isHQ && (
+                        <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/35 text-amber-300 text-[10px] font-bold">
+                          <Star size={11} weight="fill" />
+                          <span>المقر الرئيسي</span>
+                        </span>
+                      )}
+                    </div>
+
+                    <h3 className="text-base font-bold text-brand-ivory font-arabic">{branch.name}</h3>
+                    <p className="text-xs text-brand-ivory/80 leading-relaxed">{branch.address}</p>
+
+                    {branch.workingHours && (
+                      <p className="text-[11px] text-brand-ivory/60 flex items-center gap-1.5 pt-1">
+                        <Clock size={13} className="text-brand-gold shrink-0" />
+                        <span>{branch.workingHours}</span>
+                      </p>
+                    )}
+                  </div>
+
+                  <div className="pt-3 border-t border-brand-gold/15 flex flex-wrap items-center gap-2">
+                    <a
+                      href={getWhatsAppUrl(
+                        `السلام عليكم شركة المجد (${branch.city})، أود الاستفسار عن تفصيل مطبخ / ديكور داخلي.`,
+                        branch.whatsapp || settings.whatsapp
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={trackWhatsAppClick}
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-[#25D366]/20 border border-[#25D366]/40 text-[#25D366] text-xs font-bold hover:bg-[#25D366]/30 transition-all whitespace-nowrap"
+                    >
+                      <WhatsappLogo size={16} weight="fill" />
+                      <span>واتساب {branch.city}</span>
+                    </a>
+
+                    {branch.phone && (
+                      <a
+                        href={`tel:${branch.phone.replace(/\s+/g, '')}`}
+                        className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-black/40 border border-brand-gold/30 text-brand-champagne text-xs font-mono hover:bg-brand-gold/15 transition-all"
+                        dir="ltr"
+                      >
+                        <Phone size={14} />
+                        <span>{branch.phone}</span>
+                      </a>
+                    )}
+
+                    {branch.mapUrl && (
+                      <a
+                        href={branch.mapUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs font-bold hover:bg-sky-500/25 transition-all"
+                      >
+                        <ArrowSquareOut size={14} />
+                        <span>الخريطة</span>
+                      </a>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Contact Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16">
+          {/* Left Column: Contact Cards (5 cols) */}
+          <div className="lg:col-span-5 space-y-4">
+            {/* Direct Phone & WhatsApp & Socials */}
+            <div className="p-5 rounded-2xl bg-brand-surface/50 border border-brand-gold/20 space-y-3">
               <div className="w-9 h-9 rounded-xl bg-brand-gold/15 flex items-center justify-center text-brand-gold">
                 <Phone size={20} weight="duotone" />
               </div>
-              <h3 className="text-sm font-bold text-brand-ivory">أرقام التواصل والاتصال</h3>
-              <div className="space-y-1 text-xs text-brand-ivory/90 font-mono" dir="ltr">
-                <p className="flex items-center justify-end gap-2 font-bold text-brand-champagne">
-                  <span>{settings.phone}</span>
-                </p>
-                <p className="flex items-center justify-end gap-2">
-                  <span>092 3741578</span>
-                </p>
-                <p className="flex items-center justify-end gap-2">
-                  <span>091 3769091</span>
-                </p>
+              <h3 className="text-sm font-bold text-brand-ivory">أرقام التواصل والاتصال الرسمية</h3>
+              <div className="space-y-1.5 text-xs text-brand-ivory/90 font-mono" dir="ltr">
+                {allPhones.map((num, idx) => (
+                  <p key={idx} className={`flex items-center justify-end gap-2 ${idx === 0 ? 'font-bold text-brand-champagne' : ''}`}>
+                    <a href={`tel:${num.replace(/\s+/g, '')}`} className="hover:text-brand-gold transition-colors">
+                      {num}
+                    </a>
+                  </p>
+                ))}
               </div>
 
               <div className="pt-2 flex flex-col gap-2">
                 <a
-                  href={getWhatsAppUrl('السلام عليكم شركة المجد للمطابخ الحديثة و PVC')}
+                  href={getWhatsAppUrl('السلام عليكم شركة المجد للمطابخ الحديثة و PVC', settings.whatsapp)}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={trackWhatsAppClick}
@@ -90,30 +182,36 @@ export const ContactPage: React.FC = () => {
                   <span>محادثة واستفسار عبر واتساب</span>
                 </a>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {extraWhatsapps.map(wa => (
                   <a
-                    href={tiktokUrl}
+                    key={wa.id}
+                    href={getWhatsAppUrl('السلام عليكم شركة المجد للمطابخ الحديثة و PVC', wa.number)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-black/70 border border-brand-gold/40 text-brand-ivory hover:text-brand-champagne text-xs font-bold hover:bg-black/90 transition-all group"
+                    onClick={trackWhatsAppClick}
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold hover:bg-emerald-500/25 transition-all w-full"
                   >
-                    <svg className="w-4 h-4 fill-current text-brand-gold group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
-                      <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
-                    </svg>
-                    <span>صفحة تيك توك (@almajdone)</span>
+                    <WhatsappLogo size={16} weight="fill" />
+                    <span>{wa.label}</span>
                   </a>
+                ))}
 
-                  <a
-                    href={facebookUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-[#1877F2]/20 border border-[#1877F2]/40 text-[#1877F2] text-xs font-bold hover:bg-[#1877F2]/30 transition-all"
-                  >
-                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-                    </svg>
-                    <span>فيسبوك (13k+ متابع)</span>
-                  </a>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                  {activeSocials.map(acc => {
+                    const colors = getSocialPlatformColors(acc.platform);
+                    return (
+                      <a
+                        key={acc.id}
+                        href={acc.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl border text-xs font-bold transition-all ${colors.bg} ${colors.border} ${colors.text} ${colors.hoverBg}`}
+                      >
+                        <SocialPlatformIcon platform={acc.platform} size={16} />
+                        <span className="truncate">{acc.label}</span>
+                      </a>
+                    );
+                  })}
                 </div>
               </div>
             </div>
@@ -124,9 +222,7 @@ export const ContactPage: React.FC = () => {
                 <Clock size={20} weight="duotone" />
               </div>
               <h3 className="text-sm font-bold text-brand-ivory">ساعات العمل الرسمية</h3>
-              <p className="text-xs text-brand-ivory/80 font-medium">
-                {settings.workingHours}
-              </p>
+              <p className="text-xs text-brand-ivory/80 font-medium">{settings.workingHours}</p>
             </div>
 
             {/* Official Business Card Showcase */}
@@ -171,16 +267,13 @@ export const ContactPage: React.FC = () => {
                 </div>
               </a>
             </div>
-
           </div>
 
           {/* Right Column: Contact Form (7 cols) */}
           <div className="lg:col-span-7 bg-brand-surface/60 border border-brand-gold/30 rounded-3xl p-6 sm:p-8 shadow-luxury backdrop-blur-xl">
-            <h3 className="text-lg font-bold text-brand-ivory mb-1 font-arabic">
-              أرسل لنا استفسارك مباشرة
-            </h3>
+            <h3 className="text-lg font-bold text-brand-ivory mb-1 font-arabic">أرسل لنا استفسارك مباشرة</h3>
             <p className="text-xs text-brand-ivory/60 mb-5">
-              سيتواصل معك فريق شركة المجد في أقرب وقت
+              سيتواصل معك فريق شركة المجد ({citiesDisplay}) في أقرب وقت
             </p>
 
             {!submitted ? (
@@ -217,7 +310,7 @@ export const ContactPage: React.FC = () => {
                     required
                     value={message}
                     onChange={e => setMessage(e.target.value)}
-                    placeholder="مطابخ حديثة، أبواب ونوافذ PVC، غرف نوم، ديكور داخلي..."
+                    placeholder="مطابخ حديثة، أبواب ونوافذ PVC، غرف نوم، ديكور داخلي... (حدد مدينتك: البيضاء، طرابلس، بنغازي)"
                     className="w-full bg-brand-dark/90 border border-brand-gold/20 focus:border-brand-gold rounded-xl p-3 text-xs sm:text-sm text-brand-ivory outline-none"
                   />
                 </div>
@@ -233,13 +326,16 @@ export const ContactPage: React.FC = () => {
             ) : (
               <div className="py-8 text-center space-y-4">
                 <CheckCircle size={36} weight="fill" className="text-emerald-400 mx-auto" />
-                <h4 className="text-base font-bold text-brand-ivory">تم إرسال رسالتك بنجاح</h4>
+                <h4 className="text-base font-bold text-brand-ivory">تم حفظ رسالتك بنجاح</h4>
                 <p className="text-xs text-brand-ivory/70 max-w-sm mx-auto leading-relaxed">
-                  شكراً لتواصلك مع شركة المجد بالبيضاء. يمكنك أيضاً إرسال الرسالة مباشرة عبر واتساب للرد الفوري:
+                  شكراً لتواصلك مع شركة المجد ({citiesDisplay}). أرسل رسالتك الآن مباشرة عبر واتساب ليصلك الرد الفوري من مهندسينا:
                 </p>
                 <div>
                   <a
-                    href={getWhatsAppUrl(`رسالة تواصل جديدة عبر الموقع:\nالاسم: ${name}\nرقم الهاتف: ${phone}\nالرسالة: ${message}`)}
+                    href={getWhatsAppUrl(
+                      `رسالة تواصل جديدة عبر الموقع:\nالاسم: ${name}\nرقم الهاتف: ${phone}\nالرسالة: ${message}`,
+                      settings.whatsapp
+                    )}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={trackWhatsAppClick}
@@ -252,9 +348,7 @@ export const ContactPage: React.FC = () => {
               </div>
             )}
           </div>
-
         </div>
-
       </div>
     </div>
   );

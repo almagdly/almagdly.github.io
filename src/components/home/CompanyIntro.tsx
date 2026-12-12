@@ -2,11 +2,22 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, MapPin, ShieldCheck, WhatsappLogo } from '@phosphor-icons/react';
 import logoImg from '../../assets/logo.png';
-import { getWhatsAppUrl } from '../../utils/whatsapp';
+import { getWhatsAppUrl, trackWhatsAppClick } from '../../utils/whatsapp';
 import { getProjectImage } from '../../utils/assetHelper';
+import { useSiteSettings } from '../../hooks/useAdminStore';
+import { DEFAULT_BRANCHES } from '../../services/adminStore';
 
 export const CompanyIntro: React.FC = () => {
-  const whatsAppUrl = getWhatsAppUrl('السلام عليكم شركة المجد، أود التعرف أكثر على خدماتكم في تصميم المطابخ وغرف النوم والديكورات الداخلية.');
+  const settings = useSiteSettings();
+  const activeBranches = (settings.branches && settings.branches.length > 0 ? settings.branches : DEFAULT_BRANCHES).filter(
+    b => b.isActive !== false
+  );
+  const hqBranch = activeBranches.find(b => b.isHQ) || activeBranches[0];
+  const citiesDisplay = activeBranches.map(b => b.city).join(' • ') || 'البيضاء • طرابلس • بنغازي';
+  const whatsAppUrl = getWhatsAppUrl(
+    'السلام عليكم شركة المجد، أود التعرف أكثر على خدماتكم في تصميم المطابخ وغرف النوم والديكورات الداخلية.',
+    settings.whatsapp
+  );
 
   return (
     <section id="company-intro" className="py-16 sm:py-24 bg-brand-surface/20 border-t border-brand-gold/15 relative overflow-hidden">
@@ -24,12 +35,12 @@ export const CompanyIntro: React.FC = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-black/20" />
               
               {/* Location badge on image */}
-              <div className="absolute bottom-4 right-4 left-4 p-3 rounded-2xl bg-brand-dark/90 backdrop-blur-md border border-brand-gold/30 flex items-center justify-between shadow-xl">
-                <div className="flex items-center gap-2 text-xs font-semibold text-brand-ivory">
-                  <MapPin size={16} weight="duotone" className="text-brand-gold" />
-                  <span>البيضاء — شارع القهاوي (بالقرب من قرطاسية بغداد)</span>
+              <div className="absolute bottom-4 right-4 left-4 p-3 rounded-2xl bg-brand-dark/90 backdrop-blur-md border border-brand-gold/30 flex items-center justify-between gap-2 shadow-xl">
+                <div className="flex items-center gap-2 text-xs font-semibold text-brand-ivory min-w-0">
+                  <MapPin size={16} weight="duotone" className="text-brand-gold shrink-0" />
+                  <span className="truncate">{hqBranch ? hqBranch.address : 'البيضاء — شارع القهاوي'} ({citiesDisplay})</span>
                 </div>
-                <span className="text-[10px] text-brand-champagne font-bold px-2 py-0.5 rounded-md bg-brand-surface border border-brand-gold/20">
+                <span className="text-[10px] text-brand-champagne font-bold px-2 py-0.5 rounded-md bg-brand-surface border border-brand-gold/20 shrink-0">
                   PVC | MDF
                 </span>
               </div>
@@ -63,22 +74,22 @@ export const CompanyIntro: React.FC = () => {
             </div>
 
             <h2 className="text-2xl sm:text-4xl font-extrabold text-brand-ivory leading-tight font-arabic">
-              الريادة في صناعة <span className="text-gold-gradient">المطابخ والديكورات الداخلية</span> بمدينة البيضاء
+              الريادة في صناعة <span className="text-gold-gradient">المطابخ والديكورات الداخلية</span> في {citiesDisplay}
             </h2>
 
             <p className="text-xs sm:text-sm text-brand-ivory/80 leading-relaxed font-light">
-              شركة المجد متخصصة في صناعة وتفصيل المطابخ العصرية، غرف النوم الفاخرة، خزائن الملابس ودريسنج روم، والأبواب والنوافذ والديكورات الداخلية المتكاملة (PVC | MDF). نجمع بين الفخامة المعمارية، المتانة الفائقة، والالتزام بأدق التفاصيل الهندسية لتحصل على مساحة استثنائية تدوم لسنوات.
+              شركة المجد متخصصة في صناعة وتفصيل المطابخ العصرية، غرف النوم الفاخرة، خزائن الملابس ودريسنج روم، والأبواب والنوافذ والديكورات الداخلية المتكاملة (PVC | MDF). نخدم عملاءنا بفروعنا في <strong className="text-brand-champagne">{citiesDisplay}</strong> وكافة المدن الليبية بأعلى معايير الجودة والإتقان.
             </p>
 
-            {/* Quick trust badges */}
+            {/* Quick trust badges + Branches */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
               <div className="p-3.5 rounded-xl bg-brand-surface/40 border border-brand-gold/15 flex items-center gap-2.5">
                 <ShieldCheck size={20} weight="duotone" className="text-brand-gold shrink-0" />
                 <span className="text-xs font-bold text-brand-ivory">خامات أصلية وضمان تشطيب معتمد</span>
               </div>
               <div className="p-3.5 rounded-xl bg-brand-surface/40 border border-brand-gold/15 flex items-center gap-2.5">
-                <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
-                <span className="text-xs font-bold text-brand-ivory">استشارات هندسية ومعاينات ميدانية</span>
+                <MapPin size={20} weight="duotone" className="text-emerald-400 shrink-0" />
+                <span className="text-xs font-bold text-brand-ivory">فروع وخدمة ميدانية: {citiesDisplay}</span>
               </div>
             </div>
 
@@ -88,7 +99,7 @@ export const CompanyIntro: React.FC = () => {
                 to="/about"
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-brand-surface border border-brand-gold/30 hover:border-brand-gold text-brand-ivory text-xs font-bold transition-all shadow-md"
               >
-                <span>عن الشركة وفلسفتنا</span>
+                <span>عن الشركة وفروعنا</span>
                 <ArrowLeft size={14} weight="bold" />
               </Link>
 
@@ -96,6 +107,7 @@ export const CompanyIntro: React.FC = () => {
                 href={whatsAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={trackWhatsAppClick}
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-[#25D366]/20 border border-[#25D366]/40 text-[#25D366] text-xs font-bold hover:bg-[#25D366]/30 transition-all"
               >
                 <WhatsappLogo size={16} weight="fill" />

@@ -7,10 +7,12 @@ import { FilterBar } from '../components/gallery/FilterBar';
 import { MobileFilterDrawer } from '../components/gallery/MobileFilterDrawer';
 import { FullscreenViewer } from '../components/viewer/FullscreenViewer';
 import { ImageSquare, WhatsappLogo, Sparkle } from '@phosphor-icons/react';
-import { trackWhatsAppClick } from '../utils/whatsapp';
+import { trackWhatsAppClick, getWhatsAppUrl } from '../utils/whatsapp';
+import { useSiteSettings } from '../hooks/useAdminStore';
 
 export const DesignsPage: React.FC = () => {
   const designsData = useAdminDesigns();
+  const settings = useSiteSettings();
   const [searchParams, setSearchParams] = useSearchParams();
 
   // URL State initialization
@@ -170,7 +172,7 @@ export const DesignsPage: React.FC = () => {
 
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
                 <a
-                  href={`https://wa.me/218945919679?text=${encodeURIComponent('السلام عليكم شركة المجد، أود الاستفسار وطلب كتالوج وتصاميم شركة المجد')}`}
+                  href={getWhatsAppUrl('السلام عليكم شركة المجد، أود الاستفسار وطلب كتالوج وتصاميم شركة المجد', settings.whatsapp)}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={trackWhatsAppClick}

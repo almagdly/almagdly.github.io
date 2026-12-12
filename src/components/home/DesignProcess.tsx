@@ -12,7 +12,13 @@ import {
   ArrowLeft 
 } from '@phosphor-icons/react';
 
+import { useSiteSettings } from '../../hooks/useAdminStore';
+import { DEFAULT_BRANCHES } from '../../services/adminStore';
+
 export const DesignProcess: React.FC = () => {
+  const settings = useSiteSettings();
+  const activeBranches = (settings.branches && settings.branches.length > 0 ? settings.branches : DEFAULT_BRANCHES).filter(b => b.isActive !== false);
+  const citiesList = activeBranches.map(b => b.city).join('، ') || 'البيضاء، طرابلس، بنغازي';
   const steps = [
     {
       num: '01',
@@ -25,7 +31,7 @@ export const DesignProcess: React.FC = () => {
       num: '02',
       title: 'رفع المقاسات الميدانية',
       titleEn: 'Measurements',
-      desc: 'زيارة موقعك بالبيضاء وتحديد الأبعاد بدقة مليمترية كاملة.',
+      desc: `زيارة موقعك في ${citiesList} وتحديد الأبعاد بدقة مليمترية كاملة.`,
       icon: <Ruler size={24} weight="duotone" />
     },
     {
@@ -81,7 +87,7 @@ export const DesignProcess: React.FC = () => {
             لماذا تختار <span className="text-gold-gradient">المجد</span>؟
           </h2>
           <p className="text-xs sm:text-sm text-brand-ivory/70 mt-2 font-light">
-            معايير احترافية تجعلنا الخيار الأول لأهلنا في مدينة البيضاء وليبيا
+            معايير احترافية تجعلنا الخيار الأول لعملائنا في {citiesList} وكافة مدن ليبيا
           </p>
         </div>
 
