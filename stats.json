@@ -1,26 +1,37 @@
 {
-  "totalVisits": 2,
-  "todayVisits": 2,
+  "totalVisits": 3,
+  "todayVisits": 3,
   "lastVisitDate": "2026-12-15",
   "uniqueVisitors": 0,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 1,
+    "home": 2,
     "designs": 1
   },
   "devices": {
-    "mobile": 2,
+    "mobile": 3,
     "desktop": 0,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 2
+    "البيضاء": 3
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 1,
+    "زيارة مباشرة (Direct)": 2,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797360395528-k2hh",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-15T18:46:35.528Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797336325546-sgpq",
       "city": "البيضاء",
