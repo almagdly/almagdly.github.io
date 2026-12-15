@@ -1,24 +1,37 @@
 {
-  "totalVisits": 1,
-  "todayVisits": 1,
+  "totalVisits": 2,
+  "todayVisits": 2,
   "lastVisitDate": "2026-12-15",
   "uniqueVisitors": 0,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 1
+    "home": 1,
+    "designs": 1
   },
   "devices": {
-    "mobile": 1,
+    "mobile": 2,
     "desktop": 0,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 1
+    "البيضاء": 2
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 1
+    "زيارة مباشرة (Direct)": 1,
+    "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797336325546-sgpq",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "بحث جوجل (Google)",
+      "sourceDetail": "محرك بحث Google",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-15T12:05:25.546Z",
+      "page": "معرض الأعمال"
+    },
     {
       "id": "vlog-1797332724200-efyw",
       "city": "البيضاء",
