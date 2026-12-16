@@ -1,26 +1,38 @@
 {
-  "totalVisits": 4,
-  "todayVisits": 4,
-  "lastVisitDate": "2026-12-15",
-  "uniqueVisitors": 0,
+  "totalVisits": 5,
+  "todayVisits": 1,
+  "lastVisitDate": "2026-12-16",
+  "uniqueVisitors": 1,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 3,
+    "home": 4,
     "designs": 1
   },
   "devices": {
     "mobile": 4,
-    "desktop": 0,
+    "desktop": 1,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 4
+    "البيضاء": 4,
+    "Dallas": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 3,
+    "زيارة مباشرة (Direct)": 4,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797418524905-lsx4",
+      "city": "Dallas",
+      "region": "Texas",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-16T10:55:24.905Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797366912626-8igy",
       "city": "البيضاء",
