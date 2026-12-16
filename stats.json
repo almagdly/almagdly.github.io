@@ -1,27 +1,38 @@
 {
-  "totalVisits": 5,
-  "todayVisits": 1,
+  "totalVisits": 6,
+  "todayVisits": 2,
   "lastVisitDate": "2026-12-16",
   "uniqueVisitors": 1,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 4,
+    "home": 5,
     "designs": 1
   },
   "devices": {
-    "mobile": 4,
+    "mobile": 5,
     "desktop": 1,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 4,
+    "البيضاء": 5,
     "Dallas": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 4,
+    "زيارة مباشرة (Direct)": 5,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797430653979-e1ll",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-16T14:17:33.979Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797418524905-lsx4",
       "city": "Dallas",
