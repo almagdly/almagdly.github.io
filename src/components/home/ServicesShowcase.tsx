@@ -63,7 +63,7 @@ export const ServicesShowcase: React.FC = () => {
           {servicesData.map(service => (
             <div
               key={service.id}
-              className="group rounded-2xl overflow-hidden bg-brand-surface/30 border border-brand-gold/20 hover:border-brand-gold/60 transition-all duration-400 flex flex-col justify-between shadow-lg hover:shadow-2xl"
+              className="group luxury-sheen rounded-2xl overflow-hidden glass-card glass-card-hover flex flex-col justify-between shadow-luxury"
             >
               {/* Service Visual Image */}
               <div className="relative h-48 overflow-hidden">

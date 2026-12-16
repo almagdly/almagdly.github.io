@@ -1,6 +1,7 @@
 import React from 'react';
 import { CategoryType, StyleType, ColorType, SpaceType, SortType } from '../../types';
 import { SlidersHorizontal, Check, ArrowsDownUp, ArrowClockwise } from '@phosphor-icons/react';
+import { useAdminDesigns } from '../../hooks/useAdminStore';
 
 interface FilterBarProps {
   selectedCategory: CategoryType;
@@ -33,12 +34,16 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   onResetFilters,
   activeFilterCount,
 }) => {
-  const categories: { id: CategoryType; label: string; badge?: string }[] = [
-    { id: 'kitchens', label: 'مطابخ حديثة', badge: '66' },
-    { id: 'bedrooms', label: 'غرف نوم فاخرة', badge: '27' },
-    { id: 'wardrobes', label: 'خزائن وغرف غسيل', badge: '20' },
-    { id: 'interior-design', label: 'ديكورات وتصميم صالات', badge: '20' },
-    { id: 'pvc-doors', label: 'أبواب ونوافذ و PVC', badge: '39' },
+  const designs = useAdminDesigns();
+
+  const countFor = (cat: CategoryType) => designs.filter(d => d.category === cat).length;
+
+  const categories: { id: CategoryType; label: string; count: number }[] = [
+    { id: 'kitchens', label: 'مطابخ حديثة', count: countFor('kitchens') },
+    { id: 'bedrooms', label: 'غرف نوم فاخرة', count: countFor('bedrooms') },
+    { id: 'wardrobes', label: 'خزائن وغرف غسيل', count: countFor('wardrobes') },
+    { id: 'interior-design', label: 'ديكورات وتصميم صالات', count: countFor('interior-design') },
+    { id: 'pvc-doors', label: 'أبواب ونوافذ و PVC', count: countFor('pvc-doors') },
   ];
 
   const styles: { id: StyleType | 'all'; label: string }[] = [
@@ -70,7 +75,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
 
   return (
     <div className="space-y-4">
-      {/* Top Main Category Pills with Clear High-Contrast Badges */}
+      {/* Top Main Category Pills with Live Dynamic Counts */}
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 overflow-x-auto pb-2 scrollbar-none max-w-full">
           {categories.map(cat => {
@@ -81,22 +86,20 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                 onClick={() => onSelectCategory(cat.id)}
                 className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl text-xs sm:text-sm font-bold shrink-0 transition-all ${
                   isSelected
-                    ? 'bg-gradient-to-r from-brand-gold via-brand-champagne to-brand-gold text-brand-dark shadow-luxury-gold ring-2 ring-brand-gold/50 scale-[1.03]'
+                    ? 'bg-gradient-to-r from-brand-gold via-brand-champagne to-brand-gold text-brand-dark shadow-luxury-gold ring-2 ring-brand-gold/50 scale-[1.02]'
                     : 'bg-brand-surface/80 text-brand-ivory/90 hover:text-brand-champagne hover:bg-brand-surface border border-brand-gold/25 hover:border-brand-gold/50'
                 }`}
               >
                 <span>{cat.label}</span>
-                {cat.badge && (
-                  <span
-                    className={`px-2 py-0.5 rounded-full text-[11px] font-black transition-colors ${
-                      isSelected
-                        ? 'bg-brand-dark/90 text-brand-gold'
-                        : 'bg-brand-gold/15 text-brand-gold border border-brand-gold/30'
-                    }`}
-                  >
-                    {cat.badge}
-                  </span>
-                )}
+                <span
+                  className={`px-2 py-0.5 rounded-full text-[11px] font-black font-mono transition-colors ${
+                    isSelected
+                      ? 'bg-brand-dark/90 text-brand-gold'
+                      : 'bg-brand-gold/15 text-brand-gold border border-brand-gold/30'
+                  }`}
+                >
+                  {cat.count}
+                </span>
               </button>
             );
           })}
@@ -106,7 +109,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
         {onOpenMobileFilters && (
           <button
             onClick={onOpenMobileFilters}
-            className="lg:hidden flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-surface border border-brand-gold/30 text-xs font-semibold text-brand-ivory shrink-0 hover:text-brand-gold"
+            className="lg:hidden flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-brand-surface border border-brand-gold/30 text-xs font-semibold text-brand-ivory shrink-0 hover:text-brand-gold"
           >
             <SlidersHorizontal size={16} weight="bold" className="text-brand-gold" />
             <span>فلترة</span>
@@ -120,7 +123,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
       </div>
 
       {/* Desktop Detailed Filter Toolbar */}
-      <div className="hidden lg:flex items-center justify-between gap-4 p-4 rounded-2xl bg-brand-surface/40 border border-brand-gold/15 backdrop-blur-md">
+      <div className="hidden lg:flex items-center justify-between gap-4 p-4 rounded-2xl glass-card">
         <div className="flex items-center gap-3 flex-wrap">
           {/* Style Dropdown */}
           <div className="flex items-center gap-2">
@@ -138,7 +141,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             </select>
           </div>
 
-          {/* Color filter swatch pills or notice */}
+          {/* Color filter swatch pills */}
           {selectedCategory === 'kitchens' || selectedCategory === 'bedrooms' ? (
             <div className="flex items-center gap-2">
               <span className="text-xs text-brand-ivory/60">اللون:</span>
@@ -187,7 +190,6 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             </select>
           </div>
 
-          {/* Reset Filters button if active */}
           {activeFilterCount > 0 && (
             <button
               onClick={onResetFilters}

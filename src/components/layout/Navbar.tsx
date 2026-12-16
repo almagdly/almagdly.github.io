@@ -1,13 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Heart, List, Sparkle } from '@phosphor-icons/react';
+import { Heart, List, Sparkle, MagnifyingGlass } from '@phosphor-icons/react';
 import { useFavorites } from '../../context/FavoritesContext';
 import { MobileMenu } from './MobileMenu';
+import { SearchModal } from '../gallery/SearchModal';
 import logoImg from '../../assets/logo.png';
 
 export const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const { favoriteIds } = useFavorites();
   const location = useLocation();
 
@@ -18,9 +20,20 @@ export const Navbar: React.FC = () => {
       setIsScrolled(window.scrollY > 30);
     };
 
+    const handleShortcut = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setIsSearchOpen(prev => !prev);
+      }
+    };
+
     window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('keydown', handleShortcut);
     handleScroll();
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('keydown', handleShortcut);
+    };
   }, []);
 
   const navLinks = [
@@ -39,23 +52,21 @@ export const Navbar: React.FC = () => {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 h-[72px] flex items-center transition-all duration-400 ${
+        className={`fixed top-0 left-0 right-0 z-40 h-[72px] flex items-center transition-all duration-300 ${
           isScrolled || !isHome
-            ? 'bg-brand-dark/95 backdrop-blur-md border-b border-brand-gold/20 shadow-luxury'
-            : 'bg-gradient-to-b from-black/80 via-black/40 to-transparent'
+            ? 'glass-nav shadow-luxury'
+            : 'bg-gradient-to-b from-black/80 via-black/45 to-transparent'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex items-center justify-between">
-          
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex items-center justify-between gap-3">
           {/* Brand Identity */}
-          <Link to="/" className="flex items-center gap-3 group py-1">
+          <Link to="/" className="flex items-center gap-3 group py-1 shrink-0">
             <div className="relative flex items-center justify-center shrink-0 py-1">
               <img
                 src={logoImg}
                 alt="شركة المجد للمطابخ الحديثة و PVC"
                 className="h-10 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               />
-              {/* Subtle gold beam beneath logo on hover */}
               <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-4/5 h-[2px] bg-gradient-to-r from-transparent via-brand-gold/80 to-transparent rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-[1px] pointer-events-none" />
               <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-full h-3 bg-brand-gold/25 rounded-full blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
             </div>
@@ -75,7 +86,7 @@ export const Navbar: React.FC = () => {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1.5">
+          <nav className="hidden lg:flex items-center gap-1 p-1 rounded-2xl bg-black/25 border border-brand-gold/15 backdrop-blur-md">
             {navLinks.map(link => {
               const active = isActive(link.path);
               return (
@@ -84,7 +95,7 @@ export const Navbar: React.FC = () => {
                   to={link.path}
                   className={`relative px-4 py-2 text-xs font-semibold tracking-wide transition-all rounded-xl ${
                     active
-                      ? 'text-brand-gold bg-brand-surface/70'
+                      ? 'text-brand-gold bg-brand-surface/85 shadow-sm'
                       : 'text-brand-ivory/80 hover:text-brand-champagne hover:bg-brand-surface/40'
                   }`}
                 >
@@ -98,18 +109,30 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Right Action Bar */}
-          <div className="flex items-center gap-2 sm:gap-3">
+          <div className="flex items-center gap-1.5 sm:gap-2.5">
+            {/* Quick Search Button */}
+            <button
+              type="button"
+              onClick={() => setIsSearchOpen(true)}
+              className="p-2 sm:px-3 sm:py-2 rounded-xl text-brand-ivory/80 hover:text-brand-gold bg-black/30 hover:bg-brand-surface/80 border border-brand-gold/20 hover:border-brand-gold/40 transition-all flex items-center gap-1.5"
+              aria-label="بحث سريع في التصاميم"
+              title="بحث في التصاميم (Ctrl + K)"
+            >
+              <MagnifyingGlass size={18} weight="bold" className="text-brand-gold" />
+              <span className="hidden md:inline text-xs font-medium text-brand-champagne/90">بحث</span>
+            </button>
+
             {/* Favorites Link with Counter */}
             <Link
               to="/favorites"
-              className="relative p-2 rounded-xl text-brand-ivory/80 hover:text-brand-gold hover:bg-brand-surface/80 border border-transparent hover:border-brand-gold/20 transition-all flex items-center gap-1.5"
+              className="relative p-2 rounded-xl text-brand-ivory/80 hover:text-brand-gold hover:bg-brand-surface/80 border border-transparent hover:border-brand-gold/25 transition-all flex items-center gap-1.5"
               aria-label="المفضلة"
               title="تصاميمي المفضلة"
             >
               <Heart
                 size={20}
-                weight={favoriteIds.length > 0 ? "fill" : "regular"}
-                className={favoriteIds.length > 0 ? "text-brand-gold" : ""}
+                weight={favoriteIds.length > 0 ? 'fill' : 'regular'}
+                className={favoriteIds.length > 0 ? 'text-brand-gold' : ''}
               />
               {favoriteIds.length > 0 && (
                 <span className="w-4 h-4 rounded-full bg-brand-gold text-brand-dark text-[10px] font-bold flex items-center justify-center">
@@ -121,7 +144,7 @@ export const Navbar: React.FC = () => {
             {/* Prominent CTA Button ("Start Your Project") */}
             <Link
               to="/request"
-              className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-brand-gold via-brand-champagne to-brand-gold text-brand-dark shadow-luxury-gold hover:opacity-95 hover:scale-[1.02] active:scale-[0.98] transition-all whitespace-nowrap"
+              className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-brand-gold via-brand-champagne to-brand-gold text-brand-dark shadow-luxury-gold hover:opacity-95 hover:scale-[1.02] active:scale-[0.98] transition-all whitespace-nowrap luxury-sheen"
             >
               <Sparkle size={14} weight="fill" className="text-brand-dark" />
               <span>ابدأ مشروعك</span>
@@ -130,13 +153,12 @@ export const Navbar: React.FC = () => {
             {/* Mobile Menu Trigger */}
             <button
               onClick={() => setIsMobileMenuOpen(true)}
-              className="lg:hidden p-2 rounded-xl text-brand-ivory hover:text-brand-gold hover:bg-brand-surface/80 border border-brand-gold/20 transition-all"
+              className="lg:hidden p-2 rounded-xl text-brand-ivory hover:text-brand-gold hover:bg-brand-surface/80 border border-brand-gold/25 transition-all"
               aria-label="القائمة الرئيسية"
             >
               <List size={22} weight="bold" />
             </button>
           </div>
-
         </div>
       </header>
 
@@ -147,6 +169,9 @@ export const Navbar: React.FC = () => {
         navLinks={navLinks}
         favoriteCount={favoriteIds.length}
       />
+
+      {/* Global Quick Search Modal */}
+      <SearchModal isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
     </>
   );
 };

@@ -76,7 +76,15 @@ export const AdminHeader: React.FC<Props> = ({
             <h1 className="text-sm sm:text-base font-bold text-brand-ivory leading-tight font-arabic">
               إدارة شركة المجد
             </h1>
-            <span className="text-[10px] text-brand-gold font-medium">لوحة التحكم المركزية</span>
+            <div className="flex items-center gap-1.5">
+              <span className="relative flex h-2 w-2">
+                <span className={`animate-ping absolute inline-flex h-full w-full rounded-full opacity-75 ${isPublishing ? 'bg-amber-400' : 'bg-emerald-400'}`} />
+                <span className={`relative inline-flex rounded-full h-2 w-2 ${isPublishing ? 'bg-amber-400' : 'bg-emerald-400'}`} />
+              </span>
+              <span className="text-[10px] text-brand-gold font-medium">
+                {isPublishing ? 'جاري المزامنة...' : 'لوحة التحكم المتزامنة'}
+              </span>
+            </div>
           </div>
         </div>
       </div>
