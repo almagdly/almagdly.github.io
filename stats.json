@@ -1,29 +1,41 @@
 {
-  "totalVisits": 11,
-  "todayVisits": 2,
+  "totalVisits": 12,
+  "todayVisits": 3,
   "lastVisitDate": "2026-12-17",
-  "uniqueVisitors": 5,
+  "uniqueVisitors": 6,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 9,
+    "home": 10,
     "designs": 2
   },
   "devices": {
     "mobile": 8,
-    "desktop": 3,
+    "desktop": 4,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 5,
     "Dallas": 2,
     "طرابلس": 3,
-    "Kane": 1
+    "Kane": 1,
+    "Washington": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 10,
+    "زيارة مباشرة (Direct)": 11,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797473199306-aki1",
+      "city": "Washington",
+      "region": "District of Columbia",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-17T02:06:39.306Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797472806873-xpyk",
       "city": "Kane",
