@@ -1,16 +1,16 @@
 {
-  "totalVisits": 13,
-  "todayVisits": 4,
+  "totalVisits": 14,
+  "todayVisits": 5,
   "lastVisitDate": "2026-12-17",
-  "uniqueVisitors": 7,
+  "uniqueVisitors": 8,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 11,
+    "home": 12,
     "designs": 2
   },
   "devices": {
     "mobile": 8,
-    "desktop": 5,
+    "desktop": 6,
     "tablet": 0
   },
   "cities": {
@@ -19,13 +19,25 @@
     "طرابلس": 3,
     "Kane": 1,
     "Washington": 1,
-    "San Jose": 1
+    "San Jose": 1,
+    "Boardman": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 12,
+    "زيارة مباشرة (Direct)": 13,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797483584255-jwac",
+      "city": "Boardman",
+      "region": "Oregon",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-17T04:59:44.255Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797481526468-28y5",
       "city": "San Jose",
