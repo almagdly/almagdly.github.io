@@ -1,28 +1,39 @@
 {
-  "totalVisits": 9,
-  "todayVisits": 5,
-  "lastVisitDate": "2026-12-16",
-  "uniqueVisitors": 3,
+  "totalVisits": 10,
+  "todayVisits": 1,
+  "lastVisitDate": "2026-12-17",
+  "uniqueVisitors": 4,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 7,
+    "home": 8,
     "designs": 2
   },
   "devices": {
     "mobile": 8,
-    "desktop": 1,
+    "desktop": 2,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 5,
-    "Dallas": 1,
+    "Dallas": 2,
     "طرابلس": 3
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 8,
+    "زيارة مباشرة (Direct)": 9,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797469149502-v3nh",
+      "city": "Dallas",
+      "region": "Texas",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-17T00:59:09.502Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797434496389-etao",
       "city": "طرابلس",
