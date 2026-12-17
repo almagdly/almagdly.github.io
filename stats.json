@@ -1,15 +1,15 @@
 {
-  "totalVisits": 15,
-  "todayVisits": 6,
+  "totalVisits": 16,
+  "todayVisits": 7,
   "lastVisitDate": "2026-12-17",
   "uniqueVisitors": 9,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 13,
+    "home": 14,
     "designs": 2
   },
   "devices": {
-    "mobile": 8,
+    "mobile": 9,
     "desktop": 7,
     "tablet": 0
   },
@@ -20,13 +20,25 @@
     "Kane": 1,
     "Washington": 1,
     "San Jose": 2,
-    "Boardman": 1
+    "Boardman": 1,
+    "طبرق": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 14,
+    "زيارة مباشرة (Direct)": 15,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797505324291-2982",
+      "city": "طبرق",
+      "region": "Al Buţnan",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-17T11:02:04.291Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797489598927-7nog",
       "city": "San Jose",
