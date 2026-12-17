@@ -1,28 +1,40 @@
 {
-  "totalVisits": 10,
-  "todayVisits": 1,
+  "totalVisits": 11,
+  "todayVisits": 2,
   "lastVisitDate": "2026-12-17",
-  "uniqueVisitors": 4,
+  "uniqueVisitors": 5,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 8,
+    "home": 9,
     "designs": 2
   },
   "devices": {
     "mobile": 8,
-    "desktop": 2,
+    "desktop": 3,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 5,
     "Dallas": 2,
-    "طرابلس": 3
+    "طرابلس": 3,
+    "Kane": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 9,
+    "زيارة مباشرة (Direct)": 10,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797472806873-xpyk",
+      "city": "Kane",
+      "region": "Iowa",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-17T02:00:06.873Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797469149502-v3nh",
       "city": "Dallas",
