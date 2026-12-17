@@ -1,22 +1,22 @@
 {
-  "totalVisits": 17,
-  "todayVisits": 8,
+  "totalVisits": 18,
+  "todayVisits": 9,
   "lastVisitDate": "2026-12-17",
   "uniqueVisitors": 9,
   "whatsappClicks": 1,
   "pageViews": {
     "home": 15,
-    "designs": 2
+    "designs": 3
   },
   "devices": {
-    "mobile": 10,
+    "mobile": 11,
     "desktop": 7,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 5,
     "Dallas": 2,
-    "طرابلس": 4,
+    "طرابلس": 5,
     "Kane": 1,
     "Washington": 1,
     "San Jose": 2,
@@ -24,10 +24,21 @@
     "طبرق": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 16,
+    "زيارة مباشرة (Direct)": 17,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797534896486-qqq1",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-17T19:14:56.487Z",
+      "page": "معرض الأعمال"
+    },
     {
       "id": "vlog-1797516028894-ioz9",
       "city": "طرابلس",
