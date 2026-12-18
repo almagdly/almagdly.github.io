@@ -1,16 +1,16 @@
 {
-  "totalVisits": 18,
-  "todayVisits": 9,
-  "lastVisitDate": "2026-12-17",
-  "uniqueVisitors": 9,
+  "totalVisits": 19,
+  "todayVisits": 1,
+  "lastVisitDate": "2026-12-18",
+  "uniqueVisitors": 10,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 15,
+    "home": 16,
     "designs": 3
   },
   "devices": {
     "mobile": 11,
-    "desktop": 7,
+    "desktop": 8,
     "tablet": 0
   },
   "cities": {
@@ -21,13 +21,25 @@
     "Washington": 1,
     "San Jose": 2,
     "Boardman": 1,
-    "طبرق": 1
+    "طبرق": 1,
+    "Portland": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 17,
+    "زيارة مباشرة (Direct)": 18,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797612121613-y0op",
+      "city": "Portland",
+      "region": "Oregon",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-18T16:42:01.613Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797534896486-qqq1",
       "city": "طرابلس",
