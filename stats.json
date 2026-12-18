@@ -1,16 +1,16 @@
 {
-  "totalVisits": 19,
-  "todayVisits": 1,
+  "totalVisits": 20,
+  "todayVisits": 2,
   "lastVisitDate": "2026-12-18",
-  "uniqueVisitors": 10,
+  "uniqueVisitors": 11,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 16,
+    "home": 17,
     "designs": 3
   },
   "devices": {
     "mobile": 11,
-    "desktop": 8,
+    "desktop": 9,
     "tablet": 0
   },
   "cities": {
@@ -22,13 +22,25 @@
     "San Jose": 2,
     "Boardman": 1,
     "طبرق": 1,
-    "Portland": 1
+    "Portland": 1,
+    "Zagreb": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 18,
+    "زيارة مباشرة (Direct)": 19,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797621197053-53zy",
+      "city": "Zagreb",
+      "region": "Grad Zagreb",
+      "country": "Croatia",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-18T19:13:17.053Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797612121613-y0op",
       "city": "Portland",
