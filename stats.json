@@ -1,15 +1,15 @@
 {
-  "totalVisits": 20,
-  "todayVisits": 2,
-  "lastVisitDate": "2026-12-18",
-  "uniqueVisitors": 11,
+  "totalVisits": 21,
+  "todayVisits": 1,
+  "lastVisitDate": "2026-12-19",
+  "uniqueVisitors": 12,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 17,
+    "home": 18,
     "designs": 3
   },
   "devices": {
-    "mobile": 11,
+    "mobile": 12,
     "desktop": 9,
     "tablet": 0
   },
@@ -18,7 +18,7 @@
     "Dallas": 2,
     "طرابلس": 5,
     "Kane": 1,
-    "Washington": 1,
+    "Washington": 2,
     "San Jose": 2,
     "Boardman": 1,
     "طبرق": 1,
@@ -26,10 +26,21 @@
     "Zagreb": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 19,
+    "زيارة مباشرة (Direct)": 20,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797650702162-t214",
+      "city": "Washington",
+      "region": "District of Columbia",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-19T03:25:02.162Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797621197053-53zy",
       "city": "Zagreb",
