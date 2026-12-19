@@ -1,16 +1,16 @@
 {
-  "totalVisits": 22,
-  "todayVisits": 2,
+  "totalVisits": 23,
+  "todayVisits": 3,
   "lastVisitDate": "2026-12-19",
-  "uniqueVisitors": 13,
+  "uniqueVisitors": 14,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 19,
+    "home": 20,
     "designs": 3
   },
   "devices": {
     "mobile": 12,
-    "desktop": 10,
+    "desktop": 11,
     "tablet": 0
   },
   "cities": {
@@ -23,13 +23,25 @@
     "Boardman": 1,
     "طبرق": 1,
     "Portland": 1,
-    "Zagreb": 1
+    "Zagreb": 1,
+    "Abasto": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 21,
+    "زيارة مباشرة (Direct)": 22,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797686961359-ei1j",
+      "city": "Abasto",
+      "region": "Ciudad Autónoma de Buenos Aires",
+      "country": "Argentina",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-19T13:29:21.359Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797650705855-6jkh",
       "city": "Washington",
