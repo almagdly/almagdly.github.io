@@ -1,16 +1,16 @@
 {
-  "totalVisits": 21,
-  "todayVisits": 1,
+  "totalVisits": 22,
+  "todayVisits": 2,
   "lastVisitDate": "2026-12-19",
-  "uniqueVisitors": 12,
+  "uniqueVisitors": 13,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 18,
+    "home": 19,
     "designs": 3
   },
   "devices": {
     "mobile": 12,
-    "desktop": 9,
+    "desktop": 10,
     "tablet": 0
   },
   "cities": {
@@ -18,7 +18,7 @@
     "Dallas": 2,
     "طرابلس": 5,
     "Kane": 1,
-    "Washington": 2,
+    "Washington": 3,
     "San Jose": 2,
     "Boardman": 1,
     "طبرق": 1,
@@ -26,10 +26,21 @@
     "Zagreb": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 20,
+    "زيارة مباشرة (Direct)": 21,
     "بحث جوجل (Google)": 1
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1797650705855-6jkh",
+      "city": "Washington",
+      "region": "District of Columbia",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-19T03:25:05.855Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1797650702162-t214",
       "city": "Washington",
