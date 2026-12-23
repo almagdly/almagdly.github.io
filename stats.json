@@ -1,15 +1,15 @@
 {
-  "totalVisits": 29,
-  "todayVisits": 2,
+  "totalVisits": 30,
+  "todayVisits": 3,
   "lastVisitDate": "2026-12-23",
-  "uniqueVisitors": 18,
+  "uniqueVisitors": 19,
   "whatsappClicks": 1,
   "pageViews": {
     "home": 26,
-    "designs": 3
+    "designs": 4
   },
   "devices": {
-    "mobile": 17,
+    "mobile": 18,
     "desktop": 12,
     "tablet": 0
   },
@@ -26,14 +26,25 @@
     "Zagreb": 1,
     "Abasto": 1,
     "Singapore": 1,
-    "بنغازي": 1
+    "بنغازي": 2
   },
   "sources": {
     "زيارة مباشرة (Direct)": 23,
     "بحث جوجل (Google)": 5,
-    "فيسبوك (Facebook)": 1
+    "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798037396572-0hmy",
+      "city": "بنغازي",
+      "region": "Sha‘biyat Banghazi",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "تطبيق فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-23T14:49:56.572Z",
+      "page": "معرض الأعمال"
+    },
     {
       "id": "vlog-1798037334010-vo98",
       "city": "بنغازي",
