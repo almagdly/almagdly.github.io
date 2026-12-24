@@ -1,20 +1,20 @@
 {
-  "totalVisits": 31,
-  "todayVisits": 1,
+  "totalVisits": 32,
+  "todayVisits": 2,
   "lastVisitDate": "2026-12-24",
-  "uniqueVisitors": 20,
+  "uniqueVisitors": 21,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 27,
+    "home": 28,
     "designs": 4
   },
   "devices": {
-    "mobile": 19,
+    "mobile": 20,
     "desktop": 12,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 6,
+    "البيضاء": 7,
     "Dallas": 2,
     "طرابلس": 9,
     "Kane": 1,
@@ -29,11 +29,22 @@
     "بنغازي": 2
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 24,
+    "زيارة مباشرة (Direct)": 25,
     "بحث جوجل (Google)": 5,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798118942347-wfv6",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-24T13:29:02.347Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798118890631-ihxs",
       "city": "البيضاء",
