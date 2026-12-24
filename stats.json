@@ -1,15 +1,15 @@
 {
-  "totalVisits": 33,
-  "todayVisits": 3,
+  "totalVisits": 34,
+  "todayVisits": 4,
   "lastVisitDate": "2026-12-24",
-  "uniqueVisitors": 21,
+  "uniqueVisitors": 22,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 29,
+    "home": 30,
     "designs": 4
   },
   "devices": {
-    "mobile": 21,
+    "mobile": 22,
     "desktop": 12,
     "tablet": 0
   },
@@ -26,14 +26,25 @@
     "Zagreb": 1,
     "Abasto": 1,
     "Singapore": 1,
-    "بنغازي": 2
+    "بنغازي": 3
   },
   "sources": {
     "زيارة مباشرة (Direct)": 26,
-    "بحث جوجل (Google)": 5,
+    "بحث جوجل (Google)": 6,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798145368541-tj0l",
+      "city": "بنغازي",
+      "region": "Sha‘biyat Banghazi",
+      "country": "Libya",
+      "source": "بحث جوجل (Google)",
+      "sourceDetail": "محرك بحث Google",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-24T20:49:28.541Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798119290958-1033",
       "city": "البيضاء",
