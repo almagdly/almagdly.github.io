@@ -1,16 +1,16 @@
 {
-  "totalVisits": 36,
-  "todayVisits": 6,
-  "lastVisitDate": "2026-12-24",
-  "uniqueVisitors": 24,
+  "totalVisits": 37,
+  "todayVisits": 1,
+  "lastVisitDate": "2026-12-25",
+  "uniqueVisitors": 25,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 32,
+    "home": 33,
     "designs": 4
   },
   "devices": {
     "mobile": 24,
-    "desktop": 12,
+    "desktop": 13,
     "tablet": 0
   },
   "cities": {
@@ -26,14 +26,26 @@
     "Zagreb": 1,
     "Abasto": 1,
     "Singapore": 1,
-    "بنغازي": 3
+    "بنغازي": 3,
+    "Frankfurt am Main": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 26,
+    "زيارة مباشرة (Direct)": 27,
     "بحث جوجل (Google)": 8,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798200340815-n7dr",
+      "city": "Frankfurt am Main",
+      "region": "Hessen",
+      "country": "Germany",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-25T12:05:40.815Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798150654955-4jce",
       "city": "طرابلس",
