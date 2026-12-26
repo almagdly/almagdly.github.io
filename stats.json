@@ -1,20 +1,20 @@
 {
-  "totalVisits": 37,
+  "totalVisits": 38,
   "todayVisits": 1,
-  "lastVisitDate": "2026-12-25",
+  "lastVisitDate": "2026-12-26",
   "uniqueVisitors": 25,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 33,
+    "home": 34,
     "designs": 4
   },
   "devices": {
-    "mobile": 24,
+    "mobile": 25,
     "desktop": 13,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 8,
+    "البيضاء": 9,
     "Dallas": 2,
     "طرابلس": 11,
     "Kane": 1,
@@ -30,11 +30,22 @@
     "Frankfurt am Main": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 27,
+    "زيارة مباشرة (Direct)": 28,
     "بحث جوجل (Google)": 8,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798325617293-g2uj",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-26T22:53:37.293Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798200340815-n7dr",
       "city": "Frankfurt am Main",
