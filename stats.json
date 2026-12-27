@@ -1,20 +1,20 @@
 {
-  "totalVisits": 45,
-  "todayVisits": 7,
+  "totalVisits": 46,
+  "todayVisits": 8,
   "lastVisitDate": "2026-12-27",
   "uniqueVisitors": 26,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 41,
+    "home": 42,
     "designs": 4
   },
   "devices": {
-    "mobile": 31,
+    "mobile": 32,
     "desktop": 14,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 15,
+    "البيضاء": 16,
     "Dallas": 2,
     "طرابلس": 11,
     "Kane": 1,
@@ -32,10 +32,21 @@
   },
   "sources": {
     "زيارة مباشرة (Direct)": 34,
-    "بحث جوجل (Google)": 9,
+    "بحث جوجل (Google)": 10,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798404127010-0cd9",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "بحث جوجل (Google)",
+      "sourceDetail": "محرك بحث Google",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-27T20:42:07.010Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798403020072-hlzb",
       "city": "البيضاء",
@@ -463,17 +474,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-16T14:37:34.349Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797430653979-e1ll",
-      "city": "البيضاء",
-      "region": "Al Jabal al Akhḑar",
-      "country": "Libya",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-16T14:17:33.979Z",
       "page": "الصفحة الرئيسية"
     }
   ]
