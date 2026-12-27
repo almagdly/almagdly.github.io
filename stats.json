@@ -1,16 +1,16 @@
 {
-  "totalVisits": 53,
-  "todayVisits": 15,
+  "totalVisits": 54,
+  "todayVisits": 16,
   "lastVisitDate": "2026-12-27",
-  "uniqueVisitors": 30,
+  "uniqueVisitors": 31,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 49,
+    "home": 50,
     "designs": 4
   },
   "devices": {
     "mobile": 38,
-    "desktop": 15,
+    "desktop": 16,
     "tablet": 0
   },
   "cities": {
@@ -28,14 +28,26 @@
     "Singapore": 1,
     "بنغازي": 3,
     "Frankfurt am Main": 1,
-    "Aubervilliers": 1
+    "Aubervilliers": 1,
+    "Boston": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 37,
+    "زيارة مباشرة (Direct)": 38,
     "بحث جوجل (Google)": 14,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798409705074-rejb",
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-27T22:15:05.074Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798406560743-b5na",
       "city": "البيضاء",
@@ -463,17 +475,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-17T06:39:58.927Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797483584255-jwac",
-      "city": "Boardman",
-      "region": "Oregon",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-17T04:59:44.255Z",
       "page": "الصفحة الرئيسية"
     }
   ]
