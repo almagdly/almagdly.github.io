@@ -1,16 +1,16 @@
 {
-  "totalVisits": 50,
-  "todayVisits": 12,
+  "totalVisits": 51,
+  "todayVisits": 13,
   "lastVisitDate": "2026-12-27",
-  "uniqueVisitors": 29,
+  "uniqueVisitors": 30,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 46,
+    "home": 47,
     "designs": 4
   },
   "devices": {
     "mobile": 36,
-    "desktop": 14,
+    "desktop": 15,
     "tablet": 0
   },
   "cities": {
@@ -19,7 +19,7 @@
     "طرابلس": 12,
     "Kane": 1,
     "Washington": 3,
-    "San Jose": 2,
+    "San Jose": 3,
     "Boardman": 1,
     "طبرق": 1,
     "Portland": 1,
@@ -31,11 +31,22 @@
     "Aubervilliers": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 36,
+    "زيارة مباشرة (Direct)": 37,
     "بحث جوجل (Google)": 12,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798405891433-fdg7",
+      "city": "San Jose",
+      "region": "California",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-27T21:11:31.433Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798405491767-rfyh",
       "city": "البيضاء",
@@ -463,17 +474,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-17T02:06:39.306Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797472806873-xpyk",
-      "city": "Kane",
-      "region": "Iowa",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-17T02:00:06.873Z",
       "page": "الصفحة الرئيسية"
     }
   ]
