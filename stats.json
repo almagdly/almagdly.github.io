@@ -1,20 +1,20 @@
 {
-  "totalVisits": 52,
-  "todayVisits": 14,
+  "totalVisits": 53,
+  "todayVisits": 15,
   "lastVisitDate": "2026-12-27",
   "uniqueVisitors": 30,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 48,
+    "home": 49,
     "designs": 4
   },
   "devices": {
-    "mobile": 37,
+    "mobile": 38,
     "desktop": 15,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 20,
+    "البيضاء": 21,
     "Dallas": 2,
     "طرابلس": 12,
     "Kane": 1,
@@ -32,10 +32,21 @@
   },
   "sources": {
     "زيارة مباشرة (Direct)": 37,
-    "بحث جوجل (Google)": 13,
+    "بحث جوجل (Google)": 14,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798406560743-b5na",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "بحث جوجل (Google)",
+      "sourceDetail": "محرك بحث Google",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-27T21:22:40.743Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798406315712-kylx",
       "city": "البيضاء",
@@ -463,17 +474,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-17T04:59:44.255Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797481526468-28y5",
-      "city": "San Jose",
-      "region": "California",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-17T04:25:26.468Z",
       "page": "الصفحة الرئيسية"
     }
   ]
