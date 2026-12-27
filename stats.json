@@ -1,20 +1,20 @@
 {
-  "totalVisits": 49,
-  "todayVisits": 11,
+  "totalVisits": 50,
+  "todayVisits": 12,
   "lastVisitDate": "2026-12-27",
-  "uniqueVisitors": 28,
+  "uniqueVisitors": 29,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 45,
+    "home": 46,
     "designs": 4
   },
   "devices": {
-    "mobile": 35,
+    "mobile": 36,
     "desktop": 14,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 18,
+    "البيضاء": 19,
     "Dallas": 2,
     "طرابلس": 12,
     "Kane": 1,
@@ -31,11 +31,22 @@
     "Aubervilliers": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 35,
+    "زيارة مباشرة (Direct)": 36,
     "بحث جوجل (Google)": 12,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798405491767-rfyh",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-27T21:04:51.767Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798405216674-4d6n",
       "city": "طرابلس",
@@ -463,17 +474,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-17T02:00:06.873Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797469149502-v3nh",
-      "city": "Dallas",
-      "region": "Texas",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-17T00:59:09.502Z",
       "page": "الصفحة الرئيسية"
     }
   ]
