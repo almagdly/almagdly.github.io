@@ -1,16 +1,16 @@
 {
-  "totalVisits": 38,
+  "totalVisits": 39,
   "todayVisits": 1,
-  "lastVisitDate": "2026-12-26",
-  "uniqueVisitors": 25,
+  "lastVisitDate": "2026-12-27",
+  "uniqueVisitors": 26,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 34,
+    "home": 35,
     "designs": 4
   },
   "devices": {
     "mobile": 25,
-    "desktop": 13,
+    "desktop": 14,
     "tablet": 0
   },
   "cities": {
@@ -27,14 +27,26 @@
     "Abasto": 1,
     "Singapore": 1,
     "بنغازي": 3,
-    "Frankfurt am Main": 1
+    "Frankfurt am Main": 1,
+    "Aubervilliers": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 28,
+    "زيارة مباشرة (Direct)": 29,
     "بحث جوجل (Google)": 8,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798377186941-06x7",
+      "city": "Aubervilliers",
+      "region": "Ile-de-France",
+      "country": "France",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-27T13:13:06.941Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798325617293-g2uj",
       "city": "البيضاء",
