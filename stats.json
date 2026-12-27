@@ -1,20 +1,20 @@
 {
-  "totalVisits": 39,
-  "todayVisits": 1,
+  "totalVisits": 40,
+  "todayVisits": 2,
   "lastVisitDate": "2026-12-27",
   "uniqueVisitors": 26,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 35,
+    "home": 36,
     "designs": 4
   },
   "devices": {
-    "mobile": 25,
+    "mobile": 26,
     "desktop": 14,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 9,
+    "البيضاء": 10,
     "Dallas": 2,
     "طرابلس": 11,
     "Kane": 1,
@@ -31,11 +31,22 @@
     "Aubervilliers": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 29,
+    "زيارة مباشرة (Direct)": 30,
     "بحث جوجل (Google)": 8,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798402183608-qa2f",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-27T20:09:43.608Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798377186941-06x7",
       "city": "Aubervilliers",
