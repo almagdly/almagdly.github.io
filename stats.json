@@ -1,20 +1,20 @@
 {
-  "totalVisits": 46,
-  "todayVisits": 8,
+  "totalVisits": 47,
+  "todayVisits": 9,
   "lastVisitDate": "2026-12-27",
-  "uniqueVisitors": 26,
+  "uniqueVisitors": 27,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 42,
+    "home": 43,
     "designs": 4
   },
   "devices": {
-    "mobile": 32,
+    "mobile": 33,
     "desktop": 14,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 16,
+    "البيضاء": 17,
     "Dallas": 2,
     "طرابلس": 11,
     "Kane": 1,
@@ -32,10 +32,21 @@
   },
   "sources": {
     "زيارة مباشرة (Direct)": 34,
-    "بحث جوجل (Google)": 10,
+    "بحث جوجل (Google)": 11,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798404695485-gl7f",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "بحث جوجل (Google)",
+      "sourceDetail": "محرك بحث Google",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-27T20:51:35.485Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798404127010-0cd9",
       "city": "البيضاء",
@@ -464,17 +475,6 @@
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-16T14:37:44.702Z",
       "page": "معرض الأعمال"
-    },
-    {
-      "id": "vlog-1797431854349-u11p",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-16T14:37:34.349Z",
-      "page": "الصفحة الرئيسية"
     }
   ]
 }
