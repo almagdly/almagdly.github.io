@@ -1,20 +1,20 @@
 {
-  "totalVisits": 44,
-  "todayVisits": 6,
+  "totalVisits": 45,
+  "todayVisits": 7,
   "lastVisitDate": "2026-12-27",
   "uniqueVisitors": 26,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 40,
+    "home": 41,
     "designs": 4
   },
   "devices": {
-    "mobile": 30,
+    "mobile": 31,
     "desktop": 14,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 14,
+    "البيضاء": 15,
     "Dallas": 2,
     "طرابلس": 11,
     "Kane": 1,
@@ -32,10 +32,21 @@
   },
   "sources": {
     "زيارة مباشرة (Direct)": 34,
-    "بحث جوجل (Google)": 8,
+    "بحث جوجل (Google)": 9,
     "فيسبوك (Facebook)": 2
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798403020072-hlzb",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "بحث جوجل (Google)",
+      "sourceDetail": "محرك بحث Google",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-27T20:23:40.072Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798402792582-8y5t",
       "city": "البيضاء",
@@ -463,17 +474,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-16T14:17:33.979Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797418524905-lsx4",
-      "city": "Dallas",
-      "region": "Texas",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-16T10:55:24.905Z",
       "page": "الصفحة الرئيسية"
     }
   ]
