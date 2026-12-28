@@ -1,15 +1,15 @@
 {
-  "totalVisits": 150,
-  "todayVisits": 95,
+  "totalVisits": 151,
+  "todayVisits": 96,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 118,
+  "uniqueVisitors": 119,
   "whatsappClicks": 7,
   "pageViews": {
-    "home": 145,
+    "home": 146,
     "designs": 5
   },
   "devices": {
-    "mobile": 133,
+    "mobile": 134,
     "desktop": 17,
     "tablet": 0
   },
@@ -26,7 +26,7 @@
     "Zagreb": 1,
     "Abasto": 1,
     "Singapore": 1,
-    "بنغازي": 17,
+    "بنغازي": 18,
     "Frankfurt am Main": 1,
     "Aubervilliers": 1,
     "Boston": 1,
@@ -44,9 +44,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 93
+    "فيسبوك (Facebook)": 94
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798482214539-qtji",
+      "city": "بنغازي",
+      "region": "Sha‘biyat Banghazi",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T18:23:34.539Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798482155180-h5ke",
       "city": "طرابلس",
@@ -474,17 +485,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T15:55:30.478Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798473044166-0y2t",
-      "city": "Samaluţ",
-      "region": "Muḩafazat al Minya",
-      "country": "Egypt",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T15:50:44.166Z",
       "page": "الصفحة الرئيسية"
     }
   ]
