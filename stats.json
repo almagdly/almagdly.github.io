@@ -1,15 +1,15 @@
 {
-  "totalVisits": 165,
-  "todayVisits": 110,
+  "totalVisits": 166,
+  "todayVisits": 111,
   "lastVisitDate": "2026-12-28",
   "uniqueVisitors": 133,
   "whatsappClicks": 7,
   "pageViews": {
-    "home": 160,
+    "home": 161,
     "designs": 5
   },
   "devices": {
-    "mobile": 148,
+    "mobile": 149,
     "desktop": 17,
     "tablet": 0
   },
@@ -37,16 +37,27 @@
     "المرج": 2,
     "Samaluţ": 1,
     "سبها": 1,
-    "Tunis": 2,
+    "Tunis": 3,
     "Oslo": 1,
     "الزاوية": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 108
+    "فيسبوك (Facebook)": 109
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798485859357-dxk8",
+      "city": "Tunis",
+      "region": "Gouvernorat de Tunis",
+      "country": "Tunisia",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T19:24:19.357Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798485808393-ilki",
       "city": "طرابلس",
@@ -474,17 +485,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T17:17:58.215Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798478025344-52lm",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T17:13:45.344Z",
       "page": "الصفحة الرئيسية"
     }
   ]
