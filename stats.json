@@ -1,15 +1,15 @@
 {
-  "totalVisits": 91,
-  "todayVisits": 36,
+  "totalVisits": 92,
+  "todayVisits": 37,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 62,
+  "uniqueVisitors": 63,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 86,
+    "home": 87,
     "designs": 5
   },
   "devices": {
-    "mobile": 74,
+    "mobile": 75,
     "desktop": 17,
     "tablet": 0
   },
@@ -32,14 +32,26 @@
     "Boston": 1,
     "Murzuk": 1,
     "Surman": 1,
-    "Bani Walid": 1
+    "Bani Walid": 1,
+    "Sousse": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 34
+    "فيسبوك (Facebook)": 35
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798464387673-lu8y",
+      "city": "Sousse",
+      "region": "Gouvernorat de Sousse",
+      "country": "Tunisia",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-28T13:26:27.673Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798464306478-emty",
       "city": "طرابلس",
@@ -467,17 +479,6 @@
       "sourceDetail": "محرك بحث Google",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-27T21:22:40.743Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798406315712-kylx",
-      "city": "البيضاء",
-      "region": "Al Jabal al Akhḑar",
-      "country": "Libya",
-      "source": "بحث جوجل (Google)",
-      "sourceDetail": "محرك بحث Google",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-27T21:18:35.712Z",
       "page": "الصفحة الرئيسية"
     }
   ]
