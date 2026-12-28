@@ -1,15 +1,15 @@
 {
-  "totalVisits": 60,
-  "todayVisits": 5,
+  "totalVisits": 61,
+  "todayVisits": 6,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 34,
+  "uniqueVisitors": 35,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 56,
+    "home": 57,
     "designs": 4
   },
   "devices": {
-    "mobile": 44,
+    "mobile": 45,
     "desktop": 16,
     "tablet": 0
   },
@@ -18,7 +18,7 @@
     "Dallas": 2,
     "طرابلس": 13,
     "Kane": 1,
-    "Washington": 4,
+    "Washington": 5,
     "San Jose": 3,
     "Boardman": 1,
     "طبرق": 2,
@@ -34,9 +34,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 40,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 4
+    "فيسبوك (Facebook)": 5
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798463511517-97hv",
+      "city": "Washington",
+      "region": "District of Columbia",
+      "country": "United States",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T13:11:51.517Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798463325779-qbx3",
       "city": "طبرق",
@@ -464,17 +475,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-19T03:25:05.855Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797650702162-t214",
-      "city": "Washington",
-      "region": "District of Columbia",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-19T03:25:02.162Z",
       "page": "الصفحة الرئيسية"
     }
   ]
