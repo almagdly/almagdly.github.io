@@ -1,15 +1,15 @@
 {
-  "totalVisits": 110,
-  "todayVisits": 55,
+  "totalVisits": 111,
+  "todayVisits": 56,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 79,
+  "uniqueVisitors": 80,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 105,
+    "home": 106,
     "designs": 5
   },
   "devices": {
-    "mobile": 93,
+    "mobile": 94,
     "desktop": 17,
     "tablet": 0
   },
@@ -34,14 +34,26 @@
     "Surman": 1,
     "Bani Walid": 1,
     "Sousse": 1,
-    "المرج": 2
+    "المرج": 2,
+    "Samaluţ": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 53
+    "فيسبوك (Facebook)": 54
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798473044166-0y2t",
+      "city": "Samaluţ",
+      "region": "Muḩafazat al Minya",
+      "country": "Egypt",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T15:50:44.166Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798471918829-2oi5",
       "city": "طرابلس",
@@ -469,17 +481,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T13:21:02.910Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798464058798-o3fs",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-28T13:20:58.798Z",
       "page": "الصفحة الرئيسية"
     }
   ]
