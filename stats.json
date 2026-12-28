@@ -1,22 +1,22 @@
 {
-  "totalVisits": 102,
-  "todayVisits": 47,
+  "totalVisits": 103,
+  "todayVisits": 48,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 71,
+  "uniqueVisitors": 72,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 97,
+    "home": 98,
     "designs": 5
   },
   "devices": {
-    "mobile": 85,
+    "mobile": 86,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 25,
     "Dallas": 3,
-    "طرابلس": 38,
+    "طرابلس": 39,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -39,9 +39,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 45
+    "فيسبوك (Facebook)": 46
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798470091430-8mlr",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T15:01:31.430Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798469848231-5oaf",
       "city": "طرابلس",
@@ -469,17 +480,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T13:11:52.688Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798463511936-3gcd",
-      "city": "Dallas",
-      "region": "Texas",
-      "country": "United States",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-28T13:11:51.937Z",
       "page": "الصفحة الرئيسية"
     }
   ]
