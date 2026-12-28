@@ -1,15 +1,15 @@
 {
-  "totalVisits": 111,
-  "todayVisits": 56,
+  "totalVisits": 112,
+  "todayVisits": 57,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 80,
+  "uniqueVisitors": 81,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 106,
+    "home": 107,
     "designs": 5
   },
   "devices": {
-    "mobile": 94,
+    "mobile": 95,
     "desktop": 17,
     "tablet": 0
   },
@@ -35,14 +35,26 @@
     "Bani Walid": 1,
     "Sousse": 1,
     "المرج": 2,
-    "Samaluţ": 1
+    "Samaluţ": 1,
+    "سبها": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 54
+    "فيسبوك (Facebook)": 55
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798473330478-s2jm",
+      "city": "سبها",
+      "region": "Sabha",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T15:55:30.478Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798473044166-0y2t",
       "city": "Samaluţ",
@@ -470,17 +482,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T13:21:10.711Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798464062910-eco2",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T13:21:02.910Z",
       "page": "الصفحة الرئيسية"
     }
   ]
