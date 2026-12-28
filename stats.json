@@ -1,15 +1,15 @@
 {
-  "totalVisits": 195,
-  "todayVisits": 140,
+  "totalVisits": 196,
+  "todayVisits": 141,
   "lastVisitDate": "2026-12-28",
   "uniqueVisitors": 162,
   "whatsappClicks": 7,
   "pageViews": {
-    "home": 190,
+    "home": 191,
     "designs": 5
   },
   "devices": {
-    "mobile": 178,
+    "mobile": 179,
     "desktop": 17,
     "tablet": 0
   },
@@ -39,14 +39,26 @@
     "سبها": 1,
     "Tunis": 3,
     "Oslo": 1,
-    "الزاوية": 1
+    "الزاوية": 1,
+    "Kebili": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 137
+    "فيسبوك (Facebook)": 138
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798492927241-sa5g",
+      "city": "Kebili",
+      "region": "Gouvernorat de Kebili",
+      "country": "Tunisia",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-28T21:22:07.241Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798492732721-6206",
       "city": "بنغازي",
@@ -474,17 +486,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-28T18:52:44.559Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798483961244-gxf8",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T18:52:41.244Z",
       "page": "الصفحة الرئيسية"
     }
   ]
