@@ -1,15 +1,15 @@
 {
-  "totalVisits": 118,
-  "todayVisits": 63,
+  "totalVisits": 119,
+  "todayVisits": 64,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 87,
+  "uniqueVisitors": 88,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 113,
+    "home": 114,
     "designs": 5
   },
   "devices": {
-    "mobile": 101,
+    "mobile": 102,
     "desktop": 17,
     "tablet": 0
   },
@@ -37,14 +37,26 @@
     "المرج": 2,
     "Samaluţ": 1,
     "سبها": 1,
-    "Tunis": 1
+    "Tunis": 1,
+    "Oslo": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 61
+    "فيسبوك (Facebook)": 62
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798477152590-8ik7",
+      "city": "Oslo",
+      "region": "Oslo",
+      "country": "Norway",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T16:59:12.590Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798476496945-aqb6",
       "city": "طرابلس",
@@ -472,17 +484,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T13:22:04.415Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798464124381-foyt",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-28T13:22:04.381Z",
       "page": "الصفحة الرئيسية"
     }
   ]
