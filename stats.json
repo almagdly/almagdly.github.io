@@ -1,22 +1,22 @@
 {
-  "totalVisits": 235,
-  "todayVisits": 36,
+  "totalVisits": 236,
+  "todayVisits": 37,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 201,
+  "uniqueVisitors": 202,
   "whatsappClicks": 8,
   "pageViews": {
-    "home": 230,
+    "home": 231,
     "designs": 5
   },
   "devices": {
-    "mobile": 218,
+    "mobile": 219,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 26,
     "Dallas": 3,
-    "طرابلس": 126,
+    "طرابلس": 127,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -47,9 +47,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 177
+    "فيسبوك (Facebook)": 178
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798501071152-heoa",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-28T23:37:51.152Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798500855459-vlnw",
       "city": "طرابلس",
@@ -477,17 +488,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T21:25:00.275Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798492927241-sa5g",
-      "city": "Kebili",
-      "region": "Gouvernorat de Kebili",
-      "country": "Tunisia",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-28T21:22:07.241Z",
       "page": "الصفحة الرئيسية"
     }
   ]
