@@ -1,15 +1,15 @@
 {
-  "totalVisits": 63,
-  "todayVisits": 8,
+  "totalVisits": 64,
+  "todayVisits": 9,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 37,
+  "uniqueVisitors": 38,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 59,
+    "home": 60,
     "designs": 4
   },
   "devices": {
-    "mobile": 46,
+    "mobile": 47,
     "desktop": 17,
     "tablet": 0
   },
@@ -18,7 +18,7 @@
     "Dallas": 3,
     "طرابلس": 13,
     "Kane": 1,
-    "Washington": 6,
+    "Washington": 7,
     "San Jose": 3,
     "Boardman": 1,
     "طبرق": 2,
@@ -34,9 +34,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 40,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 7
+    "فيسبوك (Facebook)": 8
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798463512688-tc73",
+      "city": "Washington",
+      "region": "District of Columbia",
+      "country": "United States",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T13:11:52.688Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798463511936-3gcd",
       "city": "Dallas",
@@ -464,17 +475,6 @@
       "sourceDetail": "محرك بحث Google",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-22T18:01:07.060Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797734810804-orrc",
-      "city": "Singapore",
-      "region": "Central Singapore",
-      "country": "Singapore",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-20T02:46:50.804Z",
       "page": "الصفحة الرئيسية"
     }
   ]
