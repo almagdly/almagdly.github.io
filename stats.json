@@ -1,22 +1,22 @@
 {
-  "totalVisits": 76,
-  "todayVisits": 21,
+  "totalVisits": 77,
+  "todayVisits": 22,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 48,
+  "uniqueVisitors": 49,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 72,
+    "home": 73,
     "designs": 4
   },
   "devices": {
-    "mobile": 59,
+    "mobile": 60,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 25,
     "Dallas": 3,
-    "طرابلس": 22,
+    "طرابلس": 23,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -35,9 +35,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 19
+    "فيسبوك (Facebook)": 20
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798464112738-9gp9",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T13:21:52.739Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798464113923-b0i4",
       "city": "Murzuk",
@@ -465,17 +476,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-26T22:53:37.293Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798200340815-n7dr",
-      "city": "Frankfurt am Main",
-      "region": "Hessen",
-      "country": "Germany",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-25T12:05:40.815Z",
       "page": "الصفحة الرئيسية"
     }
   ]
