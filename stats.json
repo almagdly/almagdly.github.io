@@ -1,22 +1,22 @@
 {
-  "totalVisits": 188,
-  "todayVisits": 133,
+  "totalVisits": 189,
+  "todayVisits": 134,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 155,
+  "uniqueVisitors": 156,
   "whatsappClicks": 7,
   "pageViews": {
-    "home": 183,
+    "home": 184,
     "designs": 5
   },
   "devices": {
-    "mobile": 171,
+    "mobile": 172,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 26,
     "Dallas": 3,
-    "طرابلس": 94,
+    "طرابلس": 95,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -44,9 +44,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 130
+    "فيسبوك (Facebook)": 131
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798491637692-11gg",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-28T21:00:37.692Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798491623278-5m4b",
       "city": "طرابلس",
@@ -474,17 +485,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T18:22:35.180Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798482123267-ndgm",
-      "city": "Bani Walid",
-      "region": "Sha‘biyat Misratah",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T18:22:03.267Z",
       "page": "الصفحة الرئيسية"
     }
   ]
