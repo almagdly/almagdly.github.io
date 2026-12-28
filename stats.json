@@ -1,22 +1,22 @@
 {
-  "totalVisits": 135,
-  "todayVisits": 80,
+  "totalVisits": 136,
+  "todayVisits": 81,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 104,
+  "uniqueVisitors": 105,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 130,
+    "home": 131,
     "designs": 5
   },
   "devices": {
-    "mobile": 118,
+    "mobile": 119,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 25,
     "Dallas": 3,
-    "طرابلس": 58,
+    "طرابلس": 59,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -44,9 +44,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 78
+    "فيسبوك (Facebook)": 79
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798479945490-46la",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T17:45:45.490Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798479863864-etvk",
       "city": "الزاوية",
@@ -474,17 +485,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T13:38:26.657Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798464865323-wh8n",
-      "city": "المرج",
-      "region": "Al Marj",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T13:34:25.323Z",
       "page": "الصفحة الرئيسية"
     }
   ]
