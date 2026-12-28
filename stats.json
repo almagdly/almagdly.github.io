@@ -1,20 +1,20 @@
 {
-  "totalVisits": 58,
-  "todayVisits": 3,
+  "totalVisits": 59,
+  "todayVisits": 4,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 33,
+  "uniqueVisitors": 34,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 54,
+    "home": 55,
     "designs": 4
   },
   "devices": {
-    "mobile": 42,
+    "mobile": 43,
     "desktop": 16,
     "tablet": 0
   },
   "cities": {
-    "البيضاء": 23,
+    "البيضاء": 24,
     "Dallas": 2,
     "طرابلس": 13,
     "Kane": 1,
@@ -34,9 +34,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 39,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 3
+    "فيسبوك (Facebook)": 4
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798459954883-880l",
+      "city": "البيضاء",
+      "region": "Al Jabal al Akhḑar",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T12:12:34.883Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798459686112-w0fr",
       "city": "Washington",
@@ -464,17 +475,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-18T19:13:17.053Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797612121613-y0op",
-      "city": "Portland",
-      "region": "Oregon",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-18T16:42:01.613Z",
       "page": "الصفحة الرئيسية"
     }
   ]
