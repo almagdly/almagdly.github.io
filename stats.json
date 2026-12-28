@@ -1,22 +1,22 @@
 {
-  "totalVisits": 237,
-  "todayVisits": 38,
+  "totalVisits": 238,
+  "todayVisits": 39,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 203,
+  "uniqueVisitors": 204,
   "whatsappClicks": 8,
   "pageViews": {
-    "home": 232,
+    "home": 233,
     "designs": 5
   },
   "devices": {
-    "mobile": 220,
+    "mobile": 221,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 26,
     "Dallas": 3,
-    "طرابلس": 128,
+    "طرابلس": 129,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -47,9 +47,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 179
+    "فيسبوك (Facebook)": 180
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798501579432-y9pi",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T23:46:19.432Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798501443209-oei5",
       "city": "طرابلس",
@@ -477,17 +488,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-29T07:35:58.298Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798493103361-ajaz",
-      "city": "Tunis",
-      "region": "Gouvernorat de Tunis",
-      "country": "Tunisia",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T21:25:03.361Z",
       "page": "الصفحة الرئيسية"
     }
   ]
