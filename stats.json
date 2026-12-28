@@ -1,22 +1,22 @@
 {
-  "totalVisits": 78,
-  "todayVisits": 23,
+  "totalVisits": 79,
+  "todayVisits": 24,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 50,
+  "uniqueVisitors": 51,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 74,
+    "home": 75,
     "designs": 4
   },
   "devices": {
-    "mobile": 61,
+    "mobile": 62,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 25,
     "Dallas": 3,
-    "طرابلس": 24,
+    "طرابلس": 25,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -35,9 +35,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 21
+    "فيسبوك (Facebook)": 22
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798464124381-foyt",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-28T13:22:04.381Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798464115100-gunk",
       "city": "طرابلس",
@@ -465,17 +476,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-27T20:09:43.608Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798377186941-06x7",
-      "city": "Aubervilliers",
-      "region": "Ile-de-France",
-      "country": "France",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-27T13:13:06.941Z",
       "page": "الصفحة الرئيسية"
     }
   ]
