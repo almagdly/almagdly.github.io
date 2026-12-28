@@ -1,15 +1,15 @@
 {
-  "totalVisits": 59,
-  "todayVisits": 4,
+  "totalVisits": 60,
+  "todayVisits": 5,
   "lastVisitDate": "2026-12-28",
   "uniqueVisitors": 34,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 55,
+    "home": 56,
     "designs": 4
   },
   "devices": {
-    "mobile": 43,
+    "mobile": 44,
     "desktop": 16,
     "tablet": 0
   },
@@ -21,7 +21,7 @@
     "Washington": 4,
     "San Jose": 3,
     "Boardman": 1,
-    "طبرق": 1,
+    "طبرق": 2,
     "Portland": 1,
     "Zagreb": 1,
     "Abasto": 1,
@@ -32,11 +32,22 @@
     "Boston": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 39,
+    "زيارة مباشرة (Direct)": 40,
     "بحث جوجل (Google)": 16,
     "فيسبوك (Facebook)": 4
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798463325779-qbx3",
+      "city": "طبرق",
+      "region": "Al Buţnan",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-28T13:08:45.779Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798459954883-880l",
       "city": "البيضاء",
@@ -464,17 +475,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-19T03:25:02.162Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797621197053-53zy",
-      "city": "Zagreb",
-      "region": "Grad Zagreb",
-      "country": "Croatia",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-18T19:13:17.053Z",
       "page": "الصفحة الرئيسية"
     }
   ]
