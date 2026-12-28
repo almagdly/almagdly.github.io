@@ -1,15 +1,15 @@
 {
-  "totalVisits": 89,
-  "todayVisits": 34,
+  "totalVisits": 90,
+  "todayVisits": 35,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 60,
+  "uniqueVisitors": 61,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 84,
+    "home": 85,
     "designs": 5
   },
   "devices": {
-    "mobile": 72,
+    "mobile": 73,
     "desktop": 17,
     "tablet": 0
   },
@@ -31,14 +31,26 @@
     "Aubervilliers": 1,
     "Boston": 1,
     "Murzuk": 1,
-    "Surman": 1
+    "Surman": 1,
+    "Bani Walid": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 32
+    "فيسبوك (Facebook)": 33
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798464240886-auv5",
+      "city": "Bani Walid",
+      "region": "Sha‘biyat Misratah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T13:24:00.886Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798464226313-2hdt",
       "city": "بنغازي",
@@ -466,17 +478,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-27T21:11:31.433Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798405491767-rfyh",
-      "city": "البيضاء",
-      "region": "Al Jabal al Akhḑar",
-      "country": "Libya",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-27T21:04:51.767Z",
       "page": "الصفحة الرئيسية"
     }
   ]
