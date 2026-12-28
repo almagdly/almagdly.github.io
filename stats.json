@@ -1,22 +1,22 @@
 {
-  "totalVisits": 90,
-  "todayVisits": 35,
+  "totalVisits": 91,
+  "todayVisits": 36,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 61,
+  "uniqueVisitors": 62,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 85,
+    "home": 86,
     "designs": 5
   },
   "devices": {
-    "mobile": 73,
+    "mobile": 74,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 25,
     "Dallas": 3,
-    "طرابلس": 31,
+    "طرابلس": 32,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -37,9 +37,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 33
+    "فيسبوك (Facebook)": 34
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798464306478-emty",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T13:25:06.478Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798464240886-auv5",
       "city": "Bani Walid",
@@ -467,17 +478,6 @@
       "sourceDetail": "محرك بحث Google",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-27T21:18:35.712Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798405891433-fdg7",
-      "city": "San Jose",
-      "region": "California",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-27T21:11:31.433Z",
       "page": "الصفحة الرئيسية"
     }
   ]
