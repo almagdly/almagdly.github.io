@@ -1,22 +1,22 @@
 {
-  "totalVisits": 158,
-  "todayVisits": 103,
+  "totalVisits": 159,
+  "todayVisits": 104,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 126,
+  "uniqueVisitors": 127,
   "whatsappClicks": 7,
   "pageViews": {
-    "home": 153,
+    "home": 154,
     "designs": 5
   },
   "devices": {
-    "mobile": 141,
+    "mobile": 142,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 25,
     "Dallas": 3,
-    "طرابلس": 75,
+    "طرابلس": 76,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -44,9 +44,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 101
+    "فيسبوك (Facebook)": 102
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798484410347-saj8",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T19:00:10.348Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798484359355-anpe",
       "city": "طرابلس",
@@ -474,17 +485,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T17:02:01.857Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798477152590-8ik7",
-      "city": "Oslo",
-      "region": "Oslo",
-      "country": "Norway",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T16:59:12.590Z",
       "page": "الصفحة الرئيسية"
     }
   ]
