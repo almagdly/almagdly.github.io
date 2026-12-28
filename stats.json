@@ -1,21 +1,21 @@
 {
-  "totalVisits": 62,
-  "todayVisits": 7,
+  "totalVisits": 63,
+  "todayVisits": 8,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 36,
+  "uniqueVisitors": 37,
   "whatsappClicks": 1,
   "pageViews": {
-    "home": 58,
+    "home": 59,
     "designs": 4
   },
   "devices": {
     "mobile": 46,
-    "desktop": 16,
+    "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 24,
-    "Dallas": 2,
+    "Dallas": 3,
     "طرابلس": 13,
     "Kane": 1,
     "Washington": 6,
@@ -34,9 +34,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 40,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 6
+    "فيسبوك (Facebook)": 7
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798463511936-3gcd",
+      "city": "Dallas",
+      "region": "Texas",
+      "country": "United States",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-28T13:11:51.937Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798463511680-2dyx",
       "city": "Washington",
@@ -464,17 +475,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "كمبيوتر (Desktop)",
       "timestamp": "2026-12-20T02:46:50.804Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1797686961359-ei1j",
-      "city": "Abasto",
-      "region": "Ciudad Autónoma de Buenos Aires",
-      "country": "Argentina",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-19T13:29:21.359Z",
       "page": "الصفحة الرئيسية"
     }
   ]
