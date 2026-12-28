@@ -1,15 +1,15 @@
 {
-  "totalVisits": 134,
-  "todayVisits": 79,
+  "totalVisits": 135,
+  "todayVisits": 80,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 103,
+  "uniqueVisitors": 104,
   "whatsappClicks": 6,
   "pageViews": {
-    "home": 129,
+    "home": 130,
     "designs": 5
   },
   "devices": {
-    "mobile": 117,
+    "mobile": 118,
     "desktop": 17,
     "tablet": 0
   },
@@ -38,14 +38,26 @@
     "Samaluţ": 1,
     "سبها": 1,
     "Tunis": 2,
-    "Oslo": 1
+    "Oslo": 1,
+    "الزاوية": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 16,
-    "فيسبوك (Facebook)": 77
+    "فيسبوك (Facebook)": 78
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798479863864-etvk",
+      "city": "الزاوية",
+      "region": "Az Zawiyah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T17:44:23.864Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798479783753-8zk1",
       "city": "طرابلس",
@@ -473,17 +485,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T13:34:25.323Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798464849413-prey",
-      "city": "المرج",
-      "region": "Al Marj",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T13:34:09.413Z",
       "page": "الصفحة الرئيسية"
     }
   ]
