@@ -1,15 +1,15 @@
 {
-  "totalVisits": 213,
-  "todayVisits": 14,
+  "totalVisits": 214,
+  "todayVisits": 15,
   "lastVisitDate": "2026-12-28",
-  "uniqueVisitors": 179,
+  "uniqueVisitors": 180,
   "whatsappClicks": 7,
   "pageViews": {
-    "home": 208,
+    "home": 209,
     "designs": 5
   },
   "devices": {
-    "mobile": 196,
+    "mobile": 197,
     "desktop": 17,
     "tablet": 0
   },
@@ -32,7 +32,7 @@
     "Boston": 1,
     "Murzuk": 1,
     "Surman": 3,
-    "Bani Walid": 4,
+    "Bani Walid": 5,
     "Sousse": 1,
     "المرج": 2,
     "Samaluţ": 1,
@@ -46,9 +46,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 155
+    "فيسبوك (Facebook)": 156
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798496568301-mn25",
+      "city": "Bani Walid",
+      "region": "Sha‘biyat Misratah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-28T22:22:48.301Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798496507255-wp99",
       "city": "سبها",
@@ -476,17 +487,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T19:58:12.221Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798486821860-xx5y",
-      "city": "بنغازي",
-      "region": "Sha‘biyat Banghazi",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T19:40:21.860Z",
       "page": "الصفحة الرئيسية"
     }
   ]
