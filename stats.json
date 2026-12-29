@@ -1,16 +1,16 @@
 {
-  "totalVisits": 446,
-  "todayVisits": 185,
+  "totalVisits": 447,
+  "todayVisits": 186,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 401,
+  "uniqueVisitors": 402,
   "whatsappClicks": 17,
   "pageViews": {
-    "home": 439,
+    "home": 440,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 426,
+    "mobile": 427,
     "desktop": 20,
     "tablet": 0
   },
@@ -53,14 +53,26 @@
     "Giza": 1,
     "N'Djamena": 1,
     "Montreal": 1,
-    "غير محدد": 1
+    "غير محدد": 1,
+    "Sfax": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 384
+    "فيسبوك (Facebook)": 385
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798563142300-hhnx",
+      "city": "Sfax",
+      "region": "Gouvernorat de Sfax",
+      "country": "Tunisia",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T16:52:22.300Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798563023339-4j3z",
       "city": "طرابلس",
@@ -488,17 +500,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T14:14:26.538Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798553535486-ugmd",
-      "city": "Montreal",
-      "region": "Quebec",
-      "country": "Canada",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-29T14:12:15.486Z",
       "page": "الصفحة الرئيسية"
     }
   ]
