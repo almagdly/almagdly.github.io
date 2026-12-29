@@ -1,16 +1,16 @@
 {
-  "totalVisits": 348,
-  "todayVisits": 87,
+  "totalVisits": 349,
+  "todayVisits": 88,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 308,
+  "uniqueVisitors": 309,
   "whatsappClicks": 14,
   "pageViews": {
-    "home": 341,
+    "home": 342,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 331,
+    "mobile": 332,
     "desktop": 17,
     "tablet": 0
   },
@@ -46,14 +46,26 @@
     "Los Angeles": 1,
     "Al Aziziyah": 1,
     "درنة": 2,
-    "Zuwarah": 3
+    "Zuwarah": 3,
+    "إجدابيا": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 42,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 289
+    "فيسبوك (Facebook)": 290
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798536585046-mm8p",
+      "city": "إجدابيا",
+      "region": "Al Waḩat",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T09:29:45.046Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798536511623-g7te",
       "city": "طرابلس",
@@ -481,17 +493,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T06:46:48.569Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798526597277-guej",
-      "city": "بنغازي",
-      "region": "Sha‘biyat Banghazi",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T06:43:17.277Z",
       "page": "الصفحة الرئيسية"
     }
   ]
