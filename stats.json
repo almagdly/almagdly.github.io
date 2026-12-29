@@ -1,16 +1,16 @@
 {
-  "totalVisits": 437,
-  "todayVisits": 176,
+  "totalVisits": 438,
+  "todayVisits": 177,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 392,
+  "uniqueVisitors": 393,
   "whatsappClicks": 17,
   "pageViews": {
-    "home": 430,
+    "home": 431,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 417,
+    "mobile": 418,
     "desktop": 20,
     "tablet": 0
   },
@@ -48,7 +48,7 @@
     "درنة": 2,
     "Zuwarah": 8,
     "إجدابيا": 1,
-    "Cairo": 1,
+    "Cairo": 2,
     "San Francisco": 1,
     "Giza": 1,
     "N'Djamena": 1,
@@ -58,9 +58,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 375
+    "فيسبوك (Facebook)": 376
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798561380124-nci6",
+      "city": "Cairo",
+      "region": "Cairo Governorate",
+      "country": "Egypt",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-29T16:23:00.124Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798561322075-712k",
       "city": "طبرق",
@@ -488,17 +499,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-29T13:39:57.483Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798551572244-89ik",
-      "city": "الزاوية",
-      "region": "Az Zawiyah",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T13:39:32.244Z",
       "page": "الصفحة الرئيسية"
     }
   ]
