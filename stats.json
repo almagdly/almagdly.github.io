@@ -1,16 +1,16 @@
 {
-  "totalVisits": 365,
-  "todayVisits": 104,
+  "totalVisits": 366,
+  "todayVisits": 105,
   "lastVisitDate": "2026-12-29",
   "uniqueVisitors": 323,
   "whatsappClicks": 14,
   "pageViews": {
-    "home": 358,
+    "home": 359,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 346,
+    "mobile": 347,
     "desktop": 19,
     "tablet": 0
   },
@@ -38,7 +38,7 @@
     "المرج": 2,
     "Samaluţ": 1,
     "سبها": 14,
-    "Tunis": 4,
+    "Tunis": 5,
     "Oslo": 1,
     "الزاوية": 5,
     "Kebili": 1,
@@ -54,9 +54,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 44,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 304
+    "فيسبوك (Facebook)": 305
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798540349351-rerh",
+      "city": "Tunis",
+      "region": "Gouvernorat de Tunis",
+      "country": "Tunisia",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T10:32:29.351Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798540135429-wlpe",
       "city": "San Francisco",
@@ -484,17 +495,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T07:56:23.927Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798530937009-22j6",
-      "city": "البيضاء",
-      "region": "Al Jabal al Akhḑar",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T07:55:37.009Z",
       "page": "الصفحة الرئيسية"
     }
   ]
