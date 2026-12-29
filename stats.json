@@ -1,16 +1,16 @@
 {
-  "totalVisits": 271,
-  "todayVisits": 10,
+  "totalVisits": 272,
+  "todayVisits": 11,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 236,
+  "uniqueVisitors": 237,
   "whatsappClicks": 11,
   "pageViews": {
-    "home": 264,
+    "home": 265,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 254,
+    "mobile": 255,
     "desktop": 17,
     "tablet": 0
   },
@@ -45,14 +45,25 @@
     "الخمس": 1,
     "Los Angeles": 1,
     "Al Aziziyah": 1,
-    "درنة": 1
+    "درنة": 2
   },
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 213
+    "فيسبوك (Facebook)": 214
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798511771794-m1ft",
+      "city": "درنة",
+      "region": "Darnah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T02:36:11.794Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798510446953-4t72",
       "city": "بنغازي",
@@ -480,17 +491,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T23:31:09.114Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798500389735-eqz0",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T23:26:29.735Z",
       "page": "الصفحة الرئيسية"
     }
   ]
