@@ -1,24 +1,24 @@
 {
-  "totalVisits": 617,
-  "todayVisits": 42,
+  "totalVisits": 618,
+  "todayVisits": 43,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 561,
+  "uniqueVisitors": 562,
   "whatsappClicks": 22,
   "pageViews": {
-    "home": 608,
+    "home": 609,
     "designs": 7,
     "contact": 1,
     "design-detail": 1
   },
   "devices": {
-    "mobile": 595,
+    "mobile": 596,
     "desktop": 20,
     "tablet": 2
   },
   "cities": {
     "البيضاء": 35,
     "Dallas": 3,
-    "طرابلس": 331,
+    "طرابلس": 332,
     "Kane": 1,
     "Washington": 8,
     "San Jose": 3,
@@ -64,9 +64,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 555
+    "فيسبوك (Facebook)": 556
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798586478929-nltu",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-29T23:21:18.929Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798585625447-wwj9",
       "city": "طبرق",
@@ -494,17 +505,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T21:43:15.043Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798580564693-vzy5",
-      "city": "طبرق",
-      "region": "Al Buţnan",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T21:42:44.693Z",
       "page": "الصفحة الرئيسية"
     }
   ]
