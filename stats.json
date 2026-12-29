@@ -1,17 +1,17 @@
 {
-  "totalVisits": 602,
-  "todayVisits": 27,
+  "totalVisits": 603,
+  "todayVisits": 28,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 548,
+  "uniqueVisitors": 549,
   "whatsappClicks": 22,
   "pageViews": {
-    "home": 593,
+    "home": 594,
     "designs": 7,
     "contact": 1,
     "design-detail": 1
   },
   "devices": {
-    "mobile": 580,
+    "mobile": 581,
     "desktop": 20,
     "tablet": 2
   },
@@ -41,7 +41,7 @@
     "سبها": 23,
     "Tunis": 5,
     "Oslo": 1,
-    "الزاوية": 13,
+    "الزاوية": 14,
     "Kebili": 1,
     "الخمس": 4,
     "Los Angeles": 1,
@@ -64,9 +64,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 540
+    "فيسبوك (Facebook)": 541
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798583816850-wv4n",
+      "city": "الزاوية",
+      "region": "Az Zawiyah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T22:36:56.850Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798583781507-l7zk",
       "city": "بنغازي",
@@ -494,17 +505,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T21:08:10.677Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798577823470-v30u",
-      "city": "Cairo",
-      "region": "Cairo Governorate",
-      "country": "Egypt",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T20:57:03.470Z",
       "page": "الصفحة الرئيسية"
     }
   ]
