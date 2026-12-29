@@ -1,16 +1,16 @@
 {
-  "totalVisits": 533,
-  "todayVisits": 272,
+  "totalVisits": 534,
+  "todayVisits": 273,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 482,
+  "uniqueVisitors": 483,
   "whatsappClicks": 18,
   "pageViews": {
-    "home": 526,
+    "home": 527,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 512,
+    "mobile": 513,
     "desktop": 20,
     "tablet": 1
   },
@@ -56,14 +56,26 @@
     "غير محدد": 1,
     "Sfax": 1,
     "Manfaluţ": 1,
-    "Hun": 2
+    "Hun": 2,
+    "London": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 471
+    "فيسبوك (Facebook)": 472
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798574456143-i4qr",
+      "city": "London",
+      "region": "England",
+      "country": "United Kingdom",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-29T20:00:56.143Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798574326172-w1uv",
       "city": "طرابلس",
@@ -491,17 +503,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T18:44:49.206Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798569974626-0oty",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T18:46:14.626Z",
       "page": "الصفحة الرئيسية"
     }
   ]
