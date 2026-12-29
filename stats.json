@@ -1,23 +1,23 @@
 {
-  "totalVisits": 525,
-  "todayVisits": 264,
+  "totalVisits": 526,
+  "todayVisits": 265,
   "lastVisitDate": "2026-12-29",
   "uniqueVisitors": 475,
   "whatsappClicks": 18,
   "pageViews": {
-    "home": 518,
+    "home": 519,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 504,
+    "mobile": 505,
     "desktop": 20,
     "tablet": 1
   },
   "cities": {
     "البيضاء": 34,
     "Dallas": 3,
-    "طرابلس": 280,
+    "طرابلس": 281,
     "Kane": 1,
     "Washington": 8,
     "San Jose": 3,
@@ -61,9 +61,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 463
+    "فيسبوك (Facebook)": 464
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798573094965-l6lq",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T19:38:14.965Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798572951366-uztg",
       "city": "بنغازي",
@@ -491,17 +502,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T18:30:22.247Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798569015941-8n3o",
-      "city": "Manfaluţ",
-      "region": "Muḩafazat Asyuţ",
-      "country": "Egypt",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T18:30:15.941Z",
       "page": "الصفحة الرئيسية"
     }
   ]
