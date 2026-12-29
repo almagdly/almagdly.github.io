@@ -1,23 +1,23 @@
 {
-  "totalVisits": 306,
-  "todayVisits": 45,
+  "totalVisits": 307,
+  "todayVisits": 46,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 270,
+  "uniqueVisitors": 271,
   "whatsappClicks": 12,
   "pageViews": {
-    "home": 299,
+    "home": 300,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 289,
+    "mobile": 290,
     "desktop": 17,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 30,
     "Dallas": 3,
-    "طرابلس": 153,
+    "طرابلس": 154,
     "Kane": 1,
     "Washington": 7,
     "San Jose": 3,
@@ -50,9 +50,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 248
+    "فيسبوك (Facebook)": 249
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798526074680-amjl",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-29T06:34:34.680Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798526026392-k96g",
       "city": "البيضاء",
@@ -480,17 +491,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T01:55:42.891Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798508128759-e1l0",
-      "city": "درنة",
-      "region": "Darnah",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-29T01:35:28.759Z",
       "page": "الصفحة الرئيسية"
     }
   ]
