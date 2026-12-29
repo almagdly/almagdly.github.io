@@ -1,16 +1,16 @@
 {
-  "totalVisits": 549,
-  "todayVisits": 288,
+  "totalVisits": 550,
+  "todayVisits": 289,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 497,
+  "uniqueVisitors": 498,
   "whatsappClicks": 18,
   "pageViews": {
-    "home": 542,
+    "home": 543,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 528,
+    "mobile": 529,
     "desktop": 20,
     "tablet": 1
   },
@@ -57,14 +57,26 @@
     "Sfax": 1,
     "Manfaluţ": 1,
     "Hun": 2,
-    "London": 1
+    "London": 1,
+    "Alexandria": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 487
+    "فيسبوك (Facebook)": 488
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798576135743-u12l",
+      "city": "Alexandria",
+      "region": "Alexandria",
+      "country": "Egypt",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T20:28:55.743Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798576065976-o2zy",
       "city": "طرابلس",
@@ -492,17 +504,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T19:11:46.689Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798571433070-5wyp",
-      "city": "بنغازي",
-      "region": "Sha‘biyat Banghazi",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T19:10:33.070Z",
       "page": "الصفحة الرئيسية"
     }
   ]
