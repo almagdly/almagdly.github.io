@@ -1,16 +1,16 @@
 {
-  "totalVisits": 324,
-  "todayVisits": 63,
+  "totalVisits": 325,
+  "todayVisits": 64,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 285,
+  "uniqueVisitors": 286,
   "whatsappClicks": 14,
   "pageViews": {
-    "home": 317,
+    "home": 318,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 307,
+    "mobile": 308,
     "desktop": 17,
     "tablet": 0
   },
@@ -46,14 +46,25 @@
     "Los Angeles": 1,
     "Al Aziziyah": 1,
     "درنة": 2,
-    "Zuwarah": 2
+    "Zuwarah": 3
   },
   "sources": {
     "زيارة مباشرة (Direct)": 42,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 265
+    "فيسبوك (Facebook)": 266
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798530495829-e5o1",
+      "city": "Zuwarah",
+      "region": "An Nuqaţ al Khams",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T07:48:15.829Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798530448747-ig56",
       "city": "طرابلس",
@@ -481,17 +492,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T05:11:52.132Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798519847600-camf",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T04:50:47.600Z",
       "page": "الصفحة الرئيسية"
     }
   ]
