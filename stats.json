@@ -1,16 +1,16 @@
 {
-  "totalVisits": 353,
-  "todayVisits": 92,
+  "totalVisits": 354,
+  "todayVisits": 93,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 313,
+  "uniqueVisitors": 314,
   "whatsappClicks": 14,
   "pageViews": {
-    "home": 346,
+    "home": 347,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 335,
+    "mobile": 336,
     "desktop": 18,
     "tablet": 0
   },
@@ -47,14 +47,26 @@
     "Al Aziziyah": 1,
     "درنة": 2,
     "Zuwarah": 3,
-    "إجدابيا": 1
+    "إجدابيا": 1,
+    "Cairo": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 43,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 293
+    "فيسبوك (Facebook)": 294
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798538272661-zqlu",
+      "city": "Cairo",
+      "region": "Cairo Governorate",
+      "country": "Egypt",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T09:57:52.661Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798537948519-9wub",
       "city": "Washington",
@@ -482,17 +494,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T07:10:14.139Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798528153261-cbg5",
-      "city": "Zuwarah",
-      "region": "An Nuqaţ al Khams",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T07:09:13.261Z",
       "page": "الصفحة الرئيسية"
     }
   ]
