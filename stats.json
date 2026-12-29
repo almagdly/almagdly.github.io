@@ -1,16 +1,16 @@
 {
-  "totalVisits": 531,
-  "todayVisits": 270,
+  "totalVisits": 532,
+  "todayVisits": 271,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 480,
+  "uniqueVisitors": 481,
   "whatsappClicks": 18,
   "pageViews": {
-    "home": 524,
+    "home": 525,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 510,
+    "mobile": 511,
     "desktop": 20,
     "tablet": 1
   },
@@ -56,14 +56,25 @@
     "غير محدد": 1,
     "Sfax": 1,
     "Manfaluţ": 1,
-    "Hun": 1
+    "Hun": 2
   },
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 469
+    "فيسبوك (Facebook)": 470
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798574266473-73gk",
+      "city": "Hun",
+      "region": "Al Jufrah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T19:57:46.473Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798574225067-mpwu",
       "city": "طرابلس",
@@ -491,17 +502,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T18:46:07.964Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798569949112-3zn5",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T18:45:49.112Z",
       "page": "الصفحة الرئيسية"
     }
   ]
