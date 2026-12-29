@@ -1,23 +1,23 @@
 {
-  "totalVisits": 404,
-  "todayVisits": 143,
+  "totalVisits": 405,
+  "todayVisits": 144,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 360,
+  "uniqueVisitors": 361,
   "whatsappClicks": 17,
   "pageViews": {
-    "home": 397,
+    "home": 398,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 385,
+    "mobile": 386,
     "desktop": 19,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 33,
     "Dallas": 3,
-    "طرابلس": 206,
+    "طرابلس": 207,
     "Kane": 1,
     "Washington": 8,
     "San Jose": 3,
@@ -56,9 +56,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 44,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 343
+    "فيسبوك (Facebook)": 344
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798552802635-9ned",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T14:00:02.635Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798552570816-7h8r",
       "city": "الخمس",
@@ -486,17 +497,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T10:32:29.351Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798540135429-wlpe",
-      "city": "San Francisco",
-      "region": "California",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "ماك (Mac)",
-      "timestamp": "2026-12-29T10:28:55.429Z",
       "page": "الصفحة الرئيسية"
     }
   ]
