@@ -1,23 +1,23 @@
 {
-  "totalVisits": 486,
-  "todayVisits": 225,
+  "totalVisits": 487,
+  "todayVisits": 226,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 440,
+  "uniqueVisitors": 441,
   "whatsappClicks": 18,
   "pageViews": {
-    "home": 479,
+    "home": 480,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 466,
+    "mobile": 467,
     "desktop": 20,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 33,
     "Dallas": 3,
-    "طرابلس": 260,
+    "طرابلس": 261,
     "Kane": 1,
     "Washington": 8,
     "San Jose": 3,
@@ -60,9 +60,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 424
+    "فيسبوك (Facebook)": 425
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798569022247-a8n0",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T18:30:22.247Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798569015941-8n3o",
       "city": "Manfaluţ",
@@ -490,17 +501,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T16:58:37.123Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798563142300-hhnx",
-      "city": "Sfax",
-      "region": "Gouvernorat de Sfax",
-      "country": "Tunisia",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T16:52:22.300Z",
       "page": "الصفحة الرئيسية"
     }
   ]
