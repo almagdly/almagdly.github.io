@@ -1,17 +1,17 @@
 {
-  "totalVisits": 589,
-  "todayVisits": 14,
+  "totalVisits": 590,
+  "todayVisits": 15,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 535,
+  "uniqueVisitors": 536,
   "whatsappClicks": 22,
   "pageViews": {
-    "home": 580,
+    "home": 581,
     "designs": 7,
     "contact": 1,
     "design-detail": 1
   },
   "devices": {
-    "mobile": 567,
+    "mobile": 568,
     "desktop": 20,
     "tablet": 2
   },
@@ -41,7 +41,7 @@
     "سبها": 21,
     "Tunis": 5,
     "Oslo": 1,
-    "الزاوية": 12,
+    "الزاوية": 13,
     "Kebili": 1,
     "الخمس": 4,
     "Los Angeles": 1,
@@ -64,9 +64,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 527
+    "فيسبوك (Facebook)": 528
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798582213494-5qnt",
+      "city": "الزاوية",
+      "region": "Az Zawiyah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T22:10:13.494Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798581854212-rpla",
       "city": "طرابلس",
@@ -494,17 +505,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T20:35:36.043Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798576135743-u12l",
-      "city": "Alexandria",
-      "region": "Alexandria",
-      "country": "Egypt",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T20:28:55.743Z",
       "page": "الصفحة الرئيسية"
     }
   ]
