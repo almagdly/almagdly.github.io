@@ -1,16 +1,16 @@
 {
-  "totalVisits": 256,
-  "todayVisits": 14,
+  "totalVisits": 257,
+  "todayVisits": 15,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 222,
+  "uniqueVisitors": 223,
   "whatsappClicks": 11,
   "pageViews": {
-    "home": 249,
+    "home": 250,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 239,
+    "mobile": 240,
     "desktop": 17,
     "tablet": 0
   },
@@ -37,7 +37,7 @@
     "Sousse": 1,
     "المرج": 2,
     "Samaluţ": 1,
-    "سبها": 4,
+    "سبها": 5,
     "Tunis": 4,
     "Oslo": 1,
     "الزاوية": 2,
@@ -49,9 +49,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 41,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 198
+    "فيسبوك (Facebook)": 199
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798506361934-09vu",
+      "city": "سبها",
+      "region": "Sabha",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T01:06:01.934Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798506071194-2eb3",
       "city": "طرابلس",
@@ -479,17 +490,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-28T22:40:48.118Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798496886175-l0uq",
-      "city": "Bani Walid",
-      "region": "Sha‘biyat Misratah",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-28T22:28:06.175Z",
       "page": "الصفحة الرئيسية"
     }
   ]
