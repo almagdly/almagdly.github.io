@@ -1,23 +1,23 @@
 {
-  "totalVisits": 464,
-  "todayVisits": 203,
+  "totalVisits": 465,
+  "todayVisits": 204,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 419,
+  "uniqueVisitors": 420,
   "whatsappClicks": 17,
   "pageViews": {
-    "home": 457,
+    "home": 458,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 444,
+    "mobile": 445,
     "desktop": 20,
     "tablet": 0
   },
   "cities": {
     "البيضاء": 33,
     "Dallas": 3,
-    "طرابلس": 247,
+    "طرابلس": 248,
     "Kane": 1,
     "Washington": 8,
     "San Jose": 3,
@@ -59,9 +59,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 402
+    "فيسبوك (Facebook)": 403
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798565560698-0iz4",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T17:32:40.699Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798565476757-2p19",
       "city": "سبها",
@@ -489,17 +500,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-29T15:34:22.020Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798558246447-3qjh",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T15:30:46.447Z",
       "page": "الصفحة الرئيسية"
     }
   ]
