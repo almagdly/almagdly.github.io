@@ -1,16 +1,16 @@
 {
-  "totalVisits": 357,
-  "todayVisits": 96,
+  "totalVisits": 358,
+  "todayVisits": 97,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 316,
+  "uniqueVisitors": 317,
   "whatsappClicks": 14,
   "pageViews": {
-    "home": 350,
+    "home": 351,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 339,
+    "mobile": 340,
     "desktop": 18,
     "tablet": 0
   },
@@ -27,7 +27,7 @@
     "Zagreb": 1,
     "Abasto": 1,
     "Singapore": 1,
-    "بنغازي": 58,
+    "بنغازي": 59,
     "Frankfurt am Main": 1,
     "Aubervilliers": 1,
     "Boston": 1,
@@ -53,9 +53,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 43,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 297
+    "فيسبوك (Facebook)": 298
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798538797065-9fbm",
+      "city": "بنغازي",
+      "region": "Sha‘biyat Banghazi",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T10:06:37.065Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798538438801-xw9r",
       "city": "طرابلس",
@@ -483,17 +494,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-29T07:24:11.709Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798528614681-mstu",
-      "city": "Zuwarah",
-      "region": "An Nuqaţ al Khams",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T07:16:54.681Z",
       "page": "الصفحة الرئيسية"
     }
   ]
