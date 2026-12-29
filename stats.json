@@ -1,17 +1,17 @@
 {
-  "totalVisits": 611,
-  "todayVisits": 36,
+  "totalVisits": 612,
+  "todayVisits": 37,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 555,
+  "uniqueVisitors": 556,
   "whatsappClicks": 22,
   "pageViews": {
-    "home": 602,
+    "home": 603,
     "designs": 7,
     "contact": 1,
     "design-detail": 1
   },
   "devices": {
-    "mobile": 589,
+    "mobile": 590,
     "desktop": 20,
     "tablet": 2
   },
@@ -57,16 +57,27 @@
     "غير محدد": 2,
     "Sfax": 1,
     "Manfaluţ": 1,
-    "Hun": 2,
+    "Hun": 3,
     "London": 1,
     "Alexandria": 2
   },
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 549
+    "فيسبوك (Facebook)": 550
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798584691410-b9co",
+      "city": "Hun",
+      "region": "Al Jufrah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T22:51:31.410Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798584648332-g875",
       "city": "بنغازي",
@@ -494,17 +505,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T21:34:02.329Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798579861436-1zis",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T21:31:01.436Z",
       "page": "الصفحة الرئيسية"
     }
   ]
