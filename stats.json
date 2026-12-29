@@ -1,16 +1,16 @@
 {
-  "totalVisits": 396,
-  "todayVisits": 135,
+  "totalVisits": 397,
+  "todayVisits": 136,
   "lastVisitDate": "2026-12-29",
-  "uniqueVisitors": 352,
+  "uniqueVisitors": 353,
   "whatsappClicks": 16,
   "pageViews": {
-    "home": 389,
+    "home": 390,
     "designs": 6,
     "contact": 1
   },
   "devices": {
-    "mobile": 377,
+    "mobile": 378,
     "desktop": 19,
     "tablet": 0
   },
@@ -50,14 +50,26 @@
     "إجدابيا": 1,
     "Cairo": 1,
     "San Francisco": 1,
-    "Giza": 1
+    "Giza": 1,
+    "N'Djamena": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 44,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 335
+    "فيسبوك (Facebook)": 336
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798551502389-yot4",
+      "city": "N'Djamena",
+      "region": "N'Djamena",
+      "country": "Chad",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-29T13:38:22.389Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798551403319-dbyr",
       "city": "Zuwarah",
@@ -485,17 +497,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-29T10:06:37.065Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798538438801-xw9r",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-29T10:00:38.801Z",
       "page": "الصفحة الرئيسية"
     }
   ]
