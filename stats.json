@@ -1,24 +1,24 @@
 {
-  "totalVisits": 774,
-  "todayVisits": 145,
+  "totalVisits": 775,
+  "todayVisits": 146,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 710,
+  "uniqueVisitors": 711,
   "whatsappClicks": 30,
   "pageViews": {
-    "home": 763,
+    "home": 764,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 751,
+    "mobile": 752,
     "desktop": 21,
     "tablet": 2
   },
   "cities": {
     "البيضاء": 38,
     "Dallas": 3,
-    "طرابلس": 430,
+    "طرابلس": 431,
     "Kane": 1,
     "Washington": 10,
     "San Jose": 3,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 47,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 709
+    "فيسبوك (Facebook)": 710
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798634182026-ntkc",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T12:36:22.026Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798633776448-jlm5",
       "city": "طرابلس",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T08:52:56.312Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798620685899-5bvd",
-      "city": "Jeddah",
-      "region": "Mecca Region",
-      "country": "Saudi Arabia",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T08:51:25.899Z",
       "page": "الصفحة الرئيسية"
     }
   ]
