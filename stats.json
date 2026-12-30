@@ -1,17 +1,17 @@
 {
-  "totalVisits": 825,
-  "todayVisits": 196,
+  "totalVisits": 826,
+  "todayVisits": 197,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 758,
+  "uniqueVisitors": 759,
   "whatsappClicks": 37,
   "pageViews": {
-    "home": 811,
+    "home": 812,
     "designs": 10,
     "contact": 1,
     "design-detail": 3
   },
   "devices": {
-    "mobile": 798,
+    "mobile": 799,
     "desktop": 24,
     "tablet": 3
   },
@@ -28,7 +28,7 @@
     "Zagreb": 1,
     "Abasto": 1,
     "Singapore": 1,
-    "بنغازي": 138,
+    "بنغازي": 139,
     "Frankfurt am Main": 1,
     "Aubervilliers": 1,
     "Boston": 1,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 60,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 747
+    "فيسبوك (Facebook)": 748
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798668566468-2uj4",
+      "city": "بنغازي",
+      "region": "Sha‘biyat Banghazi",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T22:09:26.468Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798667870942-wyfe",
       "city": "طرابلس",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T12:56:46.055Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798635363152-5yrc",
-      "city": "Washington",
-      "region": "District of Columbia",
-      "country": "United States",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-30T12:56:03.152Z",
       "page": "الصفحة الرئيسية"
     }
   ]
