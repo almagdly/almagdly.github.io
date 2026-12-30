@@ -1,17 +1,17 @@
 {
-  "totalVisits": 797,
-  "todayVisits": 168,
+  "totalVisits": 798,
+  "todayVisits": 169,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 733,
+  "uniqueVisitors": 734,
   "whatsappClicks": 33,
   "pageViews": {
-    "home": 785,
+    "home": 786,
     "designs": 9,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 773,
+    "mobile": 774,
     "desktop": 22,
     "tablet": 2
   },
@@ -38,7 +38,7 @@
     "Sousse": 1,
     "المرج": 3,
     "Samaluţ": 1,
-    "سبها": 28,
+    "سبها": 29,
     "Tunis": 6,
     "Oslo": 1,
     "الزاوية": 19,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 48,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 731
+    "فيسبوك (Facebook)": 732
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798642215981-iseh",
+      "city": "سبها",
+      "region": "Sabha",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-30T14:50:15.981Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798641707475-leg2",
       "city": "طرابلس",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T11:17:46.683Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798629346122-9yc5",
-      "city": "Hun",
-      "region": "Al Jufrah",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T11:15:46.122Z",
       "page": "الصفحة الرئيسية"
     }
   ]
