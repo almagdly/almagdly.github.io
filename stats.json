@@ -1,17 +1,17 @@
 {
-  "totalVisits": 809,
-  "todayVisits": 180,
+  "totalVisits": 810,
+  "todayVisits": 181,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 744,
+  "uniqueVisitors": 745,
   "whatsappClicks": 34,
   "pageViews": {
-    "home": 795,
+    "home": 796,
     "designs": 10,
     "contact": 1,
     "design-detail": 3
   },
   "devices": {
-    "mobile": 785,
+    "mobile": 786,
     "desktop": 22,
     "tablet": 2
   },
@@ -43,7 +43,7 @@
     "Oslo": 1,
     "الزاوية": 19,
     "Kebili": 1,
-    "الخمس": 4,
+    "الخمس": 5,
     "Los Angeles": 1,
     "Al Aziziyah": 1,
     "درنة": 4,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 51,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 740
+    "فيسبوك (Facebook)": 741
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798647230681-3vpi",
+      "city": "الخمس",
+      "region": "Al Marqab",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T16:13:50.681Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798646912771-reo2",
       "city": "طرابلس",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T12:21:59.176Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798633009042-wgz5",
-      "city": "الزاوية",
-      "region": "Az Zawiyah",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T12:16:49.042Z",
       "page": "الصفحة الرئيسية"
     }
   ]
