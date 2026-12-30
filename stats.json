@@ -1,11 +1,11 @@
 {
-  "totalVisits": 810,
-  "todayVisits": 181,
+  "totalVisits": 811,
+  "todayVisits": 182,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 745,
+  "uniqueVisitors": 746,
   "whatsappClicks": 34,
   "pageViews": {
-    "home": 796,
+    "home": 797,
     "designs": 10,
     "contact": 1,
     "design-detail": 3
@@ -13,7 +13,7 @@
   "devices": {
     "mobile": 786,
     "desktop": 22,
-    "tablet": 2
+    "tablet": 3
   },
   "cities": {
     "البيضاء": 38,
@@ -47,7 +47,7 @@
     "Los Angeles": 1,
     "Al Aziziyah": 1,
     "درنة": 4,
-    "Zuwarah": 14,
+    "Zuwarah": 15,
     "إجدابيا": 3,
     "Cairo": 4,
     "San Francisco": 1,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 51,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 741
+    "فيسبوك (Facebook)": 742
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798648258940-nyls",
+      "city": "Zuwarah",
+      "region": "An Nuqaţ al Khams",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيباد (iPad)",
+      "timestamp": "2026-12-30T16:30:58.940Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798647230681-3vpi",
       "city": "الخمس",
@@ -498,17 +509,6 @@
       "sourceDetail": "تطبيق فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T12:23:24.448Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798633319176-zpox",
-      "city": "الزاوية",
-      "region": "Az Zawiyah",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T12:21:59.176Z",
       "page": "الصفحة الرئيسية"
     }
   ]
