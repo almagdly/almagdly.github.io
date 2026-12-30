@@ -1,24 +1,24 @@
 {
-  "totalVisits": 827,
-  "todayVisits": 198,
+  "totalVisits": 828,
+  "todayVisits": 199,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 760,
+  "uniqueVisitors": 761,
   "whatsappClicks": 37,
   "pageViews": {
     "home": 813,
     "designs": 10,
     "contact": 1,
-    "design-detail": 3
+    "design-detail": 4
   },
   "devices": {
-    "mobile": 800,
+    "mobile": 801,
     "desktop": 24,
     "tablet": 3
   },
   "cities": {
     "البيضاء": 38,
     "Dallas": 3,
-    "طرابلس": 462,
+    "طرابلس": 463,
     "Kane": 1,
     "Washington": 11,
     "San Jose": 3,
@@ -66,11 +66,22 @@
     "Oulad Azzouz": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 61,
+    "زيارة مباشرة (Direct)": 62,
     "بحث جوجل (Google)": 18,
     "فيسبوك (Facebook)": 748
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798669211026-fp0q",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-30T22:20:11.026Z",
+      "page": "تفاصيل تصميم"
+    },
     {
       "id": "vlog-1798669175354-3smx",
       "city": "طرابلس",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T12:58:28.228Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798635483165-ji9i",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-30T12:58:03.165Z",
       "page": "الصفحة الرئيسية"
     }
   ]
