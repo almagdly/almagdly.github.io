@@ -1,17 +1,17 @@
 {
-  "totalVisits": 720,
-  "todayVisits": 91,
+  "totalVisits": 721,
+  "todayVisits": 92,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 662,
+  "uniqueVisitors": 663,
   "whatsappClicks": 26,
   "pageViews": {
-    "home": 709,
+    "home": 710,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 697,
+    "mobile": 698,
     "desktop": 21,
     "tablet": 2
   },
@@ -20,7 +20,7 @@
     "Dallas": 3,
     "طرابلس": 394,
     "Kane": 1,
-    "Washington": 9,
+    "Washington": 10,
     "San Jose": 3,
     "Boardman": 1,
     "طبرق": 21,
@@ -64,11 +64,22 @@
     "Sirte": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 46,
+    "زيارة مباشرة (Direct)": 47,
     "بحث جوجل (Google)": 18,
     "فيسبوك (Facebook)": 656
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798616913048-qwhw",
+      "city": "Washington",
+      "region": "District of Columbia",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T07:48:33.048Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798616902480-vmmo",
       "city": "Washington",
@@ -496,17 +507,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T05:10:16.685Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798607306530-hd97",
-      "city": "طبرق",
-      "region": "Al Buţnan",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T05:08:26.530Z",
       "page": "الصفحة الرئيسية"
     }
   ]
