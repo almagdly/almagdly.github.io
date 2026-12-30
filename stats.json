@@ -1,24 +1,24 @@
 {
-  "totalVisits": 759,
-  "todayVisits": 130,
+  "totalVisits": 760,
+  "todayVisits": 131,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 700,
+  "uniqueVisitors": 701,
   "whatsappClicks": 28,
   "pageViews": {
-    "home": 748,
+    "home": 749,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 736,
+    "mobile": 737,
     "desktop": 21,
     "tablet": 2
   },
   "cities": {
     "البيضاء": 37,
     "Dallas": 3,
-    "طرابلس": 421,
+    "طرابلس": 422,
     "Kane": 1,
     "Washington": 10,
     "San Jose": 3,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 47,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 694
+    "فيسبوك (Facebook)": 695
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798629654315-w130",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T11:20:54.315Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798629466683-72y9",
       "city": "طرابلس",
@@ -498,17 +509,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T07:48:33.048Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798616902480-vmmo",
-      "city": "Washington",
-      "region": "District of Columbia",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-30T07:48:22.480Z",
       "page": "الصفحة الرئيسية"
     }
   ]
