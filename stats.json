@@ -1,24 +1,24 @@
 {
-  "totalVisits": 784,
-  "todayVisits": 155,
+  "totalVisits": 785,
+  "todayVisits": 156,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 720,
+  "uniqueVisitors": 721,
   "whatsappClicks": 31,
   "pageViews": {
-    "home": 772,
+    "home": 773,
     "designs": 9,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 761,
+    "mobile": 762,
     "desktop": 21,
     "tablet": 2
   },
   "cities": {
     "البيضاء": 38,
     "Dallas": 3,
-    "طرابلس": 439,
+    "طرابلس": 440,
     "Kane": 1,
     "Washington": 10,
     "San Jose": 3,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 47,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 719
+    "فيسبوك (Facebook)": 720
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798635352996-kxrr",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T12:55:52.996Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798635268293-7bxm",
       "city": "طرابلس",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T09:48:08.069Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798620306857-zavg",
-      "city": "Oulad Azzouz",
-      "region": "Casablanca-Settat",
-      "country": "Morocco",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T08:45:06.857Z",
       "page": "الصفحة الرئيسية"
     }
   ]
