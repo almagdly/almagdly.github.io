@@ -1,17 +1,17 @@
 {
-  "totalVisits": 717,
-  "todayVisits": 88,
+  "totalVisits": 718,
+  "todayVisits": 89,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 659,
+  "uniqueVisitors": 660,
   "whatsappClicks": 26,
   "pageViews": {
-    "home": 706,
+    "home": 707,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 695,
+    "mobile": 696,
     "desktop": 20,
     "tablet": 2
   },
@@ -60,14 +60,26 @@
     "Hun": 3,
     "London": 1,
     "Alexandria": 2,
-    "Gharyan": 1
+    "Gharyan": 1,
+    "Sirte": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 654
+    "فيسبوك (Facebook)": 655
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798616271026-tn96",
+      "city": "Sirte",
+      "region": "Surt",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-30T07:37:51.026Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798615464261-xjze",
       "city": "طرابلس",
@@ -495,17 +507,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T04:53:22.063Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798605335645-xcec",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T04:35:35.645Z",
       "page": "الصفحة الرئيسية"
     }
   ]
