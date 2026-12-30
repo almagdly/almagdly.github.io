@@ -1,17 +1,17 @@
 {
-  "totalVisits": 678,
-  "todayVisits": 49,
+  "totalVisits": 679,
+  "todayVisits": 50,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 620,
+  "uniqueVisitors": 621,
   "whatsappClicks": 25,
   "pageViews": {
-    "home": 667,
+    "home": 668,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 656,
+    "mobile": 657,
     "desktop": 20,
     "tablet": 2
   },
@@ -48,7 +48,7 @@
     "Al Aziziyah": 1,
     "درنة": 3,
     "Zuwarah": 14,
-    "إجدابيا": 1,
+    "إجدابيا": 2,
     "Cairo": 4,
     "San Francisco": 1,
     "Giza": 1,
@@ -64,9 +64,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 616
+    "فيسبوك (Facebook)": 617
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798606402063-m9d5",
+      "city": "إجدابيا",
+      "region": "Al Waḩat",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T04:53:22.063Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798605335645-xcec",
       "city": "طرابلس",
@@ -494,17 +505,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T00:32:12.866Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798590640282-ytgj",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T00:30:40.282Z",
       "page": "الصفحة الرئيسية"
     }
   ]
