@@ -1,17 +1,17 @@
 {
-  "totalVisits": 688,
-  "todayVisits": 59,
+  "totalVisits": 689,
+  "todayVisits": 60,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 630,
+  "uniqueVisitors": 631,
   "whatsappClicks": 25,
   "pageViews": {
-    "home": 677,
+    "home": 678,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 666,
+    "mobile": 667,
     "desktop": 20,
     "tablet": 2
   },
@@ -34,7 +34,7 @@
     "Boston": 1,
     "Murzuk": 1,
     "Surman": 3,
-    "Bani Walid": 16,
+    "Bani Walid": 17,
     "Sousse": 1,
     "المرج": 3,
     "Samaluţ": 1,
@@ -64,9 +64,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 17,
-    "فيسبوك (Facebook)": 626
+    "فيسبوك (Facebook)": 627
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798610551619-8x5u",
+      "city": "Bani Walid",
+      "region": "Sha‘biyat Misratah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T06:02:31.619Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798609795055-fx6c",
       "city": "بنغازي",
@@ -495,17 +506,6 @@
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T01:26:28.081Z",
       "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798593938173-rk7d",
-      "city": "Zuwarah",
-      "region": "An Nuqaţ al Khams",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-30T01:25:38.173Z",
-      "page": "تفاصيل تصميم"
     }
   ]
 }
