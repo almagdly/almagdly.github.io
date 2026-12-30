@@ -1,24 +1,24 @@
 {
-  "totalVisits": 718,
-  "todayVisits": 89,
+  "totalVisits": 719,
+  "todayVisits": 90,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 660,
+  "uniqueVisitors": 661,
   "whatsappClicks": 26,
   "pageViews": {
-    "home": 707,
+    "home": 708,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 696,
+    "mobile": 697,
     "desktop": 20,
     "tablet": 2
   },
   "cities": {
     "البيضاء": 36,
     "Dallas": 3,
-    "طرابلس": 393,
+    "طرابلس": 394,
     "Kane": 1,
     "Washington": 8,
     "San Jose": 3,
@@ -66,9 +66,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 45,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 655
+    "فيسبوك (Facebook)": 656
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798616713740-rc72",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-30T07:45:13.740Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798616271026-tn96",
       "city": "Sirte",
@@ -496,17 +507,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-30T04:54:46.816Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798606402063-m9d5",
-      "city": "إجدابيا",
-      "region": "Al Waḩat",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T04:53:22.063Z",
       "page": "الصفحة الرئيسية"
     }
   ]
