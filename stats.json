@@ -1,17 +1,17 @@
 {
-  "totalVisits": 744,
-  "todayVisits": 115,
+  "totalVisits": 745,
+  "todayVisits": 116,
   "lastVisitDate": "2026-12-30",
-  "uniqueVisitors": 686,
+  "uniqueVisitors": 687,
   "whatsappClicks": 26,
   "pageViews": {
-    "home": 733,
+    "home": 734,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 721,
+    "mobile": 722,
     "desktop": 21,
     "tablet": 2
   },
@@ -62,14 +62,26 @@
     "Alexandria": 2,
     "Gharyan": 1,
     "Sirte": 1,
-    "Jeddah": 1
+    "Jeddah": 1,
+    "Oulad Azzouz": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 47,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 679
+    "فيسبوك (Facebook)": 680
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798620306857-zavg",
+      "city": "Oulad Azzouz",
+      "region": "Casablanca-Settat",
+      "country": "Morocco",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T08:45:06.857Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798623494915-krdl",
       "city": "طرابلس",
@@ -497,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-30T06:45:46.264Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798612933519-set7",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "أندرويد (Android)",
-      "timestamp": "2026-12-30T06:42:13.519Z",
       "page": "الصفحة الرئيسية"
     }
   ]
