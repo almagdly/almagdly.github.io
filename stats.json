@@ -1,17 +1,17 @@
 {
-  "totalVisits": 757,
-  "todayVisits": 128,
+  "totalVisits": 758,
+  "todayVisits": 129,
   "lastVisitDate": "2026-12-30",
   "uniqueVisitors": 699,
   "whatsappClicks": 28,
   "pageViews": {
-    "home": 746,
+    "home": 747,
     "designs": 8,
     "contact": 1,
     "design-detail": 2
   },
   "devices": {
-    "mobile": 734,
+    "mobile": 735,
     "desktop": 21,
     "tablet": 2
   },
@@ -57,7 +57,7 @@
     "غير محدد": 2,
     "Sfax": 1,
     "Manfaluţ": 1,
-    "Hun": 3,
+    "Hun": 4,
     "London": 1,
     "Alexandria": 2,
     "Gharyan": 1,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 47,
     "بحث جوجل (Google)": 18,
-    "فيسبوك (Facebook)": 692
+    "فيسبوك (Facebook)": 693
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798629346122-9yc5",
+      "city": "Hun",
+      "region": "Al Jufrah",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2026-12-30T11:15:46.122Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798628684443-70da",
       "city": "سبها",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-30T07:45:13.740Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798616271026-tn96",
-      "city": "Sirte",
-      "region": "Surt",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-30T07:37:51.026Z",
       "page": "الصفحة الرئيسية"
     }
   ]
