@@ -1,25 +1,25 @@
 {
-  "totalVisits": 850,
-  "todayVisits": 13,
+  "totalVisits": 851,
+  "todayVisits": 14,
   "lastVisitDate": "2026-12-31",
   "uniqueVisitors": 779,
   "whatsappClicks": 39,
   "pageViews": {
     "home": 832,
-    "designs": 11,
+    "designs": 12,
     "contact": 1,
     "design-detail": 6
   },
   "devices": {
     "mobile": 821,
-    "desktop": 26,
+    "desktop": 27,
     "tablet": 3
   },
   "cities": {
     "البيضاء": 38,
     "Dallas": 3,
     "طرابلس": 476,
-    "Kane": 2,
+    "Kane": 3,
     "Washington": 11,
     "San Jose": 3,
     "Boardman": 1,
@@ -66,11 +66,22 @@
     "Oulad Azzouz": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 76,
+    "زيارة مباشرة (Direct)": 77,
     "بحث جوجل (Google)": 18,
     "فيسبوك (Facebook)": 756
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798740747424-an6v",
+      "city": "Kane",
+      "region": "Iowa",
+      "country": "United States",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "كمبيوتر (Desktop)",
+      "timestamp": "2026-12-31T18:12:27.424Z",
+      "page": "معرض الأعمال"
+    },
     {
       "id": "vlog-1798740719031-ld9x",
       "city": "Kane",
@@ -498,17 +509,6 @@
       "sourceDetail": "رابط / إعلان فيسبوك",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-30T16:48:12.144Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798648258940-nyls",
-      "city": "Zuwarah",
-      "region": "An Nuqaţ al Khams",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيباد (iPad)",
-      "timestamp": "2026-12-30T16:30:58.940Z",
       "page": "الصفحة الرئيسية"
     }
   ]
