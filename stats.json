@@ -1,24 +1,24 @@
 {
-  "totalVisits": 852,
-  "todayVisits": 15,
+  "totalVisits": 853,
+  "todayVisits": 16,
   "lastVisitDate": "2026-12-31",
   "uniqueVisitors": 780,
   "whatsappClicks": 39,
   "pageViews": {
-    "home": 833,
+    "home": 834,
     "designs": 12,
     "contact": 1,
     "design-detail": 6
   },
   "devices": {
-    "mobile": 822,
+    "mobile": 823,
     "desktop": 27,
     "tablet": 3
   },
   "cities": {
     "البيضاء": 38,
     "Dallas": 3,
-    "طرابلس": 476,
+    "طرابلس": 477,
     "Kane": 3,
     "Washington": 11,
     "San Jose": 3,
@@ -66,11 +66,22 @@
     "Oulad Azzouz": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 78,
+    "زيارة مباشرة (Direct)": 79,
     "بحث جوجل (Google)": 18,
     "فيسبوك (Facebook)": 756
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798747236834-jjgp",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2026-12-31T20:00:36.834Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798744808660-lkvq",
       "city": "بنغازي",
@@ -498,17 +509,6 @@
       "sourceDetail": "دخول مباشر للموقع",
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-30T17:20:27.191Z",
-      "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798649749055-4lip",
-      "city": "San Francisco",
-      "region": "California",
-      "country": "United States",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "كمبيوتر (Desktop)",
-      "timestamp": "2026-12-30T16:55:49.055Z",
       "page": "الصفحة الرئيسية"
     }
   ]
