@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-31T06:56:32.333Z",
+  "updatedAt": "2026-12-31T06:56:52.748Z",
   "settings": {
     "phone": "094 5919679",
     "additionalPhones": [
@@ -56,13 +56,14 @@
       {
         "id": "branch-benghazi",
         "city": "بنغازي",
-        "name": "فرع وخدمات بنغازي",
+        "name": "خدمة المجد في بنغازي",
         "isHQ": false,
-        "address": "بنغازي - ليبيا (خدمة التصميم الهندسي، أخذ المقاسات، والتنفيذ)",
+        "address": "بنغازي ومدن شرق ليبيا — مهندسونا يزورون منزلك لأخذ المقاسات والتصميم والتنفيذ حسب الموعد. المقر الرئيسي في البيضاء.",
         "phone": "094 5919679",
         "whatsapp": "218945919679",
         "workingHours": "السبت - الخميس: 9:00 ص - 9:00 م",
-        "isActive": true
+        "isActive": true,
+        "mapUrl": ""
       }
     ],
     "address": "البيضاء — شارع القهاوي (بالقرب من قرطاسية بغداد) • طرابلس • بنغازي",
@@ -84,7 +85,7 @@
     "githubRepo": "almagdly/almagdly.github.io",
     "githubBranch": "main",
     "autoSyncToGithub": true,
-    "lastSyncTime": "2026-10-19T15:57:47.610Z"
+    "lastSyncTime": "2026-12-31T06:56:37.580Z"
   },
   "designs": [
     {
