@@ -1,17 +1,17 @@
 {
-  "totalVisits": 876,
-  "todayVisits": 10,
+  "totalVisits": 877,
+  "todayVisits": 11,
   "lastVisitDate": "2027-01-02",
-  "uniqueVisitors": 801,
+  "uniqueVisitors": 802,
   "whatsappClicks": 45,
   "pageViews": {
-    "home": 851,
+    "home": 852,
     "designs": 14,
     "contact": 3,
     "design-detail": 8
   },
   "devices": {
-    "mobile": 845,
+    "mobile": 846,
     "desktop": 28,
     "tablet": 3
   },
@@ -63,14 +63,26 @@
     "Gharyan": 1,
     "Sirte": 1,
     "Jeddah": 1,
-    "Oulad Azzouz": 1
+    "Oulad Azzouz": 1,
+    "Amsterdam": 1
   },
   "sources": {
     "زيارة مباشرة (Direct)": 91,
-    "بحث جوجل (Google)": 19,
+    "بحث جوجل (Google)": 20,
     "فيسبوك (Facebook)": 766
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798896280409-xehc",
+      "city": "Amsterdam",
+      "region": "Provincie Noord-Holland",
+      "country": "Netherlands",
+      "source": "بحث جوجل (Google)",
+      "sourceDetail": "محرك بحث Google",
+      "device": "أندرويد (Android)",
+      "timestamp": "2027-01-02T13:24:40.409Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798891847416-kzab",
       "city": "بنغازي",
@@ -499,17 +511,6 @@
       "device": "أندرويد (Android)",
       "timestamp": "2026-12-31T05:51:11.934Z",
       "page": "الصفحة الرئيسية"
-    },
-    {
-      "id": "vlog-1798673455486-8omg",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-30T23:30:55.486Z",
-      "page": "معرض الأعمال"
     }
   ]
 }
