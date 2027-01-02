@@ -1,17 +1,17 @@
 {
-  "totalVisits": 866,
-  "todayVisits": 11,
-  "lastVisitDate": "2027-01-01",
-  "uniqueVisitors": 791,
+  "totalVisits": 867,
+  "todayVisits": 1,
+  "lastVisitDate": "2027-01-02",
+  "uniqueVisitors": 792,
   "whatsappClicks": 43,
   "pageViews": {
-    "home": 843,
+    "home": 844,
     "designs": 14,
     "contact": 1,
     "design-detail": 8
   },
   "devices": {
-    "mobile": 836,
+    "mobile": 837,
     "desktop": 27,
     "tablet": 3
   },
@@ -36,7 +36,7 @@
     "Surman": 3,
     "Bani Walid": 20,
     "Sousse": 1,
-    "المرج": 3,
+    "المرج": 4,
     "Samaluţ": 1,
     "سبها": 31,
     "Tunis": 6,
@@ -66,11 +66,22 @@
     "Oulad Azzouz": 1
   },
   "sources": {
-    "زيارة مباشرة (Direct)": 87,
+    "زيارة مباشرة (Direct)": 88,
     "بحث جوجل (Google)": 19,
     "فيسبوك (Facebook)": 760
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798848003804-fq5d",
+      "city": "المرج",
+      "region": "Al Marj",
+      "country": "Libya",
+      "source": "زيارة مباشرة (Direct)",
+      "sourceDetail": "دخول مباشر للموقع",
+      "device": "آيفون (iPhone)",
+      "timestamp": "2027-01-02T00:00:03.804Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798840628778-auq8",
       "city": "Bani Walid",
@@ -499,17 +510,6 @@
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-30T22:20:11.026Z",
       "page": "تفاصيل تصميم"
-    },
-    {
-      "id": "vlog-1798669175354-3smx",
-      "city": "طرابلس",
-      "region": "Tripoli",
-      "country": "Libya",
-      "source": "زيارة مباشرة (Direct)",
-      "sourceDetail": "دخول مباشر للموقع",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-30T22:19:35.354Z",
-      "page": "الصفحة الرئيسية"
     }
   ]
 }
