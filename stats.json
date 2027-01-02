@@ -1,24 +1,24 @@
 {
-  "totalVisits": 869,
-  "todayVisits": 3,
+  "totalVisits": 870,
+  "todayVisits": 4,
   "lastVisitDate": "2027-01-02",
-  "uniqueVisitors": 794,
+  "uniqueVisitors": 795,
   "whatsappClicks": 44,
   "pageViews": {
-    "home": 846,
+    "home": 847,
     "designs": 14,
     "contact": 1,
     "design-detail": 8
   },
   "devices": {
-    "mobile": 839,
+    "mobile": 840,
     "desktop": 27,
     "tablet": 3
   },
   "cities": {
     "البيضاء": 38,
     "Dallas": 3,
-    "طرابلس": 486,
+    "طرابلس": 487,
     "Kane": 3,
     "Washington": 11,
     "San Jose": 3,
@@ -68,9 +68,20 @@
   "sources": {
     "زيارة مباشرة (Direct)": 88,
     "بحث جوجل (Google)": 19,
-    "فيسبوك (Facebook)": 762
+    "فيسبوك (Facebook)": 763
   },
   "visitorLogs": [
+    {
+      "id": "vlog-1798878286126-ta6a",
+      "city": "طرابلس",
+      "region": "Tripoli",
+      "country": "Libya",
+      "source": "فيسبوك (Facebook)",
+      "sourceDetail": "رابط / إعلان فيسبوك",
+      "device": "أندرويد (Android)",
+      "timestamp": "2027-01-02T08:24:46.126Z",
+      "page": "الصفحة الرئيسية"
+    },
     {
       "id": "vlog-1798861888811-7ix0",
       "city": "بنغازي",
@@ -499,17 +510,6 @@
       "device": "آيفون (iPhone)",
       "timestamp": "2026-12-30T22:45:12.183Z",
       "page": "تفاصيل تصميم"
-    },
-    {
-      "id": "vlog-1798670675477-wir1",
-      "city": "سبها",
-      "region": "Sabha",
-      "country": "Libya",
-      "source": "فيسبوك (Facebook)",
-      "sourceDetail": "رابط / إعلان فيسبوك",
-      "device": "آيفون (iPhone)",
-      "timestamp": "2026-12-30T22:44:35.477Z",
-      "page": "الصفحة الرئيسية"
     }
   ]
 }
